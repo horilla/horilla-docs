@@ -1,19 +1,17 @@
 # **Asset Batches**
 
-A batch number groups assets that were bought or received together. Open it from **Assets → Asset Batches**. The page is headed **Asset Batch Number**.
+A batch number groups assets that were bought or received together.
 
-![Asset batches](media/asset-batches.png)
+![Asset Batches list](media/asset-batches.png)
 
-1. **Create** adds a batch.
-2. The table: **Batch Number, Assets** (how many assets are in it), **Description** and **Actions** (**Update**, **Delete**). The demo has 11 batches, for example **CRB001** (21 assets) and **PHB001** (36 assets).
+*A batch groups assets bought together, so one bulk purchase can be found and reported as a unit.*
 
-| Field | Required |
-|---|---|
-| **Batch Number** | Yes |
-| **Description** | No |
-
-The batch number also appears as **Batch No** on the [asset list](/hr/functional/v2.0/asset/assets).
-
-::: info Not tested
-Creating and deleting batches were not exercised.
-:::
+**Assets → Asset Batches** (needs `asset.view_assetlot`; the page is titled
+**Asset Batch Number**) manages batch numbers: a shared label and description that any number of assets can be
+tagged with through their own **Batch No** field. The columns are **Batch
+Number**, **Assets** (a badge with how many assets belong to it),
+**Description**, and Actions (edit and delete). **Create** opens a **Create Batch
+Number** form with a required **Batch Number**, an optional **Description**, and
+**Save** and **Save And Add Another** buttons. A batch can also be linked to
+companies. A batch has no quantity or cost of its own, and **a batch that
+still has assets cannot be deleted**.

@@ -1,45 +1,48 @@
 # **Recruitment Dashboard**
 
-The Recruitment Dashboard summarises hiring. Open it from **Recruitment → Dashboard**. A date range at the top (**This Month, Last Month, Quarter**, or a custom range with a **→** button) controls the period shown, and **Customize** opens the widget panel.
+The **Recruitment Dashboard** shows hiring figures and charts for your openings, candidates and interviews.
 
-## **Summary cards and funnel**
+Go to **Recruitment → Dashboard**. The page opens with the figures for the current month. The screenshots were taken on 2 December 2026, when the current month has no data yet, so the KPI cards and the Interviews panel in the first screenshot show November 2026.
 
-![Recruitment dashboard](media/recruitment-dashboard.png)
+![Recruitment dashboard top section with the Customize button, KPI cards, stage chart and interviews panel](media/dashboard-top.png)
 
-1. The period presets.
-2. **Customize** opens the widget panel.
-3. Five summary cards:
+1. Customize
+2. The five KPI cards
+3. The Candidate By Stage Type chart
+4. The Interviews panel
 
-   | Card | Reads in the demo | Caption |
-   |---|---|---|
-   | **Total Vacancies** | 25 | *Open positions* |
-   | **Ongoing** | 2 | *Active recruitments* |
-   | **Hired** | 0 | *of 0 candidates* |
-   | **Conversion Rate** | 0% | *Hired / Total* |
-   | **Acceptance Rate** | 0% | *Offer accepted* |
+The five cards across the top are:
 
-4. **Stage Conversion Funnel** (*Share of total candidates per stage*) lists the stages with a count and percentage, for example **Applied** 9 (52.9%), **Interview** 1 (5.9%), **Cancelled** 2 (11.8%) and **Hired** 5 (29.4%).
+- **Total Vacancies** is the number of open places across ongoing openings.
+- **Ongoing** is the number of openings that are open right now.
+- **Shortlisted (this month)** is how many candidates reached a Shortlisted stage, out of all candidates for the month.
+- **Conversion Rate** is shortlisted candidates divided by all candidates.
+- **Acceptance Rate** is the share of shortlisted candidates whose offer letter status is *Accepted*.
 
-![Candidates, offers and sources](media/recruitment-dashboard-candidates.png)
+The **Candidate By Stage Type** chart counts candidates in Initial, Applied, Test, Interview, Rejected and Shortlisted. Click a name in the legend to hide or show that stage; the legend shows Rejected struck through when it is hidden. The **Interviews** panel on the right lists interviews coming up in the next 30 days. **View all** opens the Interviews page.
 
-1. **Candidates by Stage** (*All active recruitments*) charts candidates in each stage.
-2. **Offer Letter Status** (*All candidates*) splits candidates into **Not Sent, Sent, Accepted, Rejected** and **Joined** (17 in total in the demo).
-3. **Source of Hire** (*Where candidates come from*) splits them by source: **Application Form, Inside Software, Other, Referral**.
-4. **Open Positions by Department** (*Filled vs open vacancies*).
+Scroll down for the rest of the charts.
 
-![Pipeline and time to hire](media/recruitment-dashboard-pipeline.png)
+![Offer letter status, shortlist rate, vacancy versus shortlisted and talent pool charts](media/dashboard-charts-1.png)
 
-1. **Hiring Pipeline** (*Candidates per stage per recruitment*) is a table with a row for each recruitment and a count for each stage.
-2. **Hire Rate by Recruitment** (*Conversion efficiency*), or **No data**.
-3. **Time to Hire** (*Average days from application to hire*), or *No hire date data available*.
-4. **Joinings Per Month** (*In selected period*).
+1. Offer Letter Status
+2. Shortlist Rate by Recruitment
+3. Vacancy vs Shortlisted
+4. Talent Pool
 
-![Ongoing recruitments and interviews](media/recruitment-dashboard-ongoing.png)
+![Source conversion rate and joinings per month charts](media/dashboard-charts-2.png)
 
-1. **Ongoing Recruitments & Managers** lists each active recruitment with its vacancy, candidate count and managers.
-2. **Source Conversion Rate** (*Hire rate per candidate source*), or *No source data available yet*.
-3. **Interviews** lists upcoming interviews with date, candidate, stage and time. **View all** opens [Interviews](/hr/functional/v2.0/recruitment/interviews).
+1. Source Conversion Rate
+2. The month pickers for Joinings Per Month
+3. The Joinings Per Month chart
 
-::: info Not tested
-Where each card and chart leads was not checked. In the demo, the **Hired** card reads 0 while the funnel counts 5 hired, so the cards and the charts do not always cover the same candidates. Check which period and recruitments a figure covers before relying on it.
-:::
+- **Source Conversion Rate** shows how candidates heard about you. Solid bars are shortlisted candidates and faded bars are the rest. Click a bar to list those candidates.
+- **Joinings Per Month** counts shortlisted candidates by joining date and has its own From and To month pickers.
+- **Rejected Candidates by Reason** sits below. It counts rejected candidates by the reason chosen when they were rejected, and a click on a bar lists them.
+
+To change what you see, click **Customize** at the top right. Turn a chart on or off, drag the handle to reorder, then click **Save**. **Reset** puts the original layout back. The layout is saved for you only.
+
+![Customize Dashboard panel listing eight widgets with switches](media/dashboard-customize.png)
+
+1. The list of widgets with their switches
+2. The Reset and Save buttons

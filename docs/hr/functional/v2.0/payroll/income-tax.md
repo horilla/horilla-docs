@@ -1,22 +1,43 @@
 # **Income Tax**
 
-Income Tax holds the tax brackets used for payroll, one set for each filing status. Open it from **Payroll → Income Tax**. The page itself is titled **Filing Status**.
+**Income Tax** holds the filing statuses: the named tax rules that payroll applies to each contract. Open it from **Payroll → Income Tax**.
 
-![Income tax](media/income-tax.png)
+Go to **Payroll → Income Tax**. A **filing status** is a named tax rule. Assign one to a contract and Horilla works out that person's income tax on every payslip.
 
-1. **Create** adds to the list. A **Search** box sits beside it.
-2. The brackets of the open filing status: **Tax Rate (%), Min. Income, Max. Income** and **Actions** (**Edit**, **Delete**).
+![Filing statuses list with summary figures and a table of rules](media/income-tax-list.png)
 
-The page is a set of collapsible sections, one per filing status: **Head of Household (HOH), Married Filing Jointly (MFJ), Married Filing Separately (MFS)** and **Single Filers**. Click a section's title to open or close it. Each section has a **⋮** menu at its right.
+1. Search, Actions and Create
+2. The summary band
+3. The list of filing statuses
+4. The row icons
 
-The demo's **Head of Household** brackets run from 10% (income 0 to 16,550) up to 37% (income from 609,351, with no maximum), in seven steps: 10, 12, 22, 24, 32, 35 and 37 percent.
+The summary band shows how many filing statuses exist, how many contracts they cover, how many contracts have **no filing status** (and so pay no income tax) and how many statuses are *not configured* (no slabs and no formula). If any contract has no filing status, a red notice at the top says so.
 
-A contract picks its bracket set through its **Filing Status** (see [Contracts](/hr/functional/v2.0/payroll/contracts)).
+The table shows each rule's name, how the tax is worked out (the number of slabs, standard deduction, rebate or cess), what it applies to (usually **Taxable Gross Pay**), its top rate and how many contracts use it. The demo has four rules: Head of Household, Married Filing Jointly, Married Filing Separately and Single. Together they cover all 35 contracts (2, 11, 0 and 22).
 
-::: warning Sample data
-These brackets are sample data. A bracket existing here does not make it correct for your country or tax year; set them from the rules that apply to your organisation.
-:::
+![Expanded filing status showing slabs and the steps in order](media/income-tax-expanded.png)
 
-::: info Not tested
-Creating a filing status or bracket, the **⋮** menus, and editing were not exercised, and how the brackets are applied when a payslip is calculated was not verified.
-:::
+1. The expand link
+2. The slabs and adjustments
+3. The steps in plain English
+
+Click **How this works the tax out** under a row to see its slabs and each step in order. For example, the Single rule in the screenshot takes the employee's Taxable Gross Pay for the period scaled to a year, subtracts a standard deduction of 15,000, applies seven slabs (10% on the first 12,000 up to 37% above 626,000), charging each band's rate only on the part of income inside it, and scales the yearly figure back to the pay period. Rules that also have a rebate or cess, such as the India regimes, list those steps too.
+
+## **Load a country's rules**
+
+![Income Tax Actions menu with Load a country's rules](media/income-tax-actions-menu.png)
+
+1. Actions
+2. The Load a country's rules option
+
+![Tax pack picker with India and United States rules](media/tax-pack-picker.png)
+
+1. The ready-made rules
+2. The reminder to check rates
+3. Load selected
+
+The picker offers ready-made rules for India (new and old regime, FY 2025-26), the United States (single and married filing jointly, 2025) and the United Kingdom (PAYE for England and Northern Ireland, 2025-26). Tick the ones you want and click **Load selected**. Anything already loaded is marked *Already loaded* and is left alone. Tax rates and limits change every year, so check each one against the current law before paying anyone.
+
+You can also click **Create** to write your own filing status with slabs. A formula written in Python is switched off unless the server is started with `HORILLA_ALLOW_PYTHON_TAX_FORMULAS=True`. Formulas already stored keep running.
+
+Income tax works alongside, and is added to, any deduction you mark as a statutory deduction in Configuration. Nothing joins them into one tax figure.

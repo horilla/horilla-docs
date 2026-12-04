@@ -1,23 +1,25 @@
 # **Helpdesk Configuration**
 
-**Tickets → Configuration** holds the building blocks for tickets. It has three tabs.
+**Configuration** holds the lists the module relies on: department managers, ticket types and ticket tags. Open it from **Tickets → Configuration**.
 
-![Helpdesk configuration](media/helpdesk-configuration.png)
+**Tickets → Configuration** is visible to anyone holding any of `helpdesk.view_departmentmanager`, `helpdesk.view_tickettype`, or `base.view_tags`. It has three tabs, each with a count badge, a search box, and a **Create** button: **Department Managers**, **Ticket Types**, and **Ticket Tags**. Every record in them can be edited and deleted by users with the matching permission.
 
-1. The tabs, each with a count (3 department managers, 8 ticket types and 29 tags in the demo).
-2. **Create** adds an item on the current tab.
-3. The table for the current tab, with **Edit** and **Delete** on each row.
+Each tab opens with a heading and a one-line description (for example "Department managers: Assign managers responsible for helpdesk tickets per department."). A tab with no records shows "No records available at the moment", which is how Department Managers looks until the first manager is added.
 
-| Tab | What it is | Columns | Form |
-|---|---|---|---|
-| **Department Managers** | *Assign managers responsible for helpdesk tickets per department* | **Department, Manager** | **Department** and **Manager**, both required |
-| **Ticket Types** | *Define categories of helpdesk tickets* | **Ticket Type, Type, Prefix** | **Title**, **Type** (*Suggestion, Complaint, Service Request, Meeting Request, Anonymous Complaint, Others*) and **Prefix**, all required |
-| **Ticket Tags** | *Create tags for classifying tickets* | **Title, Color** | **Title** and **Color**, both required |
+- **Department Managers** is what makes department-routed tickets actually go somewhere: pick an employee and the department they manage tickets for. **The employee you pick must belong to that department themselves.** You cannot put an HR person in charge of IT's tickets, for instance. The same person cannot be added to a department twice, and a department can have several managers. Until a manager is added, the tab shows "No records available at the moment".
 
-![Ticket types](media/ticket-types.png)
+![Department Managers tab](media/helpdesk-department-managers.png)
 
-The **Prefix** of a ticket type becomes the start of its tickets' IDs.
+*Department Managers: who is responsible for each department's tickets.*
 
-::: info Not tested
-Creating, editing and deleting items were not exercised. How a department manager is used when a ticket is forwarded to that department was not tested.
-:::
+- **Ticket Types** are what a ticket's own Type field points to. Each has a title, a kind (Suggestion, Complaint, Service Request, Meeting Request, Anonymous Complaint, or Others), and a short **Prefix** of up to 3 characters. The prefix becomes the human-readable ticket code used throughout the app, for example `PAY-031`.
+
+![Ticket Types tab with Title, Type and Prefix](media/helpdesk-ticket-types.png)
+
+*Ticket Types, with the prefix that builds each ticket's ID.*
+
+- **Ticket Tags** are the shared tag pool, shown as coloured labels on tickets.
+
+![Ticket Tags tab with a colour dot per tag](media/helpdesk-ticket-tags.png)
+
+*Ticket Tags, each with its colour.*

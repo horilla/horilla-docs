@@ -1,13 +1,13 @@
 # **My Attendances**
 
-**My Attendances** lists your own attendance records. Open it from **Attendance → My Attendances**.
+My Attendances shows the logged-in employee's own attendance history.
 
-![My attendances](media/my-attendances.png)
+![My Attendances list](media/my-attendances.png)
 
-1. **Filter** opens a panel with **Attendance Date**, **Min Hour**, **Validated?**, **OT Approved?**, **Requested?** and **Approved Request?** (each *Any, Yes* or *No*). **Advanced** adds **Attendance From**, **Attendance Till** and **At Work** greater-or-equal and lesser-or-equal limits, and you can **Group By**.
-2. The coloured dots (**Approved Request, Requested, Not Validated, Validated**) filter the list by the state of each record.
-3. The table shows **Employee, Date, Check-In, Check-Out, Shift** and **At Work** (the hours worked, for example *09:18*).
+*An employee's own attendance history.*
 
-The page has a **Select** control for ticking rows but no **Create** button: to correct or add a record, raise an [attendance request](/hr/functional/v2.0/attendance/attendance-requests).
+**Attendance → My Attendances** shows only the logged-in employee's own records, with the columns **Employee**, **Date**, **Check-In**, **Check-Out**, **Shift**, **At Work** and **Penalties** (a green **No Penalties** badge, or the count of penalties from the late or early records of that day). More columns can be added from the column chooser: Day, In Date, Out Date, Work Type, Min Hour, Pending Hour and Overtime.
 
-In the demo the administrator has 132 records over three pages, one for each working day.
+A coloured legend filters the list and colours the left edge of each row: **Approved Request**, **Requested**, **Not Validated** and **Validated**. Group By offers Attendance Date, Attendance Day, Shift, Work Type, Min Hour and Validated. A **Quick filter** menu narrows the dates. Clicking a row opens a read-only **Details** pop-up (date, day, check-in and check-out with their dates, shift, work type, min hour, at-work, pending hour and overtime).
+
+There is no Create button and no row action here. To fix a wrong day, an employee goes to [Attendance Requests](/hr/functional/v2.0/attendance/attendance-requests).

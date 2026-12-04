@@ -1,35 +1,28 @@
 # **Time Policies**
 
-Time Policies holds the two sets of thresholds that shape attendance records. Open it from **Attendance → Time Policies**. It has two tabs: **Grace Time** and **Validation Condition**.
+Time Policies holds the grace time and the rules for automatic validation and overtime approval.
+
+**Attendance → Time Policies** has two tabs: **Grace Time** and **Validation Condition**.
 
 ## **Grace Time**
 
-![Time policies](media/time-policies.png)
+![Time Policies, Grace Time tab](media/grace-time.png)
 
-Grace time is the buffer allowed before a check-in, or after a check-out, is marked late or early. The page describes it as *Set the buffer time allowed before check-in or after check-out is marked late or early.*
+*Grace Time: the buffer before a punch counts as late or early.*
 
-1. **Create** adds a grace time.
-2. The table: **Allowed Time, Applicable on clock-in, Applicable on clock-out, Assigned Shifts, Is default, Is active** and **Actions**. The demo has two grace times, **00:10:00 Hours** and **00:05:00 Hours**, neither assigned to a shift yet (**Nil**) nor marked default.
+The buffer allowed before a check-in counts as late, or a check-out as early. Each grace time has an **Allowed Time** (HH:MM:SS), **Applicable on clock-in** and **Applicable on clock-out** toggles, **Assigned Shifts**, **Default** and an **Active** toggle. The default grace time is listed separately from the others.
 
-Each row has **Assign shift**, **Edit** and **Remove**.
-
-To create one:
-
-![Create grace time](media/time-policy-create.png)
-
-| Field | Required | Notes |
-|---|---|---|
-| **Allowed Time** | Yes | The buffer, as *HH:MM:SS*. |
-| **Shifts** | No | One or more shifts the grace time applies to. |
-
-The form also has switches for whether it applies on clock-in, on clock-out, whether it is the default, and whether it is active.
+- **Create** (needs `attendance.add_gracetime`) asks for Allowed Time, Allowed Clock-In (on by default), Allowed Clock-Out (off by default), Is default, **Company (required)** and Shifts. Only **one** default is allowed, and two grace times cannot have the same allowed time.
+- The row actions are **Assign shift** (clock icon), **Edit** and **Remove**.
+- A grace time assigned to a shift always wins over the default. See [Clocking In and Out](/hr/functional/v2.0/attendance/clock-in-out) for the exact rule.
+- Only the **default, active** grace time is used by the Monthly Summary, to relax the minimum hour for Present and half day.
 
 ## **Validation Condition**
 
-![Validation condition](media/validation-condition.png)
+![Time Policies, Validation Condition tab](media/validation-condition.png)
 
-This tab defines *the thresholds used to auto-validate attendance and approve overtime*. The table has **Auto Validate Till, Min Hour To Approve OT, OT Cut-Off/Day, Auto Approve OT** and **Actions**. The demo holds one row: **12:00**, **00:30**, **04:00**, and **Auto Approve OT** set to **False**.
+*Validation Condition: the limits for automatic validation and overtime approval.*
 
-::: info Not tested
-Saving or editing a time policy was not exercised, since it changes how every employee's record is judged. The exact effect of each threshold on a record is not described here beyond its name.
-:::
+Sets when attendance is validated and overtime approved automatically. There can be **several** conditions: each applies to the shifts it names, and one with **no shifts** ("All Shifts") covers every shift without its own. A shift can be in only one condition.
+
+The fields are **Minimum Worked Hours to Auto Approve** (a day shorter than this is not auto-validated; default 00:00), **Maximum Worked Hours to Auto Approve** (a day longer than this is not auto-validated), **Minimum Hour to Approve Overtime**, **Maximum Allowed Overtime Per Day**, **Auto Approve OT**, **Shifts** and **Company**. The minimum cannot be above the maximum. See [Attendances](/hr/functional/v2.0/attendance/attendances) for how they are applied. The list columns are **Shifts**, **Auto Validate From**, **Auto Validate Till**, **Min Hour To Approve OT**, **OT Cut-Off/Day** and **Auto Approve OT**. Creating needs `attendance.add_attendancevalidationcondition`. The old **Break Point** page now opens this tab.

@@ -1,52 +1,47 @@
 # **Attendance Dashboard**
 
-The Attendance Dashboard shows how attendance is going across the company for the current month. Open it from **Attendance → Dashboard**. **Customize** (top right) opens a panel with **Reset to default** and **Save** for choosing which widgets appear.
+The **Attendance Dashboard** gives an at-a-glance view of who is in, who is late and what needs attention.
 
-## **Summary cards**
+![Attendance Dashboard](media/attendance-dashboard.png)
 
-![Attendance dashboard](media/attendance-dashboard.png)
+*The Attendance Dashboard.*
 
-1. **Customize** opens the widget panel.
-2. Six summary cards:
+**Attendance → Dashboard** gives an at-a-glance view of who is in, who is late and what needs attention. Everyone with the view permission sees all active employees. A reporting manager without it sees only their own team.
 
-   | Card | Reads in the demo | Meaning shown on the card |
-   |---|---|---|
-   | **Present Today** | 157, *92.4% rate* | Employees counted as present today |
-   | **Offline** | 132, *Shift started, not checked in* | Employees whose shift has started but who have not checked in |
-   | **On Time** | 157, *of 170 employees* | Employees who arrived on time |
-   | **Late Arrival** | 0, *No early outs* | Late arrivals today |
-   | **Pending** | 11, *Not present, not on leave* | Employees who are neither present nor on leave |
-   | **OT Pending** | 120, *awaiting approval* | Overtime waiting for approval |
+- A row of period buttons (**Today**, **This Week**, **Last Week**, **This Month**, **Last Month**, **This Year**) and a From / To date picker scope the page. The default is the current month.
+- The refresh indicator next to the title shows when the page last refreshed. Its toggle turns auto-refresh on or off.
+- **Customize** opens a side panel where you choose which cards and charts are shown, grouped as **Overview**, **Attendance**, **Alerts** and **Hours & Overtime**. The choice is saved in your browser only, and **Reset to default** restores everything.
 
-3. **Clock-in Distribution** (*When employees clock in*) shows how many people clocked in in each hour, for example 157 at 09:00.
-4. **Department Attendance** (*Attendance rate by department*) shows each department's rate with the numbers behind it, for example *86.8% (46/53)*.
+## **KPI cards (always today)**
 
-## **Trends**
+The five cards **ignore the date picker**. They always show today, and each is a link to the matching filtered list.
 
-![Attendance trends](media/attendance-dashboard-trends.png)
+- **Checked In Today**: employees with an attendance today, validated or not, excluding anyone on a full-day approved leave.
+- **On Time**: Checked In Today minus today's late arrivals.
+- **Late Arrival**: today's late arrivals.
+- **Not Checked In Today**: employees expected today who have not clocked in and are not on approved leave.
+- **Pending OT Requests**: today's validated attendances with overtime that has not been approved yet.
 
-1. **Daily Attendance Rate** plots the rate for each day of the month.
-2. **Attendance Trend** (*Weekly average headcount*) plots weekly average headcount across the month and marks **Today**.
-3. **Attendance Overview** compares on-time arrivals, late arrivals and early departures for each department this month.
-4. **Absenteeism Rate** (*Monthly trend, last 6 months*) shows the absenteeism percentage per month.
+## **Charts**
 
-## **Hours and work patterns**
+These follow the date picker, except **Attendance Daily Overview**.
 
-![Working hours and work type](media/attendance-dashboard-working-hours.png)
+- **Attendance Daily Overview**: today's on-time, late-arrival and early-departure counts by department. It **ignores the date picker** and always shows today, even though the subtitle says only "Today". It shows "No attendance records available" until someone has clocked in that day.
 
-1. **Late Arrival & Early Departure** (*By department*) charts late and early records, or reads **No late/early records**.
-2. **Avg Working Hours** shows each department's average working hours against an **8h target** line.
-3. **Work Type Distribution** shows how the 170 employees split across **Work From Office, Work From Home, Remote, Hybrid** and **Not Assigned**.
-4. **Overtime by Department** compares **Approved** overtime hours with **Other** hours.
+- **Daily Attendance Rate**: validated attendees as a share of active employees, per day. One bar per day for a range of up to 31 days, then one bar per week.
+- **Attendance Percentage** and **Absence Percentage**: switchable between **Shift-wise**, **Department-wise** and **Work Type-wise**. Clicking a bar opens the Attendances list filtered to that group.
+- **Late Arrival & Early Departure**: the number of incidents per department.
+- **Avg Working Hours**: average worked hours per day by department (top 10).
+- **Overtime by Department**: approved versus pending overtime (top 10).
+- **Hours Distribution**: pending hours by department, from the monthly hours balance for the months the range touches.
 
-## **Distribution and absentees**
+## **Side lists (top 10 each)**
 
-![Hours distribution, shifts and absentees](media/attendance-dashboard-distribution.png)
+- **Frequent Absentees**: employees with the most absent days in the range.
+- **Frequent Late Arrivals** and **Frequent Early Departures**: employees with the most days flagged, with the days and the rate. Each name opens the Late Arrival & Early Departure list.
 
-1. **Hours Distribution** compares **Worked** and **Pending** hours by department.
-2. **Shift Distribution** shows active employees by shift (**Regular Shift, Morning Shift, Night Shift**).
-3. **Top Absentees** ranks employees by days absent this month, showing days present out of the working days so far (for example *2/22 days present*) and the days absent (*20d*).
+Things worth knowing:
 
-::: info Not tested
-Where clicking a card or chart leads was not checked. The card meanings above are the captions the dashboard shows, not formulas.
-:::
+- **Expected days** (used for absence figures) are Monday to Friday only, minus company holidays, days before the joining date, and approved leave days. The weekend is fixed as Saturday and Sunday on this page, whatever the company's week-off setup.
+- An employee **with no shift** is expected only on the days they actually attended, so they are never counted absent and never flagged late.
+- **Checked In Today** counts every attendance, but **Daily Attendance Rate** counts only validated ones, so the two can differ for the same day.

@@ -1,41 +1,78 @@
 # **Work Schedules**
 
-**Work Schedules** manages shifts and work types that change on a pattern, and shows who works which shift in a week. Open it from **Employee → Work Schedules**. It has three tabs: **Rotating Shift Assign, Rotating Work Type Assign** and **Shift Roster**.
+**Work Schedules** is for repeating schedules and the day-by-day roster, rather than one-off requests.
 
-![Work schedules](media/work-schedules.png)
+Go to **Employee → Work Schedules**. This is for repeating schedules rather than one-off requests. There are three tabs.
 
-1. The tabs.
-2. **Filter** by **Name or Badge ID**, **Rotating Shift**, **Employee**, **Current Shift**, **Next Shift**, **Based On** (*After, Weekend, Monthly*), **Next Switch**, and **Work Info** criteria.
-3. **Create** assigns a rotation.
-4. The table for **Rotating Shift Assign**: **Employee, Rotating Shift, Based on, Rotate, Start Date, Current Shift, Next Switch, Next Shift, Actions**. Each row has **Archive, Edit** and **Remove**. The demo has 11 assignments, for example *Christopher Miller, Night to Morning, After, Rotate after 7 days, next switch 2026-10-20*.
+## **Rotating Shift Assign**
 
-## **Assign a rotating shift**
+![Rotating Shift Assign tab](media/work-schedules-rotating-shift.png)
 
-![Rotating shift form](media/rotating-shift-create.png)
+1. The tabs
+2. The toolbar
+3. The list
+4. The row actions
 
-| Field | Required | Notes |
-|---|---|---|
-| **Employees** | | One or more people. |
-| **Rotating Shift** | Yes | A pattern defined under [Employee Configuration](/hr/functional/v2.0/employee/configuration): *Morning to Night* or *Night to Morning* in the demo. |
-| **Start Date** | Yes | When the pattern starts. |
-| **Based On** | | **After**, **Weekend** or **Monthly**: how the switch is timed. |
-| **Rotate After Day** | Yes | Number of days between switches. Defaults to 5. |
-| **Rotate Every Weekend** | | The weekday to switch on, for weekend-based patterns. |
-| **Rotate Every** | | A number, for monthly patterns. |
+Here you put people on a shift pattern, for example "Morning to Night, rotate after 7 days". The columns are Employee, Rotating Shift, Based on, Rotate, Start Date, Current Shift, Next Switch and Next Shift. The *Next Switch* date and *Next Shift* are worked out for you.
+
+![Rotating Shift Assign form](media/work-schedules-rotating-shift-form.png)
+
+1. Employees
+2. Rotating Shift
+3. Start Date
+4. Based On
+5. Rotate After Day
+6. Save
+
+**Based On** can be *After* (a number of days), *Weekend* (a weekly switch on a chosen day) or *Monthly* (a day of the month). The rotating shift patterns themselves are defined in [Configuration](/hr/functional/v2.0/employee/configuration).
+
+::: info After 2.4.0: rotations on the roster
+Read from the source of 2 December 2026. Saving a rotation writes the shift for each day onto the roster, 60 days ahead, and a job that runs every night at 00:10 keeps that window filled. The **Current Shift**, **Next Switch** and **Next Shift** columns are refreshed from it. A rotation no longer changes the shift on Work Information; the roster decides. Deleting a rotation clears its future days. A shift request on the same days wins over the rotation, and a day a planner set by hand wins over both. The older four-hourly jobs that switched shifts are switched off in this source. Rotating **work types** still use their own job, unchanged.
+:::
 
 ## **Rotating Work Type Assign**
 
-The same idea for work types. The table is **Employee, Rotating Work Type, Based On, Rotate, Start Date, Current Work Type, Next Switch, Next Work Type, Actions**, with seven assignments in the demo. The form mirrors the one above with **Rotating Work Type** (*WFH to WFO*, *WFO to WFH*).
+![Rotating Work Type Assign tab](media/work-schedules-rotating-work-type.png)
+
+1. The tabs
+2. The toolbar
+3. The list
+
+The same idea for work type, such as "WFO to WFH".
 
 ## **Shift Roster**
 
-![Shift roster](media/shift-roster.png)
+![Shift Roster tab with the Roster Planner](media/work-schedules-shift-roster.png)
 
-1. The tabs.
-2. The **Roster Planner**: a grid with one row per employee (with their department) and one column per day, from the **From date** to the **To date** filter (here **Mon 05 Oct** to **Sun 11 Oct**). Today's column is highlighted.
+1. The tabs
+2. The toolbar
+3. The date range filter
+4. The roster
 
-Each cell shows the person's shift as a chip (for example **Regular...**). Weekend days show **OFF**, and a **+** appears in a cell with no shift assigned (here Monday, which has passed). The planner has its own **Search**, **Filter** and **Actions**, and a **Select** control for ticking rows.
+The **Roster Planner** plans shifts and week-offs day by day for a date range. It opens on the current week. Only people with the *change roster* permission can plan for others. Everyone else sees only their own reports. Each row is a person and each column a day, with the shift name in the cell and **OFF** for a week-off.
 
-::: info Not tested
-Saving an assignment and archiving or removing one were not exercised. How the **Next Switch** date is worked out was not checked.
-:::
+## **After 2.4.0: the roster decides who works when**
+
+*Everything in this part is read from the source of 2 December 2026 (33 changes after the 2.4.0 release). The demo workspace does not run it yet, so the screenshot above is from before these changes and the planner may look a little different. We have not run these screens.*
+
+In 2.4.0 the roster was a planning board next to the real shift data. In the latest source it **is** the real shift data. For every person and every day, Horilla works out one answer: working (on which shift, from what time to what time, with how many minimum hours), week off, holiday or weekly off day. It picks the first rule that fits:
+
+1. **A roster entry you made by hand** (a shift or a day off) and published. It wins over everything, even a holiday.
+2. **A holiday** that applies to everyone, or that lists the person.
+3. **A weekly off day** from Settings → Organization → Weekly Off Days.
+4. **A roster entry written by a shift request or a rotation.**
+5. **The person's own shift** from Work Information: its schedule for that weekday. If the shift has no schedule on that weekday, the day is a week off. A person with no shift at all counts as working, with no shift.
+
+Attendance reads this answer when someone clocks in or out (which shift, the start and end times, the minimum hours, whether the day is a night shift, and whether the day counts as a holiday for overtime), when the daily work records are created, in the monthly summary and reports, when leave days are counted, in the dashboard's "expected today" numbers, and in the attendance summary that payroll uses. So a change made in the roster shows up in all of those.
+
+**Roster Planner changes**
+
+- **Click a cell** to edit one person and one day. The window shows what is in force now (*Current*): a holiday, a weekly off, a day off, or the shift with its times. It also shows where that came from (*Manual*, *Shift Request*, *Rotating Shift* or *Default*), whether it is a *Draft*, and any approved leave that day.
+- The fields are **Shift**, **Day off**, **Published**, **Start Time**, **End Time**, **Minimum Working Hours** and **Notes**. Tick **Day off** and the shift and times are cleared. The three time fields are for days when the shift you choose has no schedule on that weekday: then they are required. If the shift does have a schedule, leave them alone and the schedule is used.
+- **Clear** removes your entry, and the day goes back to the next rule in the list above.
+- **Dates before today cannot be changed.** The window opens read-only for them.
+- **Draft and Publish.** An entry that is not published is a draft and is invisible to the employee and to attendance. **Publish** asks for a department (or all), a *From Date* and an optional *To Date*, and makes the drafts in that range visible. Only dates from today onward are published.
+- **Import Roster** reads a file you fill in from **Download Roster Template**, for a *Start Date* and *End Date*. The result window counts rows *Created*, *Updated* and *Skipped*, and lists rows *Before today* that were left out.
+- The quick filters are **This Week**, **Next Week**, **Previous Week**, **This Month**, **Next Month** and **Previous Month**.
+
+**Who can use it.** *View roster* opens the planner for everyone's roster. *Change roster* edits cells and publishes. *Add roster* imports. People without a permission see only the rosters of their own reports. Employees see their own published days under **My Roster**.

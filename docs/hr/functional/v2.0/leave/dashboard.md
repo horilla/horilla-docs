@@ -1,41 +1,54 @@
 # **Leave Dashboard**
 
-The Leave Dashboard summarises leave activity for the whole organisation. Open it from **Leave → Dashboard**.
+The Leave Dashboard summarises leave activity for the whole company: requests waiting, who is out, and how leave is used.
 
-## **At a glance**
+Go to **Leave → Dashboard**. It shows active employees only.
 
-![Leave dashboard](media/leave-dashboard.png)
+![Leave dashboard with date range, customize button, four cards, request trends and the On Leave Today panel](media/dashboard-top.png)
 
-1. **My Dashboard** opens your personal leave dashboard instead of the company view.
-2. **Customize** opens a panel with **Reset** and **Save** buttons for choosing which widgets appear.
-3. Four summary cards. Each one opens **Leave Requests** already filtered:
+1. Date range
+2. Customize
+3. The four cards
+4. Leave Request Trends
+5. The On Leave Today panel
 
-   | Card | Shows | Opens |
-   |---|---|---|
-   | **Pending Approval** | Requests waiting for a decision (24), plus a note of allocation requests waiting (**1 allocation req**) | Requests with status *Requested* |
-   | **Approved** | Requests approved this month (3), with the days used (**6 days used**) | Approved requests dated this month |
-   | **Rejected** | Requests rejected this month (1) | Rejected requests dated this month |
-   | **On Leave Today** | Employees out today (2), plus a note of compensatory requests (**1 comp. requests**) | Approved requests covering today |
+The range buttons are **Today**, **This Week**, **Last Week**, **This Month**, **Last Month** and **This Year**. You can also type your own start and end dates. It opens on this month, and the page remembers your choice for the session. The page refreshes itself every five minutes. A small switch under the title pauses that.
 
-4. **Leave Request Trend** is a stacked bar chart of **Approved**, **Rejected** and **Pending** requests for each of the last six months.
+The four cards across the top each open the matching list when you click them:
 
-## **Charts**
+- **Pending Leave Requests** counts every request still waiting for a decision.
+- **Pending Allocation Requests** counts allocation requests waiting for approval.
+- **Pending Compensatory Requests** appears only when compensatory leave is on.
+- **On Leave Today** counts people out today, including half days. It always means today, whatever range you picked.
 
-![Leave dashboard charts](media/leave-dashboard-charts.png)
+A leave with a pending cancellation counts as approved, because it is still in force.
 
-1. **Leave Type Distribution** splits the month's leave days by leave type (the centre shows the **Total Days**).
-2. **Paid vs Unpaid** splits the month's leave days into paid and unpaid.
-3. **Leave by Department** shows leave days per department for the month. Each bar is labelled with the days and a count in brackets, for example *4d (2)*.
-4. **Leave Day Pattern** (*Most common leave days, last 3 months*) is a radar chart showing which weekdays leave is most often taken on.
-5. **Leave Utilization** (*Used vs remaining by leave type, all employees*) shows, for each leave type, how much of the allocation across all employees has been used (for example **Casual Leave 0.1%** in the demo).
+**Leave Request Trends** is a stacked bar chart with one column per department. It shows approved requests first. Click **Rejected** or **Requested** in the legend to add them, and click a bar to open the list for that department.
 
-## **Side panels**
+![Leave type, leave day pattern and paid versus unpaid charts with the upcoming leaves and top leave takers panels](media/dashboard-charts.png)
 
-![Leave dashboard side panels](media/leave-dashboard-panels.png)
+1. Leave Type vs Requested Days
+2. Leave Day Pattern
+3. Paid vs Unpaid
+4. Upcoming Leaves
+5. Top Leave Takers
 
-1. **On Leave Today** lists who is out, with leave type and dates. **View all** opens **Leave Requests**.
-2. **Upcoming Leaves** (*Next 7 days*) lists approved leave about to start.
-3. **Top Leave Takers** ranks employees by leave days this month, with the number of requests.
-4. **Upcoming Holidays** (*Next 30 days*) lists holidays coming up, or reads **No upcoming holidays**.
+- **Leave Type vs Requested Days** is a donut of approved leave days by leave type.
+- **Leave Day Pattern** is a radar chart of leave days by day of the week. It shows habits such as many Monday or Friday leaves.
+- **Paid vs Unpaid** splits approved days by pay. A leave type with a custom pay percentage counts as unpaid here.
+- **Upcoming Leaves** lists approved leave that starts in the next seven days.
+- **Top Leave Takers** lists the ten people with the most leave days in the range.
 
-Clicking a person in these panels opens **Leave Requests** filtered to that employee.
+The panel above them, **On Leave Today**, lists up to 20 people with their dates. **View all** opens the full list. Below them, **Upcoming Holidays** shows company-wide holidays in the range. Holidays that only apply to some people are left out.
+
+The charts and Top Leave Takers count approved leave by its **start date**. A leave that starts before the range is not counted there.
+
+Click **Customize** to switch charts on or off and drag them into your own order.
+
+![Customize Dashboard panel listing four charts with switches](media/dashboard-customize.png)
+
+1. The chart list with switches
+2. Reset
+3. Save
+
+**Save** keeps the layout in your browser. **Reset** brings back the original layout.

@@ -1,16 +1,37 @@
 # **Talent Pool**
 
-A talent pool keeps promising candidates for future openings. Open it from **Recruitment → Talent Pool**.
+**Talent Pool** keeps candidates on file for later openings.
 
-![Talent pool](media/talent-pool.png)
+Go to **Recruitment → Talent Pool**. A talent pool is a named list of promising candidates you are not hiring right now, so you can find them again later.
 
-1. **Filter** opens a panel with **Candidate, Candidate Recruitment, Candidate Job Position, Rejection Reason, Joining From, Joining Till, Offer Letter Status** (*Not Sent, Sent, Accepted, Rejected, Joined*) and **Is Active**.
-2. **Create** adds a talent pool. The form has a **Talent Pool** name and a **Description**, both required.
+![Talent Pool page with pools, candidates and a pool menu](media/talent-pool-page.png)
 
-Each pool is a heading with the candidates saved in it. For each candidate the list shows **Candidate, Reason, Added on** and **Resume**, with **View resume**, **Edit** and **Remove**. The demo has two pools: **Designer**, holding *Noah Anderson* (reason: *better design knowledge*, added 27 September 2026), and **Social Media Influencer**, which is empty (*No records available at the moment*).
+1. Filter
+2. Create
+3. A pool
+4. Its candidates
+5. The pool menu
 
-A candidate is added to a pool with **To Talent Pool** on the [Candidates](/hr/functional/v2.0/recruitment/candidates) page.
+Click **Create** to make a pool.
 
-::: info Not tested
-Creating a pool and adding or removing candidates were not exercised.
-:::
+![Create Talent Pool form](media/talent-pool-create-form.png)
+
+1. Talent Pool name
+2. Description
+3. Save
+
+Each pool shows its candidates, the reason they were added, the date, their resume and edit and delete icons. The three-dot menu on a pool offers **Add Candidate**, **Edit**, **Archive** and **Delete**.
+
+![Pool menu with Add Candidate, Edit, Archive and Delete](media/talent-pool-actions-menu.png)
+
+1. The menu button
+2. Its options
+
+![Add Candidate to Talent Pool form](media/talent-pool-add-candidate.png)
+
+1. Talent Pool
+2. Candidate
+3. Reason
+4. Save
+
+You can also add a candidate from the pipeline or the Candidates list with *Add To Talent Pool*. Archiving a pool archives its candidate entries as well.

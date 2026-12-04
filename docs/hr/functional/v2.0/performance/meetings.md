@@ -1,26 +1,39 @@
 # **Meetings**
 
-Meetings records performance conversations and their minutes. Open it from **Performance → Meetings**.
+**Meetings** is a simple list of meetings with notes. Open it from **Performance → Meetings**.
 
-![Meetings](media/meetings.png)
+Go to **Performance → Meetings**. This is a simple list of meetings with notes.
 
-1. **Filter** opens a panel with **Meeting, Employee, Manager, Question Template, Date, Is Active**, a **Work Information** section and **Advanced** date limits.
-2. **Create** schedules a meeting.
-3. The table: **Title, Employees, Managers, Date, MoM** (minutes of meeting) and **Actions**. Each row has icons including **Add MoM**, **Answer**, **Archive** and **Edit**. The demo holds five, for example *Q4 Objective Planning* (23 October 2026) and *Q3 Performance Calibration* (5 September 2026), the latter with recorded minutes.
+![The Meetings list with title, employees, managers, date and minutes](media/meetings-list.png)
 
-## **Schedule a meeting**
+1. The search and buttons
+2. The table
+3. The MoM column
+4. The row actions
 
-![Schedule a meeting](media/meeting-create.png)
+Everyone can open the page, but each person sees the meetings they are part of. An administrator saw all ten, a reporting manager (Sofia Rossi) saw six, and the plain employee (Ravi Menon) saw two. The **MoM** column shows the minutes of the meeting, or **None** or **-** if nothing is written yet. The row actions are **+** (add the minutes), **Answer**, archive, edit and delete.
 
-| Field | Required | Notes |
-|---|---|---|
-| **Title** | Yes | |
-| **Date** | Yes | Date and time. |
-| **Employees** | No | The attendees. |
-| **Manager** | Yes | |
-| **Answerable Employees** | No | Employees who can answer the meeting's questions. |
-| **Question Template** | No | *Developer Question* or *Quarterly Performance Review*. |
+## **Create a meeting**
 
-::: info Not tested
-Scheduling, adding minutes and answering were not exercised.
-:::
+![The meeting form](media/meeting-create.png)
+
+1. Title
+2. Date
+3. Employees
+4. Manager
+5. Answerable Employees
+6. Question Template
+7. Save
+
+A meeting has a title, a date and time, employees, one or more managers, and, if you like, a **Question Template**. Only the **Answerable Employees** you choose can answer the template's questions for this meeting.
+
+## **Minutes**
+
+Click the **+** on a row to write the minutes.
+
+![The Add Response window with a rich text editor](media/meeting-minutes-form.png)
+
+1. The editor
+2. Save
+
+The minutes are rich text. Adding them needs the *change meetings* permission or being one of the meeting's managers (read from the product code).

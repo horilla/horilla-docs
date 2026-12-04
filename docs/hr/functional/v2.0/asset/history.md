@@ -1,15 +1,19 @@
 # **Asset History**
 
-Asset History lists every allocation of an asset to an employee. Open it from **Assets → Asset History**.
+Asset History is the permanent record of every allocation of an asset to an employee.
 
-![Asset history](media/asset-history.png)
+![Asset History list](media/asset-history.png)
 
-1. **Filter** opens a panel with **Allocated User, Asset, Allocated By, Asset Allocated Date, Status** (*Minor damage, Major damage, Healthy*) and **Return Date**, plus **+ Add filter** and **Group By**.
-2. **Actions** offers **Export**.
-3. The table: **Asset, Asset Item, Employee, Assigned Date, Returned Date** and **Return Status**.
+*Every allocation ever made, returned or not: the permanent audit trail.*
 
-The demo holds 80 records over two pages, for example a **Jeep** (asset item *CRT0012*) assigned to *Adam Admin* on 2026-08-18. Records still out show **None** under **Returned Date** and **Return Status**. **Return Status** records the asset's condition on return.
-
-::: info Not tested
-Export was not used, and how a return is recorded was not observed because the allocation page did not load.
-:::
+**Assets → Asset History** (needs `asset.view_assetassignment`) is the record
+of every allocation, active and returned alike: Asset, Asset Item, Employee,
+Assigned Date, Returned Date, and Return Status. It opens grouped by
+**Asset** and then by **Asset Item**; each group header shows a count badge,
+the asset's serial and name, and how many items it has. Above the table are a
+search box, **Filter**, and **Actions** (where Export lives). The grouping
+can be changed with **Add level**, saved with **Save**, and opened or closed
+with **Expand All** and **Collapse All**, and every column can be sorted.
+Opening a row shows the return description and the condition photos, and a
+single asset's history can be opened on its own. Users with export access can
+**Export** it and choose which fields to include.

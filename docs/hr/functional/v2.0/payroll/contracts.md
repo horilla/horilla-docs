@@ -1,42 +1,59 @@
 # **Contracts**
 
-A contract sets an employee's pay terms. Payslips are built from it. Open it from **Payroll → Contracts**.
+A **contract** holds an employee's wage, pay frequency, filing status and salary structure. Payslips are worked out from it. Open it from **Payroll → Contracts**.
 
-## **The page**
+Go to **Payroll → Contracts**. The contract is what payroll reads. Wage, pay frequency, filing status and salary structure all live here, not on the employee record.
 
-![Contracts](media/contracts.png)
+![Contracts list with filters, status chips and a status drop-down](media/contracts-list.png)
 
-1. **Search** box.
-2. **Filter** opens a panel with **Name or Badge ID, Employee, Wage Type** (*Daily, Monthly, Hourly*), **Filing Status**, **Pay Frequency** (*Weekly, Monthly, Semi-Monthly*) and **Status** (*Draft, Active, Expired, Terminated*), plus **Work Info** criteria and **Advanced** date and salary limits. The page opens with **Contract status: Draft, Active** applied.
-3. **Actions** offers **Export** and **Delete**.
-4. **Create** adds a contract.
-5. The coloured dots (**Terminated, Expired, Draft, Active**) filter by status.
-6. The table: **Contract, Employee, Start Date, End Date, Wage Type, Basic Salary, Filing Status, Salary Structure, Status** and **Actions** (**Update**, **Delete**).
+1. Search, Filter, Actions and Create
+2. The active filters
+3. The status chips
+4. The status drop-down on a row
+5. The edit and delete icons
 
-The **Status** of each contract is shown as a drop-down in its row. The demo has 165 contracts matching the default filter.
+The columns are Contract, Employee, Start Date, End Date, Wage Type, Contract wage, Filing Status, Salary Structure, Status and Actions. A contract is **Draft**, **Active**, **Expired** or **Terminated**. Change the status from the drop-down on the row. By default the list shows Draft and Active contracts; the chips filter by status and the filter panel adds pay frequency, filing status, dates and wage range.
+
+![Contracts Actions menu with Export, Components and Delete](media/contracts-actions-menu.png)
+
+1. The Actions button
+2. Its menu
+
+*The menu holds Export, Components and Delete.*
+
+**Components** opens the pay components for the selected contracts, so you can add or change them in bulk.
 
 ## **Create a contract**
 
-Click **Create**. The form has:
+Click **Create**.
 
-| Field | Required | Notes |
-|---|---|---|
-| **Contract** | Yes | A name, for example *Jessica Evans's Contract*. |
-| **Employee** | Yes | Whose contract it is. |
-| **Contract start date** | Yes | |
-| **Contract end date** | No | Leave empty for an open-ended contract. |
-| **Wage Type** | | **Daily, Monthly** or **Hourly**. Defaults to monthly. |
-| **Pay Frequency** | | **Weekly, Monthly** or **Semi-Monthly**. |
-| **Basic Salary** | Yes | |
-| **Filing Status** | No | Chooses the [tax brackets](/hr/functional/v2.0/payroll/income-tax) that apply. |
-| **Salary Structure** | No | A bundle of allowances and deductions from [Configuration](/hr/functional/v2.0/payroll/configuration). The demo has **Standard Compensation Package**. |
-| **Department, Job Position, Job Role, Shift, Work Type** | No | Descriptive details. |
-| **Notice Period** | Yes | In days. Defaults to 45. |
-| **Contract Document** | No | An uploaded file. |
-| **Deduct From Basic Pay**, **Calculate Daily Leave Amount** | | Switches affecting how leave is deducted. |
-| **Deduction For One Leave Amount** | No | The amount deducted for one day of leave. |
-| **Note** | No | |
+![Contract form with employee, dates, wage, filing status, salary structure and leave settings](media/contract-form.png)
 
-::: info Not tested
-Saving or changing a contract's status was not exercised, so the effect on payslips is not shown. How the leave-deduction switches work was not tested; they are described only by label.
-:::
+1. Status
+2. Contract name and Employee
+3. Start and end dates
+4. Wage Type and Pay Frequency
+5. The salary fields and filing status
+6. Salary Structure
+7. The loss of pay settings
+
+| Field | Notes |
+|---|---|
+| Status | Draft, Active, Expired or Terminated. |
+| Contract | A name for the contract. |
+| Contract start / end date | The end date is optional. |
+| Wage Type | Monthly, daily or hourly. |
+| Pay Frequency | Weekly, Monthly or Semi-Monthly. |
+| Basic Salary (per month) | The wage for a monthly contract. |
+| Hourly Wage | For hourly contracts. |
+| Monthly CTC | Used by CTC Down structures. |
+| Filing Status | The income tax rule that applies (see [Income Tax](/hr/functional/v2.0/payroll/income-tax)). Leave it empty and no income tax is worked out. |
+| Salary Structure | The bundle of components for this person. |
+| Department, Job Position, Job Role, Shift, Work Type | Optional, for reference and filters. |
+| Contract Document | An uploaded copy of the signed contract. |
+| Take Loss Of Pay Off Basic Pay | Takes unpaid leave off basic pay. |
+| Calculate Daily Leave Amount | Works out one day's pay for unpaid leave. |
+| Daily Leave Amount From / Divided By | Which amount to use and how many days to divide it by. |
+| Loss Of Pay Is Pre-Tax | Whether the unpaid leave amount reduces taxable pay. |
+
+An employee can have only one active contract. Horilla refuses a second one with the message "An active contract already exists for this employee." End or terminate the old one first. When a contract becomes active, its basic salary is also copied to the employee's work information.

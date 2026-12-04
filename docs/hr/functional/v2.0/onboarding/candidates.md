@@ -1,31 +1,71 @@
-# **Onboarding Candidates**
+# **Shortlisted Candidates**
 
-This page lists the shortlisted candidates and records the details needed before they join. It is headed **Shortlisted Candidates**. Open it from **Onboarding → Candidates**.
+**Shortlisted Candidates** lists the people Recruitment has shortlisted. This page also explains the two ways to start their onboarding.
 
-![Onboarding candidates](media/onboarding-candidates.png)
+## **The candidate list**
 
-1. **Filter** opens a panel with **Recruitment, Job Position, Rejection Reason, Portal Sent** (*Unknown, Yes, No*), **Joining Set** (*Unknown, Yes, No*) and **Offer Status** (*Not Sent, Sent, Accepted, Rejected, Joined*), plus **+ Add filter** and **Group By**.
-2. **Actions** offers **Send Portal**.
-3. **Create** adds a candidate.
-4. The coloured dots (**Joining Set, Joining Not-Set, Portal Not-Sent, Portal Send**) filter by those states.
-5. The table: **Candidate, Email, Date of joining, Probation ends, Job position, Recruitment, Offer letter** and **Actions**. The **Offer letter** column carries the five statuses (*Not Sent, Sent, Accepted, Rejected, Joined*) for each candidate. Each row has icons including **Send Mail**, **Add To Rejected Candidates** and **Added to Onboarding**.
+Go to **Onboarding → Candidates**. The page is titled **Shortlisted Candidates**. It lists active candidates, from openings that are not closed, whose recruitment stage is Shortlisted.
 
-The demo lists seven candidates, for example *Olivia Coleman* and *Lucas Rogers*.
+![Shortlisted candidates list with search, filter, actions, create, status chips, dates, offer letter and row actions](media/candidates-list.png)
 
-## **Add a candidate**
+1. Search
+2. Filter
+3. Actions
+4. Create
+5. The colour chips
+6. Date of joining and Probation ends
+7. The Offer letter drop-down
+8. The row actions
 
-**Create** opens a candidate form with, among others:
+The columns are Candidate, Email, Date of joining, Probation ends, Job position, Recruitment, Offer letter and Actions. Four chips filter the list: **Joining Set**, **Joining Not-Set**, **Portal Not-Sent** and **Portal Send**.
 
-| Field | Required | Notes |
-|---|---|---|
-| **Name** | Yes | With an optional profile photo. |
-| **Recruitment** | Yes | *Hiring Employees, FutureForce Recruitment, Recruitment Drive* in the demo. |
-| **Job Position** | No | |
-| **Source** | No | **Application Form, Inside software** or **Other**. |
-| **Portfolio**, **Resume** | No | A link and a file. |
-| **Email** | Yes | |
-| **Mobile**, **Address**, **Country**, **State**, **Zip Code** | No | |
+- **Date of joining** and **Probation ends** are date pickers right in the row. Set the joining date and the probation end date is filled in from the default probation period (90 days unless you changed it in Settings → Recruitment). You can still change it by hand.
+- **Offer letter** is a drop-down: *Not Sent*, *Sent*, *Accepted*, *Rejected* or *Joined*.
 
-::: info Not tested
-**Send Portal**, **Send Mail**, **Add To Rejected Candidates** and saving a candidate were not used, since they email real addresses or change records. The candidate portal that **Send Portal** refers to, and the **Candidate Portal** setting, are not described here.
-:::
+The icons at the end of each row are, from left to right: **Send Mail**, **Start Onboarding**, **Send Portal / Start onboarding**, **Edit** and **Delete**.
+
+### **Filter and group**
+
+![Filter panel with recruitment, job position, rejection reason, portal sent, joining set and offer status](media/candidates-filter-panel.png)
+
+1. Find a filter
+2. The Candidate Filter group
+3. Advanced filters
+4. Apply
+
+You can filter by recruitment, job position, rejection reason, portal sent, joining set and offer status. **Group By** offers recruitment, job position, country, stage, joining date, probation end, offer letter status, rejected reason, talent pool and department. Select several rows to update their joining date, probation end, job position or recruitment in one go.
+
+### **Actions menu**
+
+![Actions menu with Send Portal](media/candidates-actions-menu.png)
+
+1. The Actions button
+2. Its one option
+
+*The option is Send Portal.*
+
+Tick candidates and choose **Send Portal** to send the portal link to all of them.
+
+**Create** opens Recruitment's own *Create candidate* page. Candidates always belong to Recruitment; Onboarding only shows the shortlisted ones.
+
+## **Start onboarding**
+
+Being shortlisted and being in onboarding are two separate steps, so HR can review a batch of new hires before inviting them. There are two ways to start.
+
+![Send Portal Link window with a template attachment and other attachments](media/candidates-send-portal.png)
+
+1. Template as Attachments
+2. Other Attachments
+3. Send Portal Link
+
+*We picked a template only for the picture; nothing was sent.*
+
+**Send the portal link.** Click the link icon (*Send Portal / Start onboarding*) on a row, or tick several rows and use **Actions → Send Portal**. A window titled **Attachments (Optional)** opens. You can attach a mail template (it is turned into a PDF, for example an offer letter) and other files. Click **Send Portal Link**. Horilla then:
+
+1. Makes a one-time secret link for the candidate.
+2. Emails the candidate a "Congratulations on your selection!" message with a **Complete Profile** button for that link, with any attachments.
+3. Marks the candidate as started and puts them in the first stage of the opening's onboarding pipeline.
+
+**Start without emailing.** The **Start Onboarding** icon (the plus sign) does the same, except that it does not email anyone. Use it to get a candidate on the board before you invite them.
+
+In our test no mail server was set up. The link was still created and the candidate was placed in the pipeline, but the email itself failed without an on-screen warning. Check the candidate's **Mail Log** tab to see whether a mail went out.

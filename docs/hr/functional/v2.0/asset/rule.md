@@ -1,11 +1,17 @@
 # **Asset Rule**
 
-Open **Settings** with the gear icon, then **Assets → Asset Rule**. The page applies to the company currently selected and says so at the top. It is described as *Configure asset-related rules*.
+The Asset Rule setting decides whether a fine can be added when an asset is returned.
 
-![Asset rule](media/asset-rule.png)
+![Asset Rule settings page](media/asset-rule.png)
 
-1. **Asset Fine**, with **Enable Asset Fine**: *Enabling this allows adding a fine for an employee when an asset is returned.* **Off** in the demo.
+*The one asset setting: whether a return can add a fine.*
 
-::: info Not tested
-The switch was not changed, so how an asset fine is entered or charged is not described.
-:::
+**Settings → Assets → Asset Rule** (needs `asset.view_assetgeneralsetting`, or
+`asset.change_assetgeneralsetting` to edit) is a page titled **Asset Rules**
+with one **Asset Fine** section, and a banner saying the setting is for the
+selected company only. It holds one setting per company:
+
+- **Enable Asset Fine**: a toggle that saves as soon as it is switched. When
+  on, and the Payroll module is installed, the return form shows an **Add
+  Fine** button against the employee. People who can only view the page see
+  the toggle but cannot change it.

@@ -3,6 +3,31 @@ import fs from "fs"; // Node.js file system module
 import { fileURLToPath, URL } from "node:url"; // URL utilities from Node.js
 import { logPlugin } from "./vitepress-plugin-log"; // Import the custom plugin
 import { defineConfig } from "vitepress";
+import { execFileSync } from "node:child_process";
+import path from "node:path";
+import { crmHeadings } from "./crm-headings.mjs";
+
+// "Last updated" comes from git. A page that is new or edited but not yet committed has no
+// date, or the date of an older commit, so for those pages use the file's own modified time.
+// On a clean checkout (Vercel) nothing is dirty and the git dates are used as they are.
+const dirtyDocs = new Set();
+try {
+  const out = execFileSync("git", ["status", "--porcelain=v1", "-z", "-uall", "--", "docs"], {
+    encoding: "utf8",
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  const parts = out.split("\0");
+  for (let i = 0; i < parts.length; i++) {
+    const entry = parts[i];
+    if (entry.length < 4) continue;
+    const code = entry.slice(0, 2);
+    if (code.includes("D")) continue;
+    if (code.includes("R") || code.includes("C")) i++; // the next token is the old name
+    dirtyDocs.add(entry.slice(3));
+  }
+} catch {
+  // not a git checkout: keep VitePress's own dates
+}
 
 // Read and parse the JSON5 files for the sidebars
 const hrTechSidebarPathv2 = "./docs/hr/technical/v2.0/sidebar.json5";
@@ -33,7 +58,10 @@ export default defineConfig({
     'http://localhost:8000'
   ],
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }]
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
+    // marks the page as able to run the scroll-reveal effect before the first paint,
+    // so there is no flash of content that is about to fade in
+    ['script', {}, "(function(){try{if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('hz-js')}}catch(e){}})();"]
   ],
 
 
@@ -62,8 +90,21 @@ export default defineConfig({
     },
   },
 
+  markdown: {
+    config: crmHeadings,
+  },
+
   title: "Horilla Docs",
   lastUpdated: true,
+  transformPageData(pageData) {
+    if (!pageData.relativePath || !dirtyDocs.has("docs/" + pageData.relativePath)) return;
+    try {
+      const stat = fs.statSync(path.join("docs", pageData.relativePath));
+      pageData.lastUpdated = Math.round(stat.mtimeMs);
+    } catch {
+      // keep whatever VitePress found
+    }
+  },
   optimizeDeps: {
     include: ["vitepress/theme"],
   },
@@ -78,6 +119,11 @@ export default defineConfig({
     },
     search: {
       provider: "local",
+      options: {
+        translations: {
+          button: { buttonText: "Search documentation…", buttonAriaLabel: "Search documentation" },
+        },
+      },
     },
     logo: {
       light: "/logo-icon.png",
@@ -101,8 +147,7 @@ export default defineConfig({
       {
         text: "Docs",
         items: [
-          { text: "HR", link: "/hr/functional/v1.0/" },
-          { text: "HR (v2.0)", link: "/hr/functional/v2.0/" },
+          { text: "HR", link: "/hr/functional/v2.0/" },
           { text: "CRM", link: "/crm/functional/v1.0/" },
           { text: "HR Technical", link: "/hr/technical/v2.0/" }
         ]
@@ -132,7 +177,7 @@ export default defineConfig({
 
     // Sidebar configuration
     sidebar: {
-      "/": hrFuncSidebarv1,
+      "/": hrFuncSidebarv2,
       "/hr/functional/v1.0/": hrFuncSidebarv1,
       "/hr/functional/v2.0/": hrFuncSidebarv2,
       "/crm/functional/v1.0/": crmFuncSidebarv1,

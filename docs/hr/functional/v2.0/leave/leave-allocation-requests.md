@@ -1,43 +1,51 @@
 # **Leave Allocation Request**
 
-A **leave allocation request** asks for extra days to be added to someone's balance for a leave type. It is different from a leave request, which asks to be away on certain dates. Open it from **Leave → Leave Allocation Request**.
+Allocation requests add days to a balance. They change how many days a person has, not when they are away.
 
-## **The page**
+An allocation request asks for extra days on a balance. For example someone asks for more Casual Leave, or HR tops up Sick Leave after it is used. It changes how many days a person has, not when they are away.
 
-![Leave allocation requests](media/leave-allocation-requests.png)
+Go to **Leave → Leave Allocation Request**. The first tab, **My Leave Allocation Request**, lists your own requests. The second, **Leave Allocation Requests**, lists everyone's. HR sees all, and managers see their team.
 
-The page has two tabs:
+![Leave Allocation Requests tab with search, filter, actions, create, status chips and row actions](media/allocation-list.png)
 
-- **My Leave allocation request**: requests you raised yourself.
-- **Leave allocation requests**: the requests of other people. This is the tab an administrator or manager works from.
+1. The tabs
+2. Search
+3. Filter
+4. Actions
+5. Create
+6. Select
+7. The status chips
+8. The row actions
 
-On the second tab:
+The columns are Employee, Leave Type, Requested Days, Created By, Status, Description and Comment. The coloured chips filter by **Rejected**, **Requested** and **Approved**. You can filter by leave type, employee, creator, a range of days or status.
 
-1. **Search** box.
-2. **Filter** by **Name or Badge ID**, **Leave Type**, **Requested Days Up To**, **Requested Days More Than** and **Status** (*Requested, Approved, Rejected*); the **Work Info** section adds **Employee** and **Created By**.
-3. **Actions** offers **Bulk Allocate Leave**.
-4. **Create** opens the request form.
+**Actions** holds the bulk options. Tick the rows you want (or use **Select** to pick them all), then choose **Bulk Approve**, **Bulk Reject** or **Delete** to apply it to every ticked request at once. HR with the right permission also gets **Bulk Allocate Leave**. It gives the same number of days of one leave type to many employees at once, with a description and an **Approve** switch that approves each request as it is made.
 
-The coloured status dots (**Rejected**, **Requested**, **Approved**) filter by status. In the demo the list is empty and reads **No records available at the moment**.
+The row icons are **Approve**, **Reject**, **Edit** and **Delete**. Approve works while the request is *Requested*. Reject works while it is *Requested* or *Approved*. Edit and Delete work only while it is *Requested*.
 
-## **Create an allocation request**
+## **Request an allocation**
 
-![Create allocation request](media/leave-allocation-create.png)
+![Create allocation request form](media/allocation-create-form.png)
 
-| Field | Required | Notes |
-|---|---|---|
-| **Leave Type** | Yes | Maternity, Sick, Casual or Compensatory Leave Type in the demo. |
-| **Employee** | Yes | Who the days are for. |
-| **Requested Days** | No | How many days to add. |
-| **Attachment** | No | Supporting file. |
-| **Description** | Yes | Why the days are needed. |
 
-Click **Save** to submit the request.
+*The allocation request form.*
 
-## **Bulk allocation**
+- **Leave Type** — the leave type you want extra days on. It does not offer the compensatory type, because those days are earned through [compensatory requests](/hr/functional/v2.0/leave/compensatory-leave-requests).
+- **Employee** — defaults to you. Managers and people with permission can pick someone they manage.
+- **Requested Days** — how many extra days you are asking for.
+- **Attachment** — an optional supporting file.
+- **Description** — why you need the days. It is required.
 
-**Actions → Bulk Allocate Leave** is for giving the same leave type and number of days to several employees at once.
+Every request starts as *Requested* and waits for a manager or HR.
 
-::: info Not tested
-Approving, rejecting and bulk-allocating were not exercised, because the demo has no allocation requests to act on and these actions change balances. How a decision affects the balance is not described here.
-:::
+## **Approve or reject**
+
+![Details of a waiting allocation request with Approve, Reject, Edit and Delete buttons](media/allocation-detail.png)
+
+1. The employee
+2. The fields
+3. The buttons
+
+The details show the days requested, the leave type, the created date, who created it and the description. A **View attachment** button appears when a file was added, and a rejected request also shows its **Reason for Rejection**. For a request that is already decided, the buttons that no longer apply are greyed out.
+
+**Approve** adds the days straight to the employee's available days and tells them. If they have no balance of that type yet, one is created. **Reject** asks for a reason first. Rejecting a request that was already approved takes the days back out, but never below zero. In the ledger the change shows as a **Balance updated** row. The dashboard's **Pending Allocation Requests** card links here, filtered to *Requested*.

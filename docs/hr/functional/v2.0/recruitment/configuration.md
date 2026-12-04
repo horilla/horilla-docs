@@ -1,33 +1,37 @@
 # **Recruitment Configuration**
 
-**Recruitment → Configuration** defines the stages candidates pass through, the reasons for rejecting them, and the skills list. It has three tabs.
+**Recruitment Configuration** holds the lists the module uses, such as rejection reasons and skills, and the recruitment settings.
 
-## **Stages**
+## **Configuration**
 
-![Recruitment configuration](media/recruitment-configuration.png)
+Go to **Recruitment → Configuration**. There are two tabs.
 
-*Define the recruitment pipeline stages.*
+![Configuration Rejection Reasons tab](media/configuration-rejection-reasons.png)
 
-1. The tabs, with a count on each (6 stages, 2 rejection reasons, 0 skills in the demo).
-2. **Create** adds a stage.
-3. The table: **Title, Managers, Type** and **Actions** (**Duplicate**, **Edit**, **Remove**).
+1. The tabs
+2. Create
+3. The list of reasons
+4. Edit and delete icons
 
-| Field | Required | Notes |
-|---|---|---|
-| **Stage Managers** | Yes | Employees responsible for the stage. |
-| **Stage** | Yes | The stage's name. |
-| **Stage Type** | | **Initial, Applied, Test, Interview, Cancelled** or **Hired**. The same six names appear as the stages on the dashboard funnel. |
+**Rejection Reasons** are the reasons offered when you reject a candidate. Each has a title and a description. Examples in the demo are *Not aligned with team needs*, *Withdrew application* and *Position filled*.
 
-## **Rejection Reasons**
+![Configuration Skills tab](media/configuration-skills.png)
 
-![Rejection reasons](media/rejection-reasons.png)
+1. The Skills tab
+2. Create
+3. The skills
+4. Edit and delete icons
 
-*Define reasons for rejecting a candidate.* The table lists **Rejection Reasons, Description** and **Actions**. The form has a **Title** (required) and a **Description**.
+**Skills** is the list used on job openings and to rank resumes in Resume Shortlisting. Skill names are saved with a capital first letter.
 
-## **Skills**
+Stages are not managed here any more. Build and edit them in the opening wizard.
 
-*Manage the list of skills available for candidates and employees.* The tab is empty in the demo (*No records available at the moment*). The form has just a **Title** (required). Skills chosen here are offered in the **Skills** field of a [job opening](/hr/functional/v2.0/recruitment/job-openings).
+## **LinkedIn**
 
-::: info Not tested
-Creating, duplicating and removing stages, reasons and skills were not exercised. Removing a stage that candidates are in was not tried.
-:::
+Go to **Settings → Integrations → LinkedIn**.
+
+![LinkedIn Integration settings with an Enable Linkedin switch](media/settings-linkedin.png)
+
+1. The Enable Linkedin switch
+
+Turn it on to post openings to LinkedIn from Horilla. Add your LinkedIn account in the same settings area. Horilla checks the access token against LinkedIn and the email must match. After that, an opening's step 1 shows **Post on LinkedIn** and **LinkedIn Account**. We did not post to a live LinkedIn account in our test, so this part is described from the product code.

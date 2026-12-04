@@ -1,31 +1,36 @@
 # **Onboarding Dashboard**
 
-The Onboarding Dashboard summarises onboarding progress. Open it from **Onboarding → Dashboard**. **Customize** opens a panel to choose the widgets.
+The **Onboarding Dashboard** shows how many candidates are in onboarding, how many reached the final stage and which tasks are stuck.
 
-![Onboarding dashboard](media/onboarding-dashboard.png)
+Go to **Onboarding → Dashboard**. It opens on the current month.
 
-1. **Customize** opens the widget panel.
-2. Four summary cards:
+![Onboarding dashboard with period buttons, KPI cards, offer letter status and managing tasks](media/dashboard-top.png)
 
-   | Card | Reads in the demo | Caption |
-   |---|---|---|
-   | **Onboarding** | 0 | *0 in progress* |
-   | **Completed** | 1 | *Finished onboarding* |
-   | **Task Completion** | 0% | *0/0 done* |
-   | **Recruitments** | 2 | *Active hiring* |
+1. The period buttons
+2. Customize
+3. The four KPI cards
+4. Offer Letter Status
+5. Managing Tasks
 
-3. **Onboarding Stage Pipeline** (*Candidates per stage*), or **No onboarding stages**.
-4. **Task Status** (*All onboarding tasks*), or **No tasks**.
+Choose **Today**, **This Week**, **Last Week**, **This Month**, **Last Month** or **This Year**, or pick your own dates. The cards show:
 
-![More onboarding widgets](media/onboarding-dashboard-more.png)
+- **Onboarding Candidates** is the number of candidates in onboarding.
+- **Candidate Rate in Final Stage** is the share who have reached the final stage, with a count such as 0/2 finished.
+- **Stucked Tasks** counts tasks marked *Stuck*.
+- **Portal Incomplete** counts candidates who were sent the portal link and have not finished it.
 
-1. **Completion Trend** (*Onboarding completions, last 6 months*) charts completions per month.
-2. **Onboarding Candidates** lists candidates being onboarded, with **View all**, or **No onboarding candidates**.
-3. **My Tasks** lists onboarding tasks assigned to you, or **No tasks assigned to you**.
-4. **Portal Access** (*No portal data* in the demo).
+**Offer Letter Status** is a donut of all candidates by status (Not Sent, Sent, Accepted, Rejected, Joined). **Managing Tasks** lists the tasks assigned to you for the period.
 
-The page also has **By Recruitment** and **By Job Position** widgets (*Candidates per recruitment* and *per position*), which read **No data** in the demo.
+![By Job Position and Candidates in Final Stage charts](media/dashboard-charts.png)
 
-::: info Not tested
-Most widgets are empty in the demo because no candidate is currently in onboarding, so their populated appearance is not shown.
-:::
+1. By Job Position
+2. Candidates in Final Stage
+
+**By Job Position** shows how many candidates are in onboarding for each position. **Candidates in Final Stage** counts those who have reached the final stage, by job position. In our screenshot nobody has reached the final stage yet, so that chart has no bars.
+
+Click **Customize** to switch charts on or off. **Save** keeps your layout and **Reset** restores the original.
+
+![Customize Dashboard panel with three switches](media/dashboard-customize.png)
+
+1. The widgets with their switches
+2. The Reset and Save buttons

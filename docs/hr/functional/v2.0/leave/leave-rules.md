@@ -1,34 +1,24 @@
-# **Leave Rules and Weekly Off Days**
+# **Leave Rules**
 
-Two Settings pages belong to the Leave module. Open Settings with the gear icon in the top bar.
+Two company-wide switches control compensatory leave and requests for past dates.
 
-## **Leave Rules**
+Two company-wide switches live in **Settings → Leave → Leave Rules**. Which sections you see depends on your permissions, and the switches apply to the company you have selected.
 
-**Settings → Leave → Leave Rules** has module-wide switches. The page applies to the company currently selected, and says so at the top (*You are currently setting these settings for the Your Company company specifically*).
+![Leave Rules settings with the compensatory leave switch, the compensatory leave type card and the past leave restriction switch](media/leave-rules.png)
 
-![Leave rules](media/leave-rules.png)
+1. Compensatory Leave Request
+2. The Compensatory Leave Type card
+3. Restricts Past Date Leave Request Creation
 
-1. **Compensatory Leave**, with the switch **Compensatory Leave Request**: *By enabling this compensatory leave feature will available on Leave.* In the demo this is **off**, which is why **Compensatory Leave Requests** does not appear in the Leave menu.
-2. **Past Leave Restriction**, with the switch **Restricts Past Date Leave Request Creation**: *By enabling this only admins and managers can create leave requests for the past dates.* In the demo this is **on**.
+**Compensatory Leave Request.** This section needs the Attendance module. When on, employees can claim leave for work on a day off. The page reloads and tells you whether it was enabled or disabled. While it is on, the **Compensatory Leave Type** card shows. Click it to open and edit the type. It is created for you the first time the page opens, and there is only one.
+
+| When compensatory leave is | What you get |
+|---|---|
+| **On** | The Compensatory Leave Requests menu item, the dashboard card, and the leave type in lists, assign pickers and balance cards. |
+| **Off** | None of those. Existing requests and balances are kept but hidden. |
+
+**Restricts Past Date Leave Request Creation.** When on, a request whose start date is **before today** is refused with *Requests cannot be made for past dates.* It is checked whenever a request is created or edited, for employees and for managers adding a request for someone else. Superusers are exempt. Allocation requests are not affected.
 
 ## **Weekly Off Days**
 
-**Settings → Organization → Weekly Off Days** defines recurring company-wide days off, based on the week of the month and the weekday. The page reads *Define recurring company-wide off days based on the week and weekday*.
-
-![Weekly off days](media/weekly-off-days.png)
-
-1. **Create** adds a rule.
-2. The table lists **Based On Week, Based On Week Day, Company** and **Actions** (**Edit** and **Delete**).
-
-The demo has three rules: **Fourth Week / Saturday**, **Second Week / Saturday** and **All / Sunday** (every Sunday).
-
-To add one, click **Create** and choose:
-
-| Field | Required | Choices |
-|---|---|---|
-| **Based On Week** | No | **All, First Week, Second Week, Third Week, Fourth Week, Fifth Week** |
-| **Based On Week Day** | Yes | **Monday** to **Sunday** |
-
-::: info Not tested
-Changing a switch or saving a weekly off day were not exercised, since they affect the whole demo. How weekly off days change attendance and leave day counts is not described here.
-:::
+The other Settings page of the Leave module is **Settings → Organization → Weekly Off Days**. It has its own page: [Weekly Off Days](/hr/functional/v2.0/leave/weekly-off-days).

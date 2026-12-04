@@ -2,27 +2,36 @@
 
 This page covers signing in, finding your way around, and the controls in the top bar. Everything here is the same on every page of Horilla.
 
+::: info About this page
+Written for Horilla 2.4.0. The screenshots were taken on the demo company, "Lakeside Works Inc.", signed in as the administrator. Where something was read from the product code and not run, the text says so.
+:::
+
 ## **Signing in**
 
-Open your Horilla address in a browser. The sign-in page asks for a **Username** and a **Password**, then **Sign In**.
+Open your Horilla address in a browser.
 
-- The sign-in page has no "forgot password" link.
-- The public demo also shows a banner with demo credentials. That banner belongs to the demo.
-- After a successful sign-in you land on the [Dashboard](/hr/functional/v2.0/dashboard).
+![The sign-in page](getting-started/media/sign-in.png)
 
-::: tip First visit
-The first time you open the dashboard, Horilla shows a short **Welcome to Horilla** tour. Press **Esc** to close it. You can reopen it any time from the top bar (see **Take a tour** below).
+1. **Username**: your sign-in name.
+2. **Password**: the eye icon at the right end shows or hides what you type.
+3. **Forgot Password ?** starts a password reset.
+4. **Sign In** logs you in.
+
+After a successful sign-in you land on the [Dashboard](/hr/functional/v2.0/dashboard).
+
+::: info Wording in newer code
+In the source of 2 December 2026 the sign-in button is labelled **Secure Sign-in**, and the **Forgot password?** link is hidden on a brand-new installation that is still being set up. This is read from the source; we did not run it.
 :::
 
 ## **The sidebar**
 
 The sidebar on the left is the main way to move around. It lists one entry per module:
 
-**Dashboard, Employee, Attendance, Leave, Payroll, Recruitment, Onboarding, Offboarding, Performance, Project, Assets, Tickets, Reports.**
+**Dashboard, Employee, Attendance, Leave, Payroll, Recruitment, Onboarding, Offboarding, Surveys, Performance, Project, Assets, Tickets, Reports.**
 
 Click a module to open its pages, for example **Leave** opens **Dashboard, My Leave Requests, Leave Requests** and so on. Which pages appear depends on your permissions.
 
-At the top of the sidebar a lock icon pins it open or lets it collapse when the pointer leaves it. The bottom of the sidebar shows the Horilla version (for example **Version 2.1.8**), which is worth quoting when you contact support.
+At the top of the sidebar a lock icon pins it open or lets it collapse when the pointer leaves it. The bottom of the sidebar shows the Horilla version (**Version 2.4.0** in the demo), which is worth quoting when you contact support.
 
 ## **The top bar**
 
@@ -30,11 +39,11 @@ At the top of the sidebar a lock icon pins it open or lets it collapse when the 
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | **Check In** | Records your check-in for attendance. Attendance is covered in its own chapter. |
+| 1 | Check-in clock | Records your check-in for attendance. It reads **00:00:00** here because nobody is checked in. Attendance is covered in its own chapter. |
 | 2 | Moon / light icon | Switches between the light and dark appearance. Your choice is remembered. |
 | 3 | Gear | Opens **Settings**, starting at **System Preferences**. |
-| 4 | Help icon (**Take a tour**) | Opens **Product Tours**: **Getting Started** and **Dashboard Highlights**. |
-| 5 | Bell | Opens your notifications. |
+| 4 | Help icon (**Take a tour**) | Opens **Product Tours**. |
+| 5 | Bell | Opens your notifications. The red number is how many you have not read. |
 | 6 | Building icon | Switches company. |
 | 7 | Your name | Opens the profile menu. |
 
@@ -42,29 +51,37 @@ At the top of the sidebar a lock icon pins it open or lets it collapse when the 
 
 ![Product tours panel](getting-started/media/product-tours.png)
 
-The panel lists the guided tours that are available: **Getting Started** and **Dashboard Highlights**. A tour that is open can be closed with **Esc**.
+1. The **Product Tours** list. The demo shows three tours: **Getting Started**, **Welcome to Lakeside HR** and **Dashboard Highlights**. Click a tour to start it. **Welcome to Lakeside HR** is a custom tour that was added to the demo; tours are managed under [Product Tours](/hr/functional/v2.0/settings/product-tours) in Settings.
+
+A tour that is open can be closed with **Esc**.
+
+::: tip First visit
+The first time you open the dashboard, Horilla may show a short **Welcome** tour. Press **Esc** to close it. You can reopen it any time from the help icon.
+:::
 
 ### **Notifications**
 
 ![Notifications panel](getting-started/media/notifications.png)
 
-The bell opens your notifications. The **All** tab lists them; when there is nothing new it reads **All Caught Up! You have no new notifications at the moment**. The panel also offers **Clear All** and a **View all Notification** link.
+1. The **Notifications** panel lists your notifications, newest first. Each one shows the message, how long ago it arrived and who sent it. The panel scrolls, and a **View all Notification** link at the bottom opens the full list.
+2. Three icons at the top: **Notification Sound**, **Mark All as Read** and **Clear Notifications** (names read from the product code; we did not click them, because they change what the demo user sees).
+3. One notification, here a task reminder from the Onboarding module.
 
 ### **Switching company**
 
 ![Company switcher](getting-started/media/company-switcher.png)
 
-One Horilla installation can hold several companies. The building icon lists them: in the demo they are **All Company, Your Company, Your Company Inc.** and **Your Company Ltd.** A tick marks the company you are working in, and the dashboard repeats it as **Company: Your Company** under the page title.
+1. The list of companies. One Horilla installation can hold several companies. In the demo they are **All Company** and **Lakeside Works Inc.**; a tick marks the company you are working in. The dashboard repeats the choice as **Company: Lakeside Works Inc.** under the page title.
 
 ### **Your profile menu**
 
 ![Profile menu](getting-started/media/profile-menu.png)
 
-Click your name to open the menu:
-
-- **My Profile** opens your own employee record.
-- **Change Username** and **Change Password** are for changing your sign-in details. On the public demo both entries are greyed out with a lock icon.
-- **Logout** ends your session.
+1. Your name and photo. Click them to open the menu. The dot beside the photo is your check-in status.
+2. The menu:
+   - **My Profile** opens your own employee record.
+   - **Change Username** and **Change Password** are for changing your sign-in details.
+   - **Logout** ends your session.
 
 ## **My views and organisation views**
 

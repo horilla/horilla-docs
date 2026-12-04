@@ -1,45 +1,104 @@
-# **Payslips**
+# **Payslips and Batches**
 
-**Payslips** lists every generated payslip and is where payslips are generated, reviewed, sent and exported. Open it from **Payroll → Payslips**.
+**Payslips** lists every payslip and every batch, and is where you review, approve, pay, send and edit them. Open it from **Payroll → Payslips**.
 
-## **The page**
+## **The Payslips tab**
 
-![Payslips](media/payslips.png)
+Go to **Payroll → Payslips**. The page has two tabs, **Payslips** and **Batches**.
 
-1. **Search** box.
-2. **Filter** opens a panel with **Name or Badge ID, Employee, Status** (*Draft, Review Ongoing, Confirmed, Paid*), **Batch** and **Mail Sent** (*Unknown, Yes, No*). **Advanced** adds **Start Date** and **End Date** ranges and gross-pay, deduction and net-pay limits (each *less or equal* and *greater or equal*), and you can **Group By**.
-3. **Actions** offers **Generate**, **Payslip Report**, **Send Via Mail**, **Export** and **Delete**.
-4. **Create** opens the bulk payslip form.
-5. The coloured dots (**Draft, Review Ongoing, Confirmed, Paid**) filter the list by status.
-6. The table: **Employee, Start date, End Date, Batch, Gross Pay, Deduction, Net Pay, Status** and **Actions** (**Download**, **Send via mail**, **Remove**). Amounts carry a **$** sign in the demo.
+![Payslips list with tabs, toolbar, status chips and row actions](media/payslips-list.png)
 
-The demo holds 132 payslips over three pages, in the batch **Demo Payroll - Oct 2026** (2026-10-01 to 2026-10-28).
+1. The Payslips and Batches tabs
+2. Search, filter, actions and Generate
+3. The status chips
+4. The row actions
 
-## **Generate payslips**
+The columns are End Date, Employee, Start date, Batch, Gross Pay, Deduction, Net Pay, History and Actions. The status shows as a coloured bar at the start of each row (grey for Draft, orange for Review Ongoing, blue for Confirmed, green for Paid), and the status column appears on the batch page. A payslip moves through four statuses: **Draft**, **Review Ongoing**, **Confirmed** and **Paid**. Each row has icons to download the PDF, send it by email and delete it. The demo holds 137 payslips in all. A paid payslip cannot be deleted or edited. The filter panel adds start and end date, mail sent, and gross, deduction and net pay ranges.
 
-**Create** and **Actions → Generate** open the same **Bulk Payslip** form.
+## **The Batches tab**
 
-![Bulk payslip](media/bulk-payslip.png)
+![Batches tab with the current pay period and a list of batches](media/payslip-batches-tab.png)
 
-| Field | Notes |
-|---|---|
-| **Batch Name** | A name for the group of payslips, for example *Payroll - Nov 2026*. |
-| **Employee** | One or more employees. The picker has a **Filter** to narrow the list. |
-| **Start Date**, **End Date** | The pay period. The start defaults to the first of the month and the end to today. |
+1. The tabs
+2. The current pay period and its Change link
+3. The toolbar
+4. The batches
 
-Click **Generate Payslips**.
+Each batch row shows Batch, Period, Pay date, People, Gross, Deductions, Net and Status. Click a batch to open it. The demo has six batches: August, September and October 2026 (Paid), November 2026 (In Review), a cancelled first attempt at November, and an empty December 2026 batch in Draft.
 
-## **Payslip statuses**
+## **A batch**
 
-| Status | Where you see it |
-|---|---|
-| **Draft** | Status column, status dots, dashboard pipeline |
-| **Review Ongoing** | Shown as **Review** on the dashboard pipeline |
-| **Confirmed** | Status column, status dots, dashboard pipeline |
-| **Paid** | Status column, status dots, dashboard pipeline |
+![Batch page with status, totals and payslips](media/batch-detail.png)
 
-In the demo, most payslips are **Review Ongoing**, one is **Confirmed** and none is **Paid**.
+1. The batch name, status and dates
+2. The search, filter and Actions toolbar
+3. The totals band
+4. The status chips
+5. The row actions
 
-::: info Not tested
-Generating, confirming, sending, downloading and deleting payslips were not exercised. How a payslip moves from one status to the next, and what **Paid** triggers, is not described here. Recording a status is not the same as making a payment.
-:::
+The totals band shows the number of payslips, gross, deductions, net, how many **need a look** (net pay of zero or below) and how many **failed** to generate. Fix any that need a look before approving.
+
+![Batch Actions menu](media/batch-actions-menu.png)
+
+1. The Actions button
+2. Its menu
+
+*The menu holds Payslip Report, Send Via Mail, Export and Delete.*
+
+![Batch Change Status menu](media/batch-change-status-menu.png)
+
+1. The status choices
+
+*For an In Review batch they are Mark As Draft, Mark As Approved, Mark As Paid and Mark As Cancelled.*
+
+A batch can be **Draft**, **In Review**, **Approved**, **Paid** or **Cancelled**. Use **Change Status** (below the toolbar) to move it; the choices depend on where the batch is now. A paid batch offers only **Mark As Approved**. When you mark a batch paid, all its payslips become Paid. A cancelled run can be reopened. Deleting a batch's last payslip takes you back to the batch list.
+
+**Mark As Approved** on a paid batch undoes the payment. In the demo we only opened the confirmation (on the paid October 2026 batch) and cancelled it, because confirming would change real payslips.
+
+![Confirmation to undo the payment](media/batch-undo-payment.png)
+
+1. The question
+2. "Undo the payment? The payslips go back to confirmed." and the OK button
+
+After you press OK, the payslips return to Confirmed and can be edited again.
+
+## **One payslip**
+
+Click a payslip to open it.
+
+![Payslip with earnings, adjustments, deductions, net pay and tax working](media/payslip-detail.png)
+
+1. The mail, download and edit icons
+2. The employee and pay details
+3. Earnings
+4. Salary Adjustments and Deductions
+5. Net Pay
+6. The Tax Working panel
+
+The top band shows the badge ID, name, department and bank account. Next to the mail, download and edit icons a drop-down shows the payslip's status (*Confirmed* in the example). Below it are the **Contract Basic**, the **Adjusted Basic** (after unpaid leave), the **Paid Days** out of the days in the period, **Loss of Pay Days** and the **Taxable Gross**.
+
+- **Earnings** lists basic pay and every allowance, ending in **Gross Pay**.
+- **Salary Adjustments** shows loss of pay and what it cost.
+- **Deductions** lists pre-tax deductions, other deductions and **Income Tax**, ending in **Total Deductions**.
+- **Net Pay** is Gross Pay minus Total Deductions.
+
+In the example (Tom Becker, November 2026) the earnings include an approved travel reimbursement and the deductions include a car repair loan instalment taken before tax. The **Tax Working** panel explains the income tax. For his Single filing status it takes the taxable gross for the period (11,191.67), multiplies it by 12 pay periods (134,300.04), subtracts the standard deduction of 15,000, applies the slabs and divides by 12 again, which gives 1,794.33. It also lists what was left out of the equation, such as non-taxable allowances. Hover over the small information icons next to a line to see how that line was worked out. Click the mail icon to send the payslip by email or the download icon for the PDF.
+
+## **Edit a payslip**
+
+While a payslip is not paid, the pencil icon (*Edit or add components*) lets you correct it.
+
+![Edit payslip components window](media/payslip-edit-components.png)
+
+1. The earnings
+2. The tick boxes that leave a line off
+3. The deductions
+4. Add a line to this payslip
+5. The live preview
+6. Save
+
+Change any amount, or tick a line to leave it off this payslip. When the employee has loss of pay, a **Salary Adjustments** block with the loss of pay line appears beside the deductions; this payslip has none. Use **Add a line to this payslip** for a one-off earning or deduction. The preview band shows the new gross pay, taxable gross, total deductions and net pay before you save, and **How The Income Tax Is Worked Out** opens the working for the new figures. Basic pay and loss of pay move opposite to each other, since loss of pay is taken off basic pay.
+
+## **CTC Down payslips**
+
+On a CTC Down payslip that comes in below the CTC, the page explains why and names the cause of any gap.

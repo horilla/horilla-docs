@@ -1,43 +1,85 @@
-# **Policies & Discipline**
+# **Policies and Discipline**
 
-This page holds company policies, FAQs, and the record of disciplinary actions. Open it from **Employee → Policies & Discipline**. It has four tabs: **Policies, FAQ, Disciplinary Actions** and **Disciplinary Action Type**.
+**Policies & Discipline** holds company policies, an FAQ, disciplinary actions and penalties.
+
+Go to **Employee → Policies & Discipline**. There are four tabs: **Policies**, **FAQ**, **Disciplinary Actions** and **Penalty**.
 
 ## **Policies**
 
-![Policies](media/policies.png)
+![Policies tab with a grid of policy cards](media/policies-list.png)
 
-1. The tabs.
-2. **Create** adds a policy. The page describes itself as *Create and manage company policies shared with employees.*
-3. Each policy is a card with a category, a title, a **Purpose** and a **Body** excerpt, and a **View Policy** link. The demo has policies such as **Code of Conduct Policy** and **Information Security Policy**.
+1. The tabs
+2. Search and Create
+3. A policy card
+4. The edit and delete icons
+5. View Policy
 
-To add a policy, click **Create**. The form has **Title** (required), **Body** (a rich-text editor that accepts links, images and video), **Employees**, **Department** and **Job Position** to say who the policy applies to, and **Attachements** for files.
+Each card is a company policy with a title and a rich-text body. **View Policy** opens it in full, with its attachments. PDFs and images preview inline.
+
+![Policy Creation form](media/policies-create-form.png)
+
+1. Title
+2. Body
+3. Attachments
+4. Publish to all
+5. Save
+
+**Publish to all** shows the policy to every employee. Without it only people with permission to view policies can see it. It is quietly left out of everyone else's list.
 
 ## **FAQ**
 
-Frequently asked questions grouped by topic, for example *Guidance for access, devices, and technical support* and *Guidance for benefits, payslips, and payroll support*. The tab has **Actions** and **Create**.
+![FAQ categories](media/policies-faq.png)
+
+1. The tabs
+2. Actions and Create
+3. The FAQ categories
+
+FAQs are grouped into categories. In the sample company they are US Benefits, PTO and Time Off, Expense Reports, Payroll and Taxes, and IT and Equipment. Click **View FAQs** on a card to read or add the questions in it.
 
 ## **Disciplinary Actions**
 
-![Disciplinary actions](media/disciplinary-actions.png)
+![Disciplinary Actions tab](media/policies-disciplinary-actions.png)
 
-*Record and track disciplinary incidents for employees.* The table lists **Employee, Action Taken, Login Block, Action Date, Attachments, Description** and **Actions** (**Duplicate, Edit, Delete**). The demo holds one record.
+1. The tabs
+2. Search, filter and Create
+3. The list
+4. The row actions
 
-![Record a disciplinary action](media/disciplinary-action-create.png)
+Use this tab to record warnings, suspensions or dismissals. One action can apply to several employees at once.
 
-| Field | Required | Notes |
-|---|---|---|
-| **Employees** | | One or more people. |
-| **Action** | Yes | *First Warning, Last Warning, One Month Suspension, Dismissal*, or **Dynamic create** for a new type. |
-| **Description** | Yes | What happened. |
-| **Unit in** | | **Days** or **Hours**, for a suspension period. |
-| **Days** / **Hours** | | The length, depending on the unit. |
-| **Start date** | Yes | When the action starts. |
-| **Attachment** | | A supporting file. |
+![Take An Action form](media/policies-disciplinary-action-form.png)
 
-## **Disciplinary Action Type**
+1. Employees
+2. Action
+3. Description
+4. Start date
+5. Attachment
+6. Save
 
-*Define disciplinary action types used when recording employee incidents.* The table lists **Title, Type** and **Login Block**. The demo has four, such as **First Warning** and **Dismissal**. To add one, click **Create** and give a **Title** and an **Action Type** (*Warning, Suspension* or *Dismissal*).
+The **Action** list comes from the action types in [Configuration](/hr/functional/v2.0/employee/configuration). If an action type has **Login Block** on, Horilla enforces it:
 
-::: info Not tested
-Saving a policy or disciplinary action was not exercised. What **Login Block** does to the employee's sign-in was not tested, so it is described here only by its column name.
-:::
+- A **suspension** blocks the employee's login for the number of days or hours chosen, then restores it.
+- A **dismissal** blocks the login from the start date onward.
+
+Removing someone from an action, or deleting the action, restores their access. Each employee gets a notification when an action is taken. This enforcement was read from the product code (a scheduled job checks it); we did not run a suspension.
+
+## **Penalty**
+
+![Penalty tab](media/policies-penalty.png)
+
+1. The tabs
+2. Search, filter and Create
+3. The penalties
+
+Penalties are charged for late arrivals, early departures and leave. The columns are Employee, Penalty Type, Applied For, Date, Leave Type, Deduct Leave, Deducted From CFD (carry-forward days) and Penalty amount.
+
+![Create Penalty form](media/policies-penalty-form.png)
+
+1. Employee
+2. Leave Type and Deduct Leave
+3. Deduct From Carryforward
+4. Penalty Amount
+5. The rules
+6. Save
+
+The form lists its own rules: pick an employee to see their leave balance, the leave type is optional when *Deduct Leave* is 0, you cannot deduct more days than they have, and the penalty amount is taken from the payslip for that date.

@@ -1,23 +1,54 @@
 # **Asset Dashboard**
 
-The Asset Dashboard summarises the asset inventory. Open it from **Assets → Dashboard**. **Customize** opens a panel to choose the widgets.
+The **Asset Dashboard** summarises the asset inventory: how many assets there are, in what state, what is waiting for approval and what is about to expire.
 
-![Asset dashboard](media/asset-dashboard.png)
+![Asset Dashboard](media/asset-dashboard.png)
 
-1. **Customize** opens the widget panel.
-2. The row of summary cards. In the demo it reads **Could not load KPIs**, so the cards could not be shown.
-3. **Asset Status** (*In use, available, unavailable*) splits the 200 assets into **In Use**, **Available** and **Not Available**.
-4. **Request Status** (*Asset requests*) splits the 3 requests into **Requested**, **Approved** and **Rejected**.
+*The full Asset Dashboard.*
 
-![More asset widgets](media/asset-dashboard-more.png)
+**Assets → Dashboard**, visible to anyone holding `asset.view_assetcategory`.
+At the top are period buttons (**Today**, **This Week**, **Last Week**, **This
+Month**, **Last Month**, **This Year**), a From / To date picker, a
+**Customize** button, and a refresh indicator with an auto-refresh toggle.
+**Customize** opens a panel to choose which chart cards are shown; the choice
+is saved in your browser only.
 
-1. **Assets by Department** (*Allocated assets ranked by department*).
-2. **Asset Age** (*Fleet age distribution*) groups assets by age band, for example *< 1 year, 2-3 years, 3-5 years*.
-3. **Expiring Soon** (*Next 30 days*) lists assets nearing their expiry with the days left, for example a **Dell** laptop in 20 days.
-4. **Recent Allocations**, or **No recent allocations**.
+Most of this page is a **current-state snapshot**, and only two things follow
+the date picker, so it is easy to misread one as the other:
 
-Two further widgets, **Assets by Category** and **Value by Category** (*Total purchase cost*), read **No data** in the demo.
+- **Follow the picker:** **Pending Requests** (requests raised in the range
+  that are still waiting for approval) and **Recent Allocations** (assets
+  allocated in the range).
+- **Never follow the picker:** everything else, namely **Total Assets**,
+  **Service Requests**, **Warranty Expiring Soon**, and every chart.
 
-::: info Not tested
-Where cards and charts lead was not checked. The summary-card row failed to load, so its contents are not described.
-:::
+## **KPI cards**
+
+- **Total Assets**: the size of the whole inventory, with a chip for each
+  status (for example "188 In Use", "7 Available", "0 Not Available").
+- **Pending Requests**: asset requests in the **Requested** status raised in
+  the selected period ("Awaiting Approval").
+- **Service Requests**: every service request still in the **Requested**
+  status, whatever the period.
+- **Warranty Expiring Soon**: assets whose warranty ends in the next 30 days.
+  Clicking it opens the Assets list with an **Expiry date** filter already
+  applied for that 30-day window, for example "30 Nov 2026 – 30 Dec 2026".
+
+## **Charts and panels**
+
+- **Asset Status**: a donut of all assets by status (In Use, Available, Not
+  Available), with the total in the middle.
+- **Request Status**: a donut of **all** asset requests by status (Requested,
+  Approved, Rejected).
+- **Assets by Category**: bars showing the share of in-use, available, and
+  not-available assets in each category.
+- **Value by Category**: total purchase cost per category, across every asset
+  (not only those bought in the picker range).
+- **Assets by Department**: assets currently held, by the holder's
+  department. It counts only holders who are active employees.
+- **Asset Age**: the fleet by age band (under 1 year, 1–2, 2–3, 3–5, and 5+
+  years).
+- **Expiring Soon**: the assets behind the warranty card, soonest first, over
+  a fixed 30-day window.
+- **Recent Allocations**: assets allocated in the selected period, with the
+  date range shown under the title.

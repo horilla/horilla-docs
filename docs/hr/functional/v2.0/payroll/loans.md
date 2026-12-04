@@ -1,29 +1,38 @@
 # **Loans & Salary Advances**
 
-This page records money lent to employees and repaid in instalments. Open it from **Payroll → Loans & Salary Advances**. It has three tabs: **Loan**, **Salary Advance** and **Fine**.
+This page records money lent to employees and repaid in instalments, and fines taken from pay. Open it from **Payroll → Loans & Salary Advances**.
 
-![Loans](media/loans.png)
+Go to **Payroll → Loans & Salary Advances**.
 
-1. The tabs. Each shows how many records it holds (in the demo, 3 loans, 1 salary advance and 1 fine).
-2. **Filter** narrows the list.
-3. **Create** adds a record on the current tab.
-4. The table: **Employee, Title, Provided Date, Installment Start Date, Total Installments, Amount, Description, Progress Bar** and **Actions** (**Edit**, **Delete**). The **Progress Bar** column shows progress on the record.
+![Loans list with Loan, Salary Advance and Fine tabs](media/loans-list.png)
 
-All three tabs have the same columns and the same form; the tab you create on decides whether the record is a loan, an advance or a fine.
+1. The three tabs
+2. Search, filter and Create
+3. The loans
+4. The progress bar
+5. The row actions
 
-| Field | Required | Notes |
-|---|---|---|
-| **Title** | Yes | A name for the record. |
-| **Employee** | Yes | Who it is for. |
-| **Amount** | Yes | The total. |
-| **Provided Date** | Yes | Defaults to today. |
-| **Description** | Yes | |
-| **Installment Amount** | No | The size of each repayment. |
-| **Total Installments** | Yes | How many repayments. |
-| **Installment Start Date** | Yes | When repayments begin. |
+There are three tabs: **Loan**, **Salary Advance** and **Fine**. They share one form and one table. A loan or advance pays the amount out to the employee and then takes it back in equal monthly instalments. A fine is only a deduction. In the demo the tabs hold 3 loans, 2 salary advances and no fines.
 
-The [dashboard](/hr/functional/v2.0/payroll/dashboard)'s **Active Loans** card shows a count and a total (here 2 and 114,000).
+![Loan form with title, employee, amount, instalments and start date](media/loan-form.png)
 
-::: info Not tested
-Saving a record was not exercised, so how instalments are taken from payslips is not shown. The **Fine** type was not examined beyond its columns and form.
-:::
+1. Title and Employee
+2. Amount and Provided Date
+3. Description
+4. Installment Amount and Total Installments
+5. Installment Start Date
+6. Settled
+7. Save
+
+Fill in the title, employee, amount, provided date and description. Then enter either the instalment amount or the total number of instalments, and the date the first instalment is taken. Switch on **Settled** to close a loan early.
+
+Click a row to see the details.
+
+![Loan details with the repayment schedule](media/loan-details.png)
+
+1. Total, paid and balance
+2. The repayment schedule
+3. The link to the payslip that took an instalment
+4. Edit and Delete
+
+In the screenshot, Brandon Lewis's commuter e-bike loan of 1,800 is repaid in six instalments of 300; two are paid, so the balance is 1,200. Each instalment shows its due date, amount and status (*Paid* or *Pending*). A paid instalment links to the payslip it was taken from. Instalments that start on the 31st stay on the last day of shorter months. Editing a loan before any instalment is paid rebuilds the whole schedule; after that only the unpaid instalments change. A loan can be deleted only until an instalment has appeared on a payslip.

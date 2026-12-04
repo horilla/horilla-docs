@@ -1,20 +1,19 @@
 # **Attendance Rules**
 
-Attendance Rules are the switches that decide how attendance is captured. Open **Settings** with the gear icon in the top bar, then **Attendance → Attendance Rules**. The page applies to the company currently selected and says so at the top. It is described as *Configure attendance tracking, check-in/out, biometric and IP restriction rules*.
+Attendance Rules holds the company-wide switches for how attendance is marked. It is a one-time company setup rather than something used day to day.
 
-![Attendance rules](media/attendance-rules.png)
+![Attendance Rules settings page](media/attendance-rules.png)
 
-1. **Check In/Check Out**, with **Enable Check In/Check Out**: *Enabling this feature allows employees to record their attendance using the Check-In/Check-Out button.* **On** in the demo.
-2. **Time Runner**, with **At-Work Tracker**: *users will be able to see their current day worked hours in live on the navbar (inside the check in button).* **Off**.
-3. **Track Late Arrival & Early Departure**: *you track the late comes and early outs of employees in their attendance.* **Off**. This feeds the [Late Arrival & Early Departure](/hr/functional/v2.0/attendance/late-early) page.
-4. **IP Restriction**, with **IP Login Restriction**: *restrict attendance marking to specific IP addresses only.* **Off**.
+*Company-wide switches for how attendance is marked.*
 
-![More attendance rules](media/attendance-rules-more.png)
+**Settings → Attendance → Attendance Rules** holds the switches below, **per company** (the company currently selected). Each section shows only if you hold its permission, and the last three only when their optional app is installed.
 
-1. **Biometric Attendance**, with **Activate Biometric Attendance**: *a new submenu called Biometric Devices will be added under the Attendance menu.* **Off**.
-2. **Face Detection**, with **Enable Face Detection**: *employees can mark their attendance using face detection.* **Off**.
-3. **Geofencing**: *Configure the location and radius within which employees are allowed to mark their attendance.* It has **Latitude**, **Longitude** and **Radius In Meters** fields, a **Start** switch (**off**) and a **Save** button.
+- **Enable Check In/Check Out**: shows the navbar button. Changing it needs `attendance.change_attendancegeneralsetting`.
+- **At-Work Tracker**: the live worked-hours counter on the button. On by default.
+- **Track Late Arrival & Early Departure** (needs `base.view_tracklatecomeearlyout`): the master switch for the flags. On by default. When off, no new flags are created and the sidebar entry is hidden.
+- **IP Login Restriction** (needs `attendance.add_attendance`): when on, an **Allowed IPs** list appears.
+- **Activate Biometric Attendance**: adds a **Biometric Devices** submenu under Attendance (needs the `biometric` app). The section shows with `base.view_biometricattendance`, but switching it needs `base.add_biometricattendance`. See [Biometric Devices](/hr/functional/v2.0/attendance/biometric-devices).
+- **Enable Face Detection**: lets employees mark attendance by face (needs the `facedetection` app). On the web it is only this switch and a small settings form. Employees register their face and mark attendance by face through the Horilla mobile app, which uses the app's API. There is no face-registration page in the browser.
+- **Geofencing**: set **Latitude**, **Longitude** and **Radius in Meters**, switch it on with **Start**, and **Save** (needs the `geofencing` app). A company's own fence overrides the global one.
 
-::: info Not tested
-No switch was changed, because each one changes attendance for the whole demo. Biometric devices, face detection and geofencing need hardware, camera and location set-up and are not walked through here.
-:::
+**Allowed IPs**: **Create** opens **Add Allowed IPs**, where **Allowed IP Addresses or Network Prefixes** takes single addresses or network prefixes such as `192.168.1.0/24` (IPv4 or IPv6). Enter them one per line, or separated by a comma **and a space**. A duplicate is rejected. Switching the restriction on with an **empty list blocks every punch**.

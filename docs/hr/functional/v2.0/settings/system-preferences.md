@@ -1,40 +1,63 @@
 # **System Preferences**
 
-System Preferences holds company-wide defaults, display formats, access controls and language settings. Each group has its own **Save** button, so saving one group does not save the others.
+**System Preferences** holds the company-wide defaults: how many rows a list shows, how dates and money are written, which languages are offered and a few switches that affect every employee. The gear icon opens this page first.
 
-![System Preferences](media/system-preferences.png)
+**Where:** Settings → General → System Preferences (`/settings/system-preferences-view/`). The gear icon opens this page.
 
-## **General Defaults (1)**
+**Who:** Each block shows only to people with the matching permission, so the page looks different for different people (see the table above). The administrator sees everything. The "About" card at the bottom shows to every signed-in user.
 
-| Field | Notes |
-|---|---|
-| Default Expire Days | Days after which an announcement expires when no expiry date is set (demo: 30) |
-| Default Records Per Page | Number of records shown per page across all list views (demo: 50) |
+The page is split into cards. This section covers every item. The five switches and the Prefix are also explained, with screenshots, in the [Employee chapter](/hr/functional/v2.0/employee): see [Settings that affect employees](/hr/functional/v2.0/employee).
 
-## **Formatting and Localization (2)**
+![System Preferences with General Defaults and Formatting and Localization](media/settings-system-preferences.png)
 
-| Field | Notes |
-|---|---|
-| Prefix | Added to every automatically generated employee badge ID, for example *PEP* in PEP0001 |
-| Currency Symbol | Symbol used for monetary values, for example $, € or ₹ |
-| Position | Whether the symbol appears before (**Prefix**) or after (**Suffix**) the amount |
-| Date Format | How dates are displayed across the system |
-| Time Format | **12 Hour** or **24 Hour** |
+1. Default Expire Days
+2. Default Records Per Page
+3. Currency Symbol and Position
+4. Date Format
+5. Time Format
 
-## **Data and Access Controls (3)**
+Each row has its own **Save** button. Save only the row you changed.
 
-| Setting | Notes |
-|---|---|
-| Restrict Login Account | Allows administrators to block or unlock employee login accounts |
-| Restrict Profile Edit | Prevents employees from editing their own profile details |
-| Work Information Tracking | Saves a history record whenever an employee's work information is updated |
-| Tracking Fields | Which work-information fields are recorded (shown as removable tags, for example Department, Job Position, Shift, Work Type) |
-| Default Export Access | Default access rule for exports |
+## **General Defaults**
 
-## **Languages and About**
+| Setting | What it does | Allowed values and default |
+|---|---|---|
+| **Default Expire Days** | How many days a new announcement stays active when its author does not set an expiry date. | A whole number, 0 or more. The sample company has 30. Kept per company. |
+| **Default Records Per Page** | How many rows list views show on one page. | A whole number, 1 or more (required). The sample shows 50. It is your own preference for the selected company; changing it does not change other people's lists (read from the product code). |
 
-Below the controls, **Languages** lists the **Enabled Languages**, and **About** shows the product name and version (**Horilla HR 2.1.8** on the demo) with a link to the release notes.
+## **Formatting and Localization**
 
-::: info Not tested
-No setting on this page was changed or saved. The effect of each switch on other modules was not observed.
-:::
+| Setting | What it does | Allowed values and default |
+|---|---|---|
+| **Prefix** | Text put in front of every new badge ID (the sample company uses `LW-`). | Up to 5 characters, required. See the [Employee chapter](/hr/functional/v2.0/employee). |
+| **Currency Symbol** | The symbol shown next to money amounts, such as `$` or the euro sign. It is part of the Payroll settings for the company. | Up to 5 characters, required. |
+| **Position** | Whether the symbol goes before the amount (**Prefix**) or after it (**Suffix**). | Prefix or Suffix. The sample uses Prefix. |
+| **Date Format** | How dates are written everywhere in Horilla for the selected company. | Eleven formats, from `30-12-2023` and `12/30/2023` to `Monday, January 1, 2023`. The field shows a row of dashes when nobody has chosen a format yet, which is the case in the sample company. |
+| **Time Format** | How times are written. | **12 Hr.** (`06:00 PM`) or **24 Hr.** (`18:00`). Dashes until someone picks one. |
+
+Date Format and Time Format only show to people who may change companies. Both save with their own **Save** button and apply to the selected company; with All Company selected, they are written to every company (read from the product code).
+
+## **Data and Access Controls**
+
+Five switches and drop-downs, all explained in the [Employee chapter](/hr/functional/v2.0/employee): **Restrict Login Account**, **Restrict Profile Edit**, **Work Information Tracking** with its **Tracking Fields** list, and **Default Export Access**. The switches save the moment you flip them (read from the page code; we did not flip them on the shared workspace). Tracking Fields has its own Save button. In the sample company all four switches are on, and ten work-information fields are tracked: Department, Job Position, Job Role, Reporting Manager, Shift, Work Type, Employee Type, Work Location, Company and Basic Salary.
+
+Two things about these switches that the page does not tell you:
+
+- **Restrict Profile Edit adds a rule to Menu Access Restrictions.** When it is on, a **Profile Edit Access** entry appears in [Menu Access Restrictions](/hr/functional/v2.0/settings/menu-access), and the person must be listed there (or hold the matching permission) to edit their own profile. Read from the product code: turning the switch on creates an empty rule, so nobody can edit their own profile until you list people there, unless they hold the matching permission. You decide who is allowed in Menu Access Restrictions.
+- **Default Export Access** is kept per company. Superusers can always export, whatever the switch says.
+
+![System Preferences scrolled down to Data and Access Controls, Languages and About](media/settings-system-preferences-more.png)
+
+1. Data & Access Controls
+2. Languages
+3. About
+
+## **Languages**
+
+**Enabled Languages** decides which languages the language switcher offers to the employees of the selected company. The list has thirteen languages (English (US), Deutsch, Espanol, Francais, Arabic, Portuguese (Brazil), Simplified and Traditional Chinese, Italian, Turkish, Ukrainian, Romanian and Russian). The sample company has only **English (US)** selected, and its top bar has no language icon. **Save Changes** stores the choice.
+
+Read from the product code: the language icon in the top bar appears only when **two or more** languages are selected. The help text says "Leave empty to enable every language", but an empty list actually hides the switcher, so select at least two languages if you want people to be able to change language.
+
+## **About**
+
+A small card with the Horilla version (here **Horilla HR 2.4.0**) and a **Release notes** link to the matching release on GitHub. Quote the version when you report a problem. Everyone who can open Settings sees it.

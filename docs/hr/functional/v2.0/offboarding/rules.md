@@ -1,14 +1,31 @@
 # **Offboarding Rules**
 
-Open **Settings** with the gear icon, then **Offboarding → Offboarding Rules**. The page applies to the company currently selected and says so at the top. It is described as *Configure how employees exit the organization*.
+**Offboarding Rules** switches resignation requests on and sets the default notice period.
 
-![Offboarding rules](media/offboarding-rules.png)
+![Offboarding Rules page with the resignation switch and notice period](media/offboarding-rules.png)
 
-1. **Resignation Request**, with **Allow Resignation Request**: *By enabling this normal users can request for their resignation progress.* **Off** in the demo.
-2. **Notice Period**, with **Default Notice Period**: *Set the default number of days an employee must serve between resignation and their last working day.* **Save Changes** stores the value.
+*The rules that shape resignations and notice periods.*
 
-In the demo the **Offboarding** menu contains only **Dashboard** and **Exit Process**, and the resignation switch is off.
+**Settings → Offboarding → Offboarding Rules** has up to two cards. It is
+visible with `offboarding.change_offboardinggeneralsetting`, or, when the Payroll
+module is installed, `payroll.change_payrollgeneralsetting`. A banner at the top
+reads "Company-specific settings: you are currently setting these settings for
+the (company) company specifically." The page opens with "Configure how
+employees exit the organization."
 
-::: info Not tested
-The switch and the notice period were not changed. How a resignation request is submitted and approved is not described, because that part of the product is not visible in the demo with the switch off.
-:::
+- **Allow Resignation Request** (needs `change_offboardinggeneralsetting` to see
+  it): the toggle saves as soon as you switch it, for the selected company.
+  **It is off by default.** When on, any employee can open the resignation form
+  and see the profile tab, and the **Resignation Letters** menu appears for
+  users with `view_resignationletter`. When off, those pages are refused and the
+  dashboard's Resignation Status chart is hidden, but existing letters are kept.
+- **Default Notice Period** (only when the Payroll module is installed): a
+  number of days (0 or more, 30 by default) saved with **Save Changes**. It sets
+  the pre-filled notice end in the approve dialog and in the Add Employee form,
+  and the End column of letters that are not approved. With an active payroll
+  contract, the contract's own notice period is used instead in the Exit
+  Process.
+
+Saving needs `add_*` permissions even though the cards are shown for `change_*`
+permissions, so a user who holds only the change permission sees the controls
+and the save is refused.
