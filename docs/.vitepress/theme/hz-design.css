@@ -1484,3 +1484,336 @@ html.hz-js .hz-guide .vp-doc h1 + p.hz-in {
     transition: none !important;
   }
 }
+
+/* ==========================================================================
+   Search dialog (Ctrl+K)
+   Restyles VitePress's local search without touching its markup: a centred
+   card with a blurred backdrop, a roomy input row, icon-tile result rows
+   (page icon for a page hit, # for a section hit), an orange selected row
+   with an Enter hint, and a quiet key-hint footer.
+   Component styles are scoped and may load after this file, so selectors
+   start with "html" and a few colour rules carry !important.
+   ========================================================================== */
+:root {
+  --hz-sr-bg: var(--vp-c-bg-elv);
+  --hz-sr-backdrop: rgba(28, 25, 23, 0.34);
+  --hz-sr-shadow: 0 30px 80px -20px rgba(28, 25, 23, 0.32), 0 10px 28px -14px rgba(28, 25, 23, 0.2);
+  --hz-sr-page: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e54f38' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/><path d='M14 3v5h5M9 13h6M9 17h6'/></svg>");
+  --hz-sr-hash: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e54f38' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 9h14M5 15h14M10 4L8 20M16 4l-2 16'/></svg>");
+  --hz-sr-page-on: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/><path d='M14 3v5h5M9 13h6M9 17h6'/></svg>");
+  --hz-sr-hash-on: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 9h14M5 15h14M10 4L8 20M16 4l-2 16'/></svg>");
+  --hz-sr-enter: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 4v7a4 4 0 0 1-4 4H4'/><path d='M9 10l-5 5 5 5'/></svg>");
+}
+.dark {
+  --hz-sr-backdrop: rgba(4, 6, 8, 0.64);
+  --hz-sr-shadow: 0 34px 90px -18px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.025);
+  --hz-sr-page: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fd6e55' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z'/><path d='M14 3v5h5M9 13h6M9 17h6'/></svg>");
+  --hz-sr-hash: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fd6e55' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M5 9h14M5 15h14M10 4L8 20M16 4l-2 16'/></svg>");
+}
+
+html .VPLocalSearchBox {
+  --hz-sr-sel: color-mix(in srgb, var(--vp-c-brand-1) 11%, var(--hz-sr-bg));
+  --vp-local-search-bg: var(--hz-sr-bg);
+  --vp-local-search-result-bg: var(--hz-sr-bg);
+  --vp-local-search-result-border: transparent;
+  --vp-local-search-result-selected-bg: var(--hz-sr-sel);
+  --vp-local-search-result-selected-border: var(--hz-brand-line);
+  --vp-local-search-highlight-bg: color-mix(in srgb, var(--vp-c-brand-1) 24%, transparent);
+  --vp-local-search-highlight-text: var(--vp-c-brand-1);
+}
+
+/* backdrop + card */
+html .VPLocalSearchBox .backdrop {
+  background: var(--hz-sr-backdrop);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  animation: hz-sr-fade 0.2s ease both;
+}
+html .VPLocalSearchBox .shell {
+  width: min(100vw - 40px, 700px);
+  margin: 11vh auto 0;
+  padding: 0;
+  gap: 0;
+  max-height: min(100vh - 22vh, 640px);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 18px;
+  background: var(--hz-sr-bg);
+  box-shadow: var(--hz-sr-shadow);
+  overflow: hidden;
+  animation: hz-sr-pop 0.22s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+@keyframes hz-sr-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes hz-sr-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.985);
+  }
+}
+
+/* input row */
+html .VPLocalSearchBox .search-bar {
+  flex: none;
+  min-height: 64px;
+  padding: 0 14px 0 20px;
+  border: 0;
+  border-bottom: 1px solid var(--vp-c-divider);
+  border-radius: 0;
+  gap: 4px;
+  transition: border-color 0.15s ease;
+}
+html .VPLocalSearchBox .search-bar:focus-within {
+  border-bottom-color: var(--vp-c-brand-1);
+}
+html .VPLocalSearchBox .search-icon {
+  margin: 0 12px 0 0;
+  font-size: 20px;
+  color: var(--vp-c-brand-1);
+}
+html .VPLocalSearchBox .search-input {
+  height: 62px;
+  padding: 0 6px 0 0;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--vp-c-text-1);
+  background: transparent;
+  outline: 0;
+}
+html .VPLocalSearchBox .search-input::placeholder {
+  color: var(--vp-c-text-3);
+  font-weight: 400;
+}
+/* the browser's own clear (x) is redundant: the dialog has its reset button */
+html .VPLocalSearchBox .search-input::-webkit-search-cancel-button,
+html .VPLocalSearchBox .search-input::-webkit-search-decoration {
+  display: none;
+  -webkit-appearance: none;
+}
+html .VPLocalSearchBox .search-actions button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 10px;
+  color: var(--vp-c-text-3);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+html .VPLocalSearchBox .search-actions button:not([disabled]):hover,
+html .VPLocalSearchBox .search-actions button.detailed-list {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1) !important;
+}
+html .VPLocalSearchBox .search-actions button.clear-button:disabled {
+  opacity: 0.35;
+}
+
+/* results */
+html .VPLocalSearchBox .results {
+  gap: 2px;
+  padding: 8px;
+  min-height: 0;
+}
+html .VPLocalSearchBox .results:empty {
+  padding: 34px 16px 38px;
+}
+html .VPLocalSearchBox .results:empty::before {
+  content: "Start typing to search the documentation";
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  color: var(--vp-c-text-3);
+}
+html .VPLocalSearchBox .no-results {
+  padding: 38px 16px;
+  font-size: 14px;
+  color: var(--vp-c-text-3);
+}
+html .VPLocalSearchBox .no-results strong {
+  color: var(--vp-c-text-1);
+  font-weight: 600;
+}
+
+html .VPLocalSearchBox .result {
+  position: relative;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  line-height: 1.35;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+}
+html .VPLocalSearchBox .result:has(.excerpt) {
+  align-items: flex-start;
+}
+html .VPLocalSearchBox .result:has(.excerpt)::after {
+  align-self: flex-start;
+  margin-top: 9px;
+}
+html .VPLocalSearchBox .result > div {
+  min-width: 0;
+  margin: 0;
+}
+/* leading tile: page icon for a page hit, # for a section hit */
+html .VPLocalSearchBox .result::before {
+  content: "";
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--hz-sr-page) center / 17px 17px no-repeat, var(--hz-tile);
+  transition: background-color 0.12s ease;
+}
+html .VPLocalSearchBox .result:has(.title:not(.main))::before {
+  background: var(--hz-sr-hash) center / 17px 17px no-repeat, var(--hz-tile);
+}
+/* trailing Enter hint on the row that Enter would open */
+html .VPLocalSearchBox .result::after {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 16px;
+  height: 16px;
+  margin-left: auto;
+  background: var(--vp-c-brand-1);
+  -webkit-mask: var(--hz-sr-enter) center / contain no-repeat;
+  mask: var(--hz-sr-enter) center / contain no-repeat;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+}
+html .VPLocalSearchBox .result.selected {
+  background: var(--hz-sr-sel);
+  border-color: var(--hz-brand-line);
+}
+html .VPLocalSearchBox .result.selected::before {
+  background: var(--hz-sr-page-on) center / 17px 17px no-repeat, var(--vp-c-brand-1);
+}
+html .VPLocalSearchBox .result.selected:has(.title:not(.main))::before {
+  background: var(--hz-sr-hash-on) center / 17px 17px no-repeat, var(--vp-c-brand-1);
+}
+html .VPLocalSearchBox .result.selected::after {
+  opacity: 1;
+  transform: none;
+}
+
+/* breadcrumb (muted) + page or heading name (strong) */
+html .VPLocalSearchBox .titles {
+  align-items: center;
+  gap: 2px 6px;
+  padding: 0;
+  font-size: 13px;
+  color: var(--vp-c-text-3);
+}
+html .VPLocalSearchBox .title-icon {
+  display: none;
+}
+html .VPLocalSearchBox .title {
+  gap: 6px;
+}
+html .VPLocalSearchBox .title .local-search-icon {
+  font-size: 14px;
+  opacity: 0.55;
+}
+html .VPLocalSearchBox .title.main {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+html .VPLocalSearchBox .result.selected .titles {
+  color: var(--vp-c-text-2) !important;
+}
+html .VPLocalSearchBox .result.selected .titles .title.main {
+  color: var(--vp-c-text-1) !important;
+}
+html .VPLocalSearchBox .titles mark,
+html .VPLocalSearchBox .excerpt mark {
+  padding: 0 2px;
+  border-radius: 4px;
+  background: var(--vp-local-search-highlight-bg);
+  color: var(--vp-local-search-highlight-text);
+  font-weight: inherit;
+}
+html .VPLocalSearchBox .excerpt {
+  margin-top: 6px;
+  color: var(--vp-c-text-2);
+  opacity: 0.72;
+}
+
+/* footer: key hints */
+html .VPLocalSearchBox .search-keyboard-shortcuts {
+  flex: none;
+  align-items: center;
+  gap: 20px;
+  padding: 11px 20px;
+  border-top: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-alt);
+  font-size: 12.5px;
+  color: var(--vp-c-text-3);
+  opacity: 1;
+}
+html .VPLocalSearchBox .search-keyboard-shortcuts > span {
+  gap: 6px;
+}
+html .VPLocalSearchBox .search-keyboard-shortcuts kbd {
+  min-width: 22px;
+  padding: 3px 6px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 6px;
+  background: var(--hz-sr-bg);
+  box-shadow: 0 1px 0 var(--vp-c-divider);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+}
+html .VPLocalSearchBox .search-keyboard-shortcuts::after {
+  content: "Horilla Docs";
+  margin-left: auto;
+  font-family: var(--hz-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--vp-c-text-3);
+}
+
+/* phones: the dialog fills the screen */
+@media (max-width: 767px) {
+  html .VPLocalSearchBox .shell {
+    width: 100vw;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  html .VPLocalSearchBox .search-bar {
+    min-height: 58px;
+    padding: 0 10px 0 12px;
+  }
+  html .VPLocalSearchBox .search-input {
+    height: 56px;
+  }
+  html .VPLocalSearchBox .result {
+    gap: 12px;
+    padding: 9px 10px;
+  }
+  html .VPLocalSearchBox .result::before {
+    width: 30px;
+    height: 30px;
+    background-size: 15px 15px, auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html .VPLocalSearchBox .backdrop,
+  html .VPLocalSearchBox .shell {
+    animation: none;
+  }
+  html .VPLocalSearchBox .result,
+  html .VPLocalSearchBox .result::before,
+  html .VPLocalSearchBox .result::after {
+    transition: none;
+  }
+}
