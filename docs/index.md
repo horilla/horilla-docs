@@ -53,7 +53,7 @@ Horilla is an open-source software licensed under the LGPL-3.0 license, making i
 
 Horilla connects HR and CRM operations into one workspace, removing data silos and ensuring smooth information flow across departments. Both systems share features like scheduling, reporting, analytics, and access control, helping businesses maintain consistency and transparency in all processes.
 
-## [HRMS Modules](https://docs.horilla.com/hr/functional/v2.4/)
+## [HRMS Modules](https://docs.horilla.com/hr/functional/v2/)
 
 * **Recruitment:** Manage the complete hiring process, from posting jobs to evaluating candidates.  
 * **Onboarding:** Provide a smooth transition for new employees from recruitment to full integration.  

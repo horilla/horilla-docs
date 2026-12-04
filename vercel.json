@@ -5,7 +5,12 @@
   "redirects": [
     {
       "source": "/hr/functional/v2.0/:path*",
-      "destination": "/hr/functional/v2.4/:path*",
+      "destination": "/hr/functional/v2/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/hr/functional/v2.4/:path*",
+      "destination": "/hr/functional/v2/:path*",
       "permanent": true
     }
   ]
