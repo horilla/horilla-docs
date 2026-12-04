@@ -1,5 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/hr/functional/v2.0/:path*",
+      "destination": "/hr/functional/v2.4/:path*",
+      "permanent": true
+    }
+  ]
 }

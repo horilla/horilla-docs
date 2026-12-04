@@ -10,11 +10,11 @@ const DEMO_URL = 'https://demo.horilla.com'
 const VERSION = '2.4.0'
 
 // Which product and version a page belongs to (top-bar pill and sidebar strip).
-// HR v2.0 is the 2.4.0 product release. The CRM docs are the 1.0 set, and no CRM
+// HR v2.4 is the 2.4.0 product release. The CRM docs are the 1.0 set, and no CRM
 // product release number is written anywhere in them, so the pill shows that set.
 const SECTIONS = [
   {
-    prefix: 'hr/functional/v2.0/',
+    prefix: 'hr/functional/v2.4/',
     product: 'Horilla',
     version: VERSION,
     issues: 'https://github.com/horilla-opensource/horilla/issues',
@@ -64,8 +64,8 @@ const CRM_MODULES: Record<string, [string, string]> = {
 const GUIDES = [
   {
     id: 'hr',
-    prefix: 'hr/functional/v2.0/',
-    base: '/hr/functional/v2.0',
+    prefix: 'hr/functional/v2.4/',
+    base: '/hr/functional/v2.4',
     modules: MODULES,
     home: ['Introduction', 'Start here'] as [string, string],
     homeGuide: 'Horilla HR guide',
