@@ -3,6 +3,7 @@ import Layout from './Layout.vue'
 import './docs-theme.css'
 import './hz-design.css'
 import './script.js'
+import { setupSmoothScroll } from './smooth-scroll.js'
 
 
 // import VPCarbonAds from './components/VPCarbonAds.vue'
@@ -27,6 +28,9 @@ export default {
         }, 250)
         return previous ? previous(href) : undefined
       }
+
+      // inertial wheel scrolling (see smooth-scroll.js)
+      setupSmoothScroll()
     }
   },
 
