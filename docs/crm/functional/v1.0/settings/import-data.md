@@ -1,137 +1,149 @@
-## **Import Data – Functional Guide**
+# Import Data
 
-### **Introduction**
+Bring external data into the CRM through a step-by-step wizard with field mapping, value mapping and downloadable templates.
 
-The **Horilla CRM Import Data Module** simplifies the process of transferring external data into the CRM system. It allows users to bring data from spreadsheets or other sources into CRM modules such as **Leads**, **Accounts**, **Contacts**, and **Opportunities**. With a structured import wizard, intelligent field mapping, value mapping for choice fields, and a downloadable template generator, this feature ensures *accurate, duplicate-free data migration*.
+## Introduction
 
-### **Key Features and Functionalities**
+The Import Data module moves external data into the CRM from spreadsheets and other sources. It supports the **Leads**, **Accounts**, **Contacts** and **Opportunities** modules and offers a structured import wizard, field mapping, value mapping for choice fields and a downloadable template generator, with the aim of accurate, duplicate-free data migration.
 
-#### **1.1 Import Wizard Overview**
+## Key Features and Functionalities
 
-**Purpose:** Guide users through a step-by-step process to import data efficiently.
+### 1.1 Import wizard overview
 
-**Access:** Settings → Data Management → Import Data
+**Purpose:** guide users step by step through an efficient import.
 
-![import](media/import_data/image-1.png)
+**Access:** **Settings → Data Management → Import Data**.
 
-The Import Data interface includes two main tabs:
+The Import Data interface has two tabs:
 
-* **Import Data** — start a new import process.  
-* **Import History** — review past imports and logs.
+- **Import Data:** starts a new import.
+- **Import History:** shows past imports and their logs.
 
-#### **1.2 Download Import Template**
+![Import Data page with the Import Data and Import History tabs](../assets/shots/import-wizard.png)
 
-**Purpose:** Provide a pre-formatted file with the correct column headers for a selected module so users can prepare their data accurately before importing.
+*Import wizard overview.*
 
-![import](media/import_data/image-2.png)
+### 1.2 Download import template
 
-* Click **Download Template** on the Import Data page.  
-* Select the **Module** *(Lead, Account, Contact, Opportunity, etc.)*.  
-* Choose which fields to include in the template — *required fields are pre-selected and cannot be deselected*.  
-* Select the file format: **CSV** or **XLSX**.  
-* Click **Download** to get the ready-to-fill template file.
+**Purpose:** provide a pre-formatted file with the correct column headers for the chosen module.
 
-#### **1.3 Upload File**
+1. Click **Download Template** on the Import Data page.
+2. Select the **Module** — Lead, Account, Contact, Opportunity and so on.
+3. Choose which fields to include. Required fields are pre-selected and cannot be deselected.
+4. Select the file format: **CSV** or **XLSX**.
+5. Click **Download** to get the template.
 
-**Purpose:** Start the import by selecting the module and uploading the source file.
+![Download import template dialog with module and field selection](../assets/shots/import-template.png)
 
-![import](media/import_data/image-3.png)
+*Downloading an import template.*
 
-* Choose the **Module**.  
-* Enter a clear **Import Name** *(e.g., "Q4 2025 Lead Import")*.  
-* Upload your data file. Supported formats: `CSV` · `XLS` · `XLSX`.  
-* Click **Next** to proceed after file validation.
+### 1.3 Upload file
 
-#### **1.4 Map Fields**
+**Purpose:** start the import by choosing a module and uploading the source file.
 
-**Purpose:** Match file columns with CRM fields to ensure correct data placement.
+1. Choose the **Module**.
+2. Enter an **Import Name**, for example "Q4 2025 Lead Import".
+3. Upload the data file. CSV, XLS and XLSX files are supported.
+4. Click **Next** once the file has been validated.
 
-![import](media/import_data/image-4.png)
+![Upload file step with module, import name and file picker](../assets/shots/import-upload.png)
 
-The mapping screen shows:
+*Uploading the source file.*
 
-* **Model Field** — CRM field name.  
-* **File Header** — matching column from your uploaded file.  
-* **Default Value** — fallback for unmapped fields.  
-* **Sample Data** — preview from your file.  
-* **Status** — mapping progress.  
-* Fields marked with `*` are **required**.  
-* The system *auto-maps* fields with matching names.  
-* Fields marked as **Not Mapped** require manual mapping or a default value.
+### 1.4 Map fields
 
-**Value Mapping for Choice and Relation Fields:**
+**Purpose:** match the columns in the file to CRM fields. The step shows a list of fields; click a field to open its card on the side. The card asks “Which column in your file has the …?”, shows an **Example from File** and has a **Fallback Value**, used when the file has nothing for the field (the cell is empty, a value has no match, or no column is selected).
 
-* For fields with fixed choices *(e.g., Lead Source, Industry)* or foreign key fields, a **Value Mapping** panel appears.  
-* It lists the unique values found in your uploaded file and lets you map each one to the correct CRM option.  
-* The system attempts to *auto-map* values with matching names.  
-* Unmapped values can be manually assigned or left to use the **default value**.
+| Column | Contents |
+| --- | --- |
+| Field | Name of the CRM field. |
+| Mapped File Column | Matching column in the uploaded file. |
+| Status | Mapping progress for the field:  **Auto Mapped** ,  **Mapped** ,  **Not Mapped** ,  **Using Fallback** ,  **Mapped + Fallback**  or  **Check values** . |
 
-Click **Next** after all required fields are mapped.
+- Fields marked with `*` are required.
+- Fields whose names match are mapped automatically.
+- Fields shown as **Not Mapped** need manual mapping or a fallback value.
+- Text fields are accepted as they are, even when a column looks like numbers, dates or emails. Number, date, email, URL, yes/no, relation and required fields are still checked.
+- If a number in the file cannot be read, the fallback value is used. The row fails only when no fallback is set or the fallback is not a number.
 
-#### **1.5 Action Configuration**
+#### Value mapping for choice and relation fields
 
-**Purpose:** Define how the system should handle new and existing records.
+- Appears for fields with fixed choices, such as Lead Source or Industry, and for foreign key fields.
+- The unique values found in the file are listed, each to be mapped to a CRM option.
+- Values whose names match are mapped automatically.
+- Values left unmapped can be assigned manually or allowed to fall back to the fallback value.
 
-![import](media/import_data/image-5.png)
+Click **Next** once all required fields are mapped. If the check finds errors, **Skip Errors & Continue** appears next to **Next**: rows with those errors are skipped when the import runs and are listed in the error file.
 
-**Import Options:**
+![Field mapping screen matching file headers to CRM fields](../assets/shots/import-map.png)
 
-* **Create New Records** — adds all rows as new data.  
-* **Update Existing** — updates records that already exist.  
-* **Create New and Update Existing** — combines both intelligently.
+*Mapping fields.*
 
-**Record Match By:** Choose the matching field *(Email, Company Name, Phone Number, Unique Identifier)* when updating or combining.
+### 1.5 Action configuration
 
-Click **Next** to proceed.
+**Purpose:** decide how new and existing records are handled.
 
-#### **1.6 Import Summary**
+| Import option | Behaviour |
+| --- | --- |
+| Create new records | Adds every row as a new record. |
+| Update existing records | Updates records that already exist. |
+| Create and update | Updates records that match, and creates new ones for the rest. |
 
-**Purpose:** Review all import settings before execution.
+When updating, **How should existing records be found?** is required. Pick the fields that identify a record, such as Email; a row updates an existing record when these fields have the same values. Rows with no match are skipped when only updating. Click **Next** to continue.
 
-![import](media/import_data/image-6.png)
+![Action configuration step with import options and record match field](../assets/shots/import-action.png)
 
-The summary displays:
+*Action configuration.*
 
-* Selected **Module**, uploaded **File Name**, and chosen **Import Action**.  
-* Number of **Mapped** and **Unmapped** fields.
+### 1.6 Import summary
 
-Click **Import** to start the process.
+**Purpose:** review the settings before the import runs.
 
-#### **1.7 Import Completion**
+- The chosen **Module**, the uploaded **File Name** and the selected **Import Action**.
+- The number of fields mapped. Use **Edit** to go back and change a step.
 
-**Purpose:** Provide results and insights after the import process.
+Click **Import** to start.
 
-![import](media/import_data/image-7.png)
+![Import summary showing module, file and mapping counts](../assets/shots/import-summary.png)
 
-Once complete, the system shows:
+*Import summary.*
 
-* **Import Statistics:** Records Created · Records Updated · Errors.  
-* **Processing Summary:** Total rows processed and success rate.
+### 1.7 Import completion
 
-Users can:
+**Purpose:** report the results once the import has run.
 
-* Click **Import More Data** to begin another import.  
-* Visit the related module to review imported records.  
-* Check **Import History** for logs and detailed information.
+- A heading that says **Import completed successfully**, **Import completed with some errors** or **No records were imported**.
+- Counts of **Records Created**, **Records Updated** and **Errors**, with **Rows imported** out of the total.
+- **Errors encountered**: the first few errors, each cut short. The full text is in the error report, which you can download with **Download Error Report**.
+- **Import details**: file, module, import action, who imported and when.
 
-#### **1.8 Import History**
+One bad row no longer fails the whole import: if the bulk save fails, rows are saved one by one and only the failing rows are skipped and listed as “Database error”. A file with no data rows is rejected at upload, and an import that reads zero rows is recorded as failed.
 
-**Purpose:** Track all import activities for review, auditing, and error recovery.
+Under **What next?** you can click **Import More Data** to start another import, open the module to review the imported records, or click **View Import History** for the logs.
 
-![import](media/import_data/image-8.png)
+![Import completion screen with statistics and processing summary](../assets/shots/import-complete.png)
 
-**Access:** `Import History` tab on the Import Data page.
+*Import completion.*
 
-Displays all completed imports with the following details:
+### 1.8 Import history
 
-* **Import Name** — name given at the time of import.  
-* **Module** — CRM module imported into.  
-* **Original Filename** — name of the uploaded file.  
-* **Status** — Completed or Failed.  
-* **Success Rate** — percentage of rows imported successfully.  
-* **Duration** — time taken to complete the import.  
-* **Created At** — date and time of the import.  
-* **Created By** — user who performed the import.  
-* **Imported File** — download the original uploaded file.  
-* **Error File** — download a file listing only the failed rows with error details for correction and re-import.
+**Purpose:** track import activity for review, auditing and error recovery.
 
+**Access:** the **Import History** tab on the Import Data page.
+
+| Detail | Contents |
+| --- | --- |
+| Import Name | Name given when the import was run. |
+| Module | CRM module the data was imported into. |
+| Original Filename | Name of the uploaded file. |
+| Status | Completed or Failed. |
+| Success Rate | Percentage of rows imported successfully. |
+| Duration | How long the import took. |
+| Created At | Date and time of the import. |
+| Created By | User who ran the import. |
+| Imported File | Download of the original file. |
+| Error File | Download containing only the failed rows with their error details, so they can be corrected and re-imported. |
+
+![Import history listing past imports with status and success rate](../assets/shots/import-history.png)
+
+*Import history.*

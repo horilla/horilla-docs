@@ -1,114 +1,113 @@
-# **Horilla CRM Approval Process – Functional Guide**  
-## **1\. Introduction**  
-The Horilla CRM Approval Process module allows administrators to define automated approval workflows that trigger when CRM records are created or edited. Designated approvers are notified and must review records before they proceed through the normal workflow. Administrators can configure multi-level approver chains, set conditions for when approval is required, and define actions that run automatically on approval or rejection.
+# Approval Process
 
-## **2\. Key Features and Functionalities**
+Build automated review workflows that hold new or edited CRM records until the right people have approved them.
 
-### **2.1 Approval Process Overview**  
-Purpose: Display all configured approval processes in a centralised list for easy access and management.
+## Introduction
 
-* Navigate to Settings in the header and select Process Settings \> Approval Processes to view the list.  
-* The interface displays the Name, Module, Trigger, Status, and available Actions for each process.  
-* Includes a search functionality to quickly locate specific processes.  
-* If no processes have been configured, the page displays a message: "Nothing to show yet. Please add your Approval Processes.”
+The Approval Process module lets administrators define automated workflows that run when CRM records are created or edited. Nominated approvers review the record before it moves forward. A workflow can chain several levels of approvers, restrict itself with conditions, and perform automatic actions depending on whether the record is approved or rejected.
 
-![alt text](media/approval_process/image-1.png)
+Working a request that is already waiting — the jobs list, the history and the response — is covered in [Approval Jobs](/crm/functional/v1.0/myjobs/approval-jobs).
 
-### **2.2 Creating a New Approval Process**  
-Purpose: Add a new automated approval workflow for a CRM module.
+## Key Features and Functionalities
 
-* Click the New button to open the Create Approval Process form. Fill in the required fields and click Save to activate the process.
+### 1. Approval Process Overview
 
-![alt text](media/approval_process/image-2.png)
+**Purpose:** see and manage every approval process configured in the system.
 
-### **Form Fields**  
-  * Name – A descriptive name for the approval process (e.g., "High-Value Lead Approval").  
-  * Module – The CRM module this process applies to: Lead, Opportunity, Account, or Contact.  
-  * When a record is created – Enable to trigger the process when a new record is created.  
-  * When a record is edited – Enable to trigger the process when an existing record is updated.  
-  * Is Active – Enable or disable the process without deleting it.  
-  * Both trigger options can be enabled simultaneously.
+- Go to **Settings → Process Builder → Approval Processes**.
+- The page description is “Set up approval rules and routing for your records.”
+- The list shows **Name**, **Module**, **Execute on**, **Is Active** and **Actions**. Execute on is **Create and Edit**, **Create only** or **Edit only**. Is Active is a switch. Actions are edit and delete. A user who cannot change approval processes sees the Is Active switch greyed out with a “Read-only” tooltip instead of working.
+- A search function is available to locate a process in the list.
+- When no approval process has been created yet, the page displays an empty-state message.
 
-### **2.3 Process Detail View**  
-Purpose: View all rules configured under a process and manage them from one place.
+![Approval Processes list with Account Credit Approval, Lead Conversion Approval and Discount Approval](../assets/shots/guide-approval-list.png)
 
-* Click on a process name from the list to open its Detail View.   
-* An Add Rule button in the top navbar to add a new rule to the process.  
-* An Edit Process button to modify the process-level settings.
+*Approval processes list.*
 
-![alt text](media/approval_process/image-3.png)
-If no rules have been added yet, the page displays: "No process rules yet. 
+### 2. Creating a New Approval Process
 
-### **2.3 Adding Process Rules**  
-Each approval process can contain one or more Process Rules. Rules are evaluated in order and the first matching rule is applied. After saving a process, click Add Rule to configure the rule.  
-![alt text](media/approval_process/image-4.png)
+**Purpose:** define a new workflow and the records it applies to.
 
-* Conditions (When This Rule Applies):Optional filter logic that determines when the rule fires. Conditions are built using:  
-  * Field – The record field to evaluate (e.g., Status, Priority, Stage).  
-  * Operator – The comparison to apply: equals, not equals, contains, is empty, greater than, etc.  
-  * Value – The value to compare against (e.g., High, Closed Won).  
-  * Logical Operator – Combine multiple conditions using AND or OR.  
-  * Click \+ Add More to add additional condition rows. If no conditions are set, the rule fires for every matching trigger event.  
-      
-* Approvers (Who Must Approve)  
-  Define who must approve the record. Multiple approvers can be added to create a sequential chain.
+1. Click **New** on the Approval Processes page.
+2. Complete the form fields described below.
+3. Click **Save**.
 
-* Order – The sequence in which this approver acts (1 \= first, 2 \= second, etc.).  
-* Approver Type – How the approver is identified:  
-  * User – A specific named user.  
-  * Role – Any user assigned that role can approve.  
-  * Owner's Manager – The manager of the user who owns the record.  
-* Approval Method – Sequential (one approver at a time in order) or Parallel (all notified at once, with "Anyone" or "Everyone must approve" options).  
-* Approval Actions (On Approval)  
-  * Actions triggered automatically when the record is approved:  
-  * Update Field – Updates a specified field on the record to a defined value.  
-  * Assign Task – Creates a task linked to the record with a title and description.  
-  * Send Mail – Sends an email to configured recipients using a mail template or custom body.  
-  * Send Notification – Delivers an in-app notification to configured recipients.  
-* Rejection Actions (On Rejection)  
-  * The same action types are available for rejection outcomes and are configured separately from approval actions.  
-    
+| Field | Description |
+| --- | --- |
+| Name | A descriptive label for the approval process. |
+| Module | The record type the process applies to:  **Lead** ,  **Opportunity** ,  **Account**  or  **Contact** . |
+| When a record is created | Trigger that fires when a new record of the selected module is created. |
+| When a record is edited | Trigger that fires when an existing record is updated. |
+| Is Active | Turns the process on or off without deleting it. |
 
-![alt text](media/approval_process/image-5.png)
+::: tip Note
+Both triggers can be enabled at the same time, so a single process can run on creation and on edit.
+:::
 
-## **3\. Approval Jobs (For Approvers)**  
-Purpose: Allow designated approvers to review and act on pending approval requests.
+![Form for creating a new approval process](../assets/shots/approval-process-n-single.png)
 
-Navigate to My Jobs \> Approval Jobs in the sidebar to view all pending approval requests assigned to the logged-in user.  
-![alt text](media/approval_process/image-6.png)
+*New approval process form.*
 
-Each item shows the record details, module, process name, and requesting user.Click Review to open the full record before deciding.  
-![alt text](media/approval_process/image-7.png) 
-The approver can then:
+### 3. Process Detail View
 
-* Approve – Marks the step as approved and advances to the next approver or completes the process.  
-* Reject – Rejects the record and triggers configured rejection actions.
+**Purpose:** open a process to manage its rules.
 
-Add Comment – Optionally adds a note explaining the decision.  
-![alt text](media/approval_process/image-8.png)
-## **4\. Approval History**  
-Purpose: View completed approvals — both approved and rejected — for records the user was involved in.
+- Click a process name in the list to open its detail view.
+- The top navbar carries the **Add Rule** and **Edit Process** buttons.
+- If the process has no rules yet, the page displays an empty-state message.
 
-Navigate to My Jobs \> Approval History to access the history list.  
-![alt text](media/approval_process/image-9.png)
+![Approval process detail view with Add Rule and Edit Process buttons](../assets/shots/approval-process-n-detail.png)
 
-* Click any record to view its full decision timeline including approver names, timestamps, and comments.  
-* If a record was rejected, the original requester can click Resubmit to restart the approval process from the first step.  
-* Only the original record requester or a superuser can resubmit a rejected approval.
+*Approval process detail view.*
 
-## **5\. Effect on Record Visibility**
+### 4. Adding Process Rules
 
-* While a record is in a pending or rejected approval state:  
-  * The record is hidden from normal list views to prevent accidental edits.  
-  * The record remains visible to approvers in their Approval Jobs queue.  
-  * Once fully approved, the record reappears in standard list views and becomes fully editable.
+**Purpose:** decide which records a process catches, who approves them, and what happens afterwards.
 
-## **6\. Best Practices**
+::: tip Note
+Rules are evaluated in order and the first rule that matches is the one applied.
+:::
 
-* Use descriptive process names that include the module and trigger (e.g., "Lead – On Create – Manager Approval").  
-* Use Conditions to target only records that genuinely require approval — avoid triggering on every save.  
-* Always configure both Approval Actions and Rejection Actions so requesters are notified of the outcome.  
-* Test new processes on a staging record before enabling in production.  
-* Use the Is Active toggle to pause a process temporarily without losing its configuration.  
-* Regularly review Approval History to identify bottlenecks where approvals are frequently delayed or rejected.
+#### Conditions
 
+- Conditions are optional.
+- Each condition row is built from a **Field**, an **Operator** and a **Value**.
+- Condition rows are combined with **AND** or **OR**.
+- Use **+ Add More** to add further condition rows.
+- With no conditions set, the rule applies to every record that fires the trigger.
+
+#### Approvers
+
+- Each approver entry is given an **Order**, which sets its position in the approval chain.
+- **Approver Type** can be **User**, **Role** or **Owner's Manager**.
+- A rule needs at least one complete approver. The same user, the same role or two record owner steps are refused when the rule is saved, and the error shows in the form error summary.
+- Fields on the process and rule forms have help icons that explain them. The rule summary and the process detail page show names, such as the field, option and template names, instead of ids.
+- Adding a rule needs the add permission, editing it needs the change permission and deleting it needs the delete permission on approval processes. The edit and delete buttons show only to users who have them.
+
+#### Approval Method
+
+- **Sequential** – approvers are asked one at a time, in the configured order.
+- **Parallel** – all approvers are notified at once. Choose whether **Anyone** may approve or **Everyone must approve**.
+
+#### Approval Actions
+
+Actions performed automatically when the record is approved: **Update Field**, **Assign Task**, **Send Mail** or **Send Notification**.
+
+#### Rejection Actions
+
+The same set of action types is available for rejections and is configured separately from the approval actions.
+
+## Effect on Record Visibility
+
+- Records that are pending approval or that have been rejected are hidden from the standard list views.
+- They remain visible in the approvers' queue.
+- Once fully approved, the record reappears in the list views and becomes editable again.
+
+## Best Practices
+
+- Give each process a descriptive name.
+- Use conditions to limit which records trigger the process.
+- Configure both approval and rejection actions.
+- Test a new process on a staging environment before enabling it in production.
+- Use **Is Active** to pause a process rather than deleting it.
+- Review the [approval history](/crm/functional/v1.0/myjobs/approval-jobs#approval-history) to find bottlenecks in the chain.

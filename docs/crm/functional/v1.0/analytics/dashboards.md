@@ -1,170 +1,186 @@
-# **Dashboard & Home – Functional Guide**
+# Dashboard & Home
 
-## **Introduction**
+Visualise CRM metrics on customisable dashboards, organise them in folders, and shape a personalised home page with date filtering and export options.
 
-The Horilla CRM Dashboard & Home Page Module provides a powerful, user-friendly interface for visualizing and analyzing key business metrics and CRM performance indicators. Designed for CRM administrators, business analysts, and end-users, this module integrates seamlessly with other Horilla CRM components to deliver real-time insights. Users can create customizable dashboards, organize them hierarchically, and configure personalized home pages to streamline access to critical data. With intuitive navigation, flexible component management, date range filtering, and robust export options, the module empowers users to monitor and optimize business performance efficiently.
+## Introduction
 
-## **Key Features and Functionalities**
+The Dashboard & Home module is a dashboard and home page system for visualising CRM metrics. It provides customisable dashboards, a hierarchical way of organising them, personalised home pages, date filtering and export options.
 
-### **1.1 Dashboard Management**
+## Key Features and Functionalities
 
-**Purpose**: Enable users to create, organize, and manage multiple analytical dashboards for tailored business insights.
+### 1.1 Dashboard Management
 
-![alt text](media/dashboard/image-1.png)
+**Purpose:** create, organise and manage multiple dashboards.
 
-* **Create Multiple Dashboards**: Users can create unlimited dashboards to track various business needs (e.g., sales performance, customer support metrics).  
-* **Dashboard Naming & Description**: Assign descriptive names (e.g., "Q1 Sales Overview") and detailed descriptions for easy identification.  
-* **Default Dashboard Selection**: Set any dashboard as the default home page for quick access upon login.  
-* **Dashboard Owner Assignment**: Assign dashboards to specific users or teams for ownership and access control (e.g., view-only or edit permissions).  
-* **Navigation to Dashboard Detail**: Clicking a dashboard name navigates to its detailed view, displaying all configured components.
+![Dashboard management screen listing dashboards](../assets/shots/dashboards-list.png)
 
-### **1.2 Folder Organization System**
+*Dashboard management.*
 
-**Purpose**: Provide a hierarchical structure for organizing dashboards and improving navigation.
+- Create multiple dashboards.
+- Give each dashboard a name and a description.
+- Turn on **Is Default** to show a dashboard on your Home page. Only one dashboard can be the default, and turning it on for one turns it off for the current default. Turn it off to go back to the standard home page.
+- Assign a dashboard owner, with view-only or edit permissions.
+- Navigate from the list into a dashboard's detail view.
 
-![alt text](media/dashboard/image-2.png)
+### 1.2 Folder Organization System
 
+**Purpose:** give dashboards a hierarchical structure.
 
-* **Create Multiple Folders**: Organize dashboards into logical folders (e.g., "Sales Dashboards," "Marketing Analytics").  
-* **Folder Naming & Description**: Assign clear names and descriptions to folders for easy reference.  
-* **Nested Folder Support**: Folders can contain dashboards and sub-folders, enabling hierarchical organization (e.g., Main Folder \> Sales \> Q1 Reports).  
-* **Folder Detail View**: Clicking a folder name displays its contents, including dashboards and sub-folders.  
-* **Dashboard-Folder Assignment**: Move dashboards between folders or assign them to a folder during creation.
+![Dashboard folder organisation](../assets/shots/dashboards-folders.png)
 
-### **1.3 Favorites Management**
+*Folder organisation.*
 
-**Purpose**: Allow quick access to frequently used dashboards and folders .
+- Create multiple folders.
+- Give each folder a name and a description.
+- Nest folders inside one another, for example **Main Folder > Sales > Q1 Reports**.
+- Open a folder detail view.
+- Assign dashboards to folders.
 
-![alt text](media/dashboard/image-3.png)
+### 1.3 Favorites Management
 
+**Purpose:** reach frequently used dashboards and folders quickly.
 
-* **Favorite Any Dashboard**: Mark any dashboard/folders as a favorite, regardless of its folder location.  
-* **Quick Favorite Access**: Favorited ones appear in a dedicated "Favorites" section in the sidebar.  
-* **Visual Favorite Indicators**: Star icons highlight favorite dashboards/folders in listings for easy identification.  
+![Favourite dashboards and folders](../assets/shots/dashboards-favourites.png)
 
-### **1.4 Dashboard Detail View & Interaction**
+*Favourites management.*
 
-**Purpose**: Provide a comprehensive, interactive view of dashboards and their components.
+- Mark any dashboard or folder as a favourite.
+- Favourites are available for quick access in the sidebar.
+- Star icons act as visual favourite indicators.
+- Clicking the star, or the **Is Default** switch, updates only that row, so the list does not reload.
 
-![alt text](media/dashboard/image-4.png)
+### 1.4 Dashboard Detail View & Interaction
 
+**Purpose:** work interactively with a dashboard and its components.
 
-* **Interactive Dashboard Display**: View all configured components in an organized, responsive layout.  
-  1. **Add Components Button**: Easily add new widgets via a dedicated button.  
-  2. **Reorder Functionality**: Reorganize dashboard layout using drag-and-drop controls.  
-  3. **Component-Specific Actions**:  
-     * **Export Options**: Export  chart components as PNG or PDF for reporting.  
-     * **Export** **Table** Components as CSV,Excel,PDF  
-     * **Update Components**: Modify existing component configurations (e.g., update filters or metrics).  
-     * **Delete Components**: Remove unwanted widgets from the dashboard.  
-     * **Copy to Other Dashboards**: Duplicate components to other dashboards for reuse.
+![Dashboard detail view with components](../assets/shots/dashboards-detail.png)
 
-### **1.5 Dashboard Components & Widgets**
+*Dashboard detail view.*
 
-**Purpose**: Provide flexible data visualization through diverse component types to display CRM data effectively.
+- The dashboard is displayed interactively.
 
-![alt text](media/dashboard/image-5.png)
+1. **Add Components** button.
+2. Reorder components by drag and drop.
+3. Component-specific actions:
+   - Export chart components as PNG or PDF.
+   - Export table components as CSV, Excel or PDF.
+   - Update components.
+   - Delete components.
+   - Copy a component to another dashboard.
 
-* **Available Component Types**:  
-  * **Charts**: Visualize data with bar, line, pie, or other chart types (e.g., a line chart showing monthly lead growth).  
-  * **Table Data**: Display CRM data in tabular format (e.g., a table listing top customers by revenue).  
-  * **KPI Widgets**: Highlight **key performance indicators**, such as total sales or customer satisfaction scores.  
-* **Component Configuration**:  
-  * **Component Name:** Assign clear and descriptive names for each dashboard component (e.g., “Lead Conversion Rate”).  
-  * **Module Selection:** Choose the data source module such as Leads, Customers, or Sales.  
-  * **Component Type:** Select the display format including Chart, Table Data, or KPI.  
-  * **Metric Field Selection:** Configure how data should be calculated:  
-    * Count – Count the total number of records.  
-    * Sum – Calculate the total value of a numeric field.  
-    * Average – Calculate the average value.  
-    * Min – Display the minimum value.  
-    * Max – Display the maximum value.  
-  * **Grouping Field (X-Axis):** Group data using a categorical field such as Lead Source or Assigned User.  
-  * **Secondary Grouping:** Add an additional grouping level to create multi-series or stacked charts.  
-  * **Y-Axis Metric:** Configure a secondary metric for dual-axis chart visualization.  
-  * **Table Columns:** Select the fields to display as columns in table components.  
-  * **KPI Icon:** Upload a custom icon for visually identifying KPI widgets.  
-  * **Condition-Based Filtering**: Apply filters with multiple conditions (e.g., "Show sales data for Q1 2025 where revenue \> $10,000").
+### 1.5 Dashboard Components & Widgets
 
+**Purpose:** offer a range of component types for visualising data.
 
-### **1.6 Component Preview & Management**
+![Dashboard component and widget configuration](../assets/shots/dashboards-components.png)
 
-**Purpose**: Enable users to preview and manage dashboard components efficiently.
+*Dashboard components and widgets.*
 
-* **Real-time Preview**: Preview component appearance before adding it to a dashboard.
+#### Available component types
 
-![alt text](media/dashboard/image-6.png)
+- Charts — bar, line, pie and others.
+- Table Data.
+- KPI Widgets.
 
-* **Component Reordering**: Drag-and-drop to reorder all dashboard components for customized layouts.  
-* **Separate KPI Reordering**: Independently reorder KPI widgets for prioritized display.  
-* **Persistent Reordering:** All reorder changes are saved per user per dashboard and restored on next visit.  
-* **Layout Reset:** Reset the saved layout for a specific dashboard, reverting to the system default order. 
+#### Component configuration fields
 
-![alt text](media/dashboard/image-7.png)
+- **Component Name**
+- **Description** (optional): shown in small grey text under the component title on the dashboard and on the Home page. KPIs do not offer it.
+- **Module Selection**
+- **Component Type**
+- **Metric Field Selection:** Count, Sum, Average, Min, Max
+- **Grouping Field (X-Axis)**
+- **Secondary Grouping**
+- **Y-Axis Metric**
+- **Table Columns**
+- **KPI Icon**
+- **Condition-Based Filtering**
 
+A component needs a module, at least one condition, a grouping field for a chart (a second one for stacked, radar, heatmap and sankey charts) and the columns for a table. KPIs need neither a grouping nor columns. Required fields carry a red star, and the errors are listed in a summary with links to each field.
 
+Components follow the permissions of the dashboard they sit on: adding, editing, moving or deleting a component needs the matching dashboard permission, or the own-record permission on your own dashboard. Folder lists show only the folders, dashboards and reports you may view.
 
-### **1.7 Navigation & Folder Hierarchy**
+### 1.6 Component Preview & Management
 
-**Purpose**: Ensure intuitive navigation through the dashboard organizational structure.
+**Purpose:** preview and manage dashboard components.
 
-![alt text](media/dashboard/image-8.png)
+- Components are previewed in real time.
 
+![Real-time preview of a dashboard component](../assets/shots/dashboards-preview.png)
 
-* **Breadcrumb Navigation**: Displays the current path (e.g., All Folders \> Sales \> Q1 Dashboards) for easy orientation.  
-* **Sidebar Navigation**: Includes sections for:  
-  * All Dashboards  
-  * All Folders  
-  * Favorites (Folders & Dashboards)  
-* **Hierarchical Folder View**: Folders can contain dashboards and sub-folders for flexible organization.  
-* **Quick Navigation Actions**: Direct links to create dashboards, manage folders, or access favorites.
+*Real-time component preview.*
 
-**1.8 Report & Chart View Integration**
+- Components can be reordered.
+- KPIs are reordered separately.
+- The chosen order persists, saved per user and per dashboard.
+- The layout can be reset, which reverts to the system default order.
 
-* **Add Report as Component:**   
-  * From the Reports module detail view, any saved report that includes a chart can be added directly to a dashboard as a component.   
-  * When adding, the chart type, grouping field, and secondary grouping are automatically mapped from the report's existing configuration — no manual reconfiguration needed.   
-  * This lets users surface report-level insights directly inside a dashboard without rebuilding the chart from scratch.  
-* **Add Chart View as Component:**   
-  * Every CRM module (e.g., Leads, Customers, Deals) includes a Chart View — a visual chart representation of that module's data.   
-  * From within that module's chart view, users can pin it to any dashboard as a persistent component.  
-  * The module and grouping configuration are captured at the time of saving, so the chart continues to render live data within the dashboard context.
+![Reordering dashboard components](../assets/shots/dashboards-reorder.png)
 
-### **1.9 Home Page Configuration**
+*Component reordering and layout reset.*
 
-**Purpose**: Deliver personalized home page experiences based on user preferences.
+### 1.7 Navigation & Folder Hierarchy
 
-* **Default Dashboard Home Page:** Setting a dashboard as default makes it the user's home page upon login. The dashboard renders directly within the home page view, including all components and the date range filter.  
-    
-![alt text](media/dashboard/image-9.png)
+**Purpose:** make moving through the dashboard structure intuitive.
 
-* **System Default Home Page:** If no dashboard is set as default, users see the standard system home page, which contains a dynamically generated set of KPI, chart, and table widgets based on configured CRM modules.
+![Dashboard navigation and folder hierarchy](../assets/shots/dashboards-nav.png)
 
-![alt text](media/dashboard/image-10.png)
+*Navigation and folder hierarchy.*
 
+- Breadcrumb navigation.
+- Sidebar navigation for **All Dashboards**, **All Folders** and **Favorites** (both folders and dashboards).
+- A hierarchical folder view.
+- Quick navigation actions.
 
-* **Default Home Layout Ordering:** On the system default home page, KPI widgets and charts/tables can each be independently reordered. The custom layout is saved per user and restored on subsequent visits.  
-* **Reset Default Home Layout:** Users can reset the default home page layout back to the system-generated order at any time.  
-* **Dynamic Home Page Loading:** The home page content updates automatically based on the user's default dashboard selection — switching the default dashboard immediately changes the home page on next login.  
-* **User-Specific Configuration:** Each user independently manages their own default dashboard and home layout without affecting other users.  
-* **Date Range Filtering:**  Allow users to analyze dashboard data across specific time windows.  
-  * Preset Ranges: One-click filters for Last 7 Days, Last 30 Days, Last 60 Days, and Last 90 Days.  
-  * Custom Date Range: Define a specific start and end date using a date picker.  
-  * All Data: Remove date filtering to display all historical records.  
-  * Dashboard-Wide Application: The selected date range applies simultaneously to all chart, table, and KPI components on the dashboard.  
-  * Automatic Date Field Detection: The system automatically identifies the date field on each module's model to apply the filter correctly.
+### 1.8 Report & Chart View Integration
 
-## **Benefits**
+#### Add Report as Component
 
-* **Centralized Business Intelligence**: Unified access to CRM analytics and metrics in one interface.  
-* **Flexible Organization**: Hierarchical folder system supports diverse organizational needs.  
-* **Personalized Experience**: Custom home pages and favorites enhance user efficiency.  
-* **Real-time Data Visualization**: Dynamic components deliver up-to-date insights.  
-* **14 Chart Types:** Comprehensive visualization options cover every analytical need from trend analysis to flow diagrams.  
-* **Scalable Dashboard Management**: Supports unlimited dashboards and folders for growing businesses.  
-* **Enhanced Productivity**: Favorites and quick navigation reduce time spent locating key dashboards.  
-* **Advanced Analytics:** Metric aggregation (sum, average, min, max), secondary grouping, and multi-condition filtering enable deep analysis.  
-* **Report Integration:** Seamlessly convert existing Horilla Reports into dashboard components.  
-* **User-Friendly Interface:** Intuitive navigation and management lower the learning curve.  
-* **Data Export Capabilities:** PNG, PDF, CSV, and Excel exports facilitate reporting and external analysis.  
-* **Collaborative Dashboard Sharing:** Ownership, folder assignments, and copy-to-dashboard enable team collaboration.
+- Saved reports that include a chart can be added as a dashboard component from the Reports detail view.
+- The chart type, grouping and secondary grouping are mapped across automatically.
+
+#### Add Chart View as Component
+
+- Every CRM module includes a Chart View that can be pinned to a dashboard.
+- The module and grouping configuration are saved at the moment of pinning, and the chart then renders live data.
+
+### 1.9 Home Page Configuration
+
+**Purpose:** provide personalised home page experiences.
+
+- A default dashboard can act as the home page.
+
+![Default dashboard used as the home page](../assets/shots/dashboards-home.png)
+
+*Default dashboard home page.*
+
+- The home page tiles count only the records you may view. The system default home page shows Open Deals, Won Deals, Overdue Tasks, Meetings Today and New Leads, then the stage funnel, won revenue by month, deals closing soon, open tasks and tasks due this week.
+
+![System default home page](../assets/shots/dashboards-home-default.png)
+
+*System default home page.*
+
+- The default home layout ordering is saved per user.
+- The default home layout can be reset.
+- The home page loads dynamically.
+- Configuration is user-specific.
+- Date range filtering:
+  - Presets: **Created Today**, **Created Yesterday**, **Created This Week** and **Created This Month**.
+  - A custom date range selected with a date picker.
+  - **All Time**.
+  - The chosen range applies across the whole dashboard.
+
+## Benefits
+
+- Centralised business intelligence.
+- Flexible organisation.
+- A personalised experience.
+- Real-time data visualisation.
+- 14 chart types.
+- Scalable dashboard management.
+- Enhanced productivity.
+- Advanced analytics: aggregation, secondary grouping and multi-condition filtering.
+- Report integration.
+- A user-friendly interface.
+- Data export to PNG, PDF, CSV and Excel.
+- Collaborative dashboard sharing.

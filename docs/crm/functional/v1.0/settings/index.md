@@ -1,127 +1,86 @@
-# **Settings**
+# Settings
 
-# **Introduction**
+Administration: company, users and permissions, mail, integrations, automations, stages and data management.
 
-The Horilla CRM Settings Section is the administrative hub for system-wide configuration, user management, and organizational structure. It enables administrators to configure company details, manage users and access control, establish operational hierarchies, and maintain data governance across the entire CRM platform.
+Each group below is one menu in the Settings sidebar, in the same order as the product.
 
-![alt text](media/index/image.png)
+## General
 
-## **Key Features and Functionalities**
+- [Company Information](/crm/functional/v1.0/settings/company-information) — Configure organisation-wide data and system behaviour: company profile, fiscal year, working hours, shift hours, holidays, currencies and data retention.
+- [Users](/crm/functional/v1.0/settings/users) — Administer system users, monitor access and maintain security standards from one centralised module.
+- [Roles and Permissions](/crm/functional/v1.0/settings/roles-permissions) — Manage organisational roles, grant permissions to roles and individual users, and control access down to the field level.
+- [Booking Pages](/crm/functional/v1.0/settings/booking-pages) — Publish a page where someone outside the CRM can book time with a host.
 
-1. ### **General Settings**
+## Base
 
-   **Purpose:** Configure core organizational information and system-wide policies.  
-   **Access:** Settings → **General**
+- [Branch & Department Management](/crm/functional/v1.0/settings/branches-and-departments) — Run several business units from one CRM, each with its own company details, localization, preferences and sales stages.
+- [Relationship Roles](/crm/functional/v1.0/settings/relationship-roles) — Define role hierarchies across internal teams, customers and partners to organise data, control access and support collaboration.
+- [Scoring Rules](/crm/functional/v1.0/settings/scoring-rules) — Award weighted points to leads and opportunities through rule-based criteria, so the most promising records rise to the top.
 
-   **Key Features:**
+## Mail
 
-1. **.Company Information:** Organization details, fiscal year, business hours, holidays, currencies, data retention  
-2. **Users:** User management, creation, profiles, login history  
-3. **Roles and Permissions:** Role-based access control, user permissions, Super User management.  
-   
+- [Outgoing Mail Configuration](/crm/functional/v1.0/settings/outgoing-mail-configuration) — Set up and manage the mail server connections the CRM uses to send outbound email.
+- [Incoming Mail Configuration](/crm/functional/v1.0/settings/incoming-mail-configuration) — Set up and manage the mail server connections the CRM uses to receive inbound email.
+- [Mail Template](/crm/functional/v1.0/settings/mail-template) — Create and manage reusable, pre-formatted email templates for CRM records.
+- [Inbox and Outbox](/crm/functional/v1.0/settings/inbox) — Read mail the CRM has fetched, and review mail it has sent.
 
-2. ### **Base Settings**
+## Integrations
 
-   **Purpose:** Establish organizational structure and business rules.  
-   **Access:** Settings → **Base**  
-   **Key Features:**  
-1. **Department Management :** Define organizational departments  
-2. **Branches (Companies) :** Manage multiple business units with automated stage setup  
-3. **Scoring Rules :** Create point-based lead/opportunity qualification  
-4. **Roles :** Team Role, Customer Role, Partner Role definitions  
-   
+- [Google Calendar Sync](/crm/functional/v1.0/settings/google-calendar-sync) — Turn Google Calendar on for the company, then choose who can connect a Google account.
+- [Meeting Integration](/crm/functional/v1.0/settings/meeting-integration) — Turn meeting links on for the company, then choose who can generate them.
+- [Call Integration](/crm/functional/v1.0/settings/calls-integration) — Turn calling on for the company, choose who can initiate calls, and add a calling provider.
 
-3. ### **Mail Settings**
+## Notifications
 
-   **Purpose:** Configure email integration and communication channels.  
-   **Access:** Settings → **Mail**  
-   **Key Features:**  
-1. **Outgoing Mail Server :** SMTP/relay configuration for outbound email  
-2. **Incoming Mail Server** : MAP/POP configuration for inbound email  
-3. **Mail Template :** Manage reusable email templates
+- [Notification Template](/crm/functional/v1.0/settings/notification-template) — Create reusable notification templates tied to system models and reuse them in automation workflows.
 
-4. **Integrations Settings**  
-   **Purpose**: Connect Horilla CRM with external services.  
-   **Access**: Settings → **Integrations**  
-   **Key Features:**  
-1. **Google Calendar Sync:** Enable and configure two-way sync of CRM activities with Google Calendar (visible only when Google integration is enabled)  
-     
-5. **Notifications Settings**  
-   **Purpose**: Manage reusable notification content for system alerts.  
-   **Access**: Settings → **Notifications**  
-   **Key Features:**  
-1. **Notification Templates:** Create and manage templates used by automations and system triggers  
-     
-6. **Automations Settings**  
-   **Purpose**: Configure system-wide automation rules and multi-step outreach sequences.  
-   **Access**: Settings → **Automations**  
-   **Key Features:**  
-1. **Mail & Notifications:** Create trigger-based automation rules that send emails or push notifications on CRM events (e.g., lead assigned, stage changed)  
-2. **Cadences:** Build multi-step outreach sequences (e.g., email day 1 → call day 3 → follow-up day 7\) that run automatically against leads, contacts, or opportunities  
-      
+## Automations
 
-7. ### **Lead Settings**
+- [Message Automations](/crm/functional/v1.0/settings/mail-and-notification) — Send mail, in-app notifications, or WhatsApp messages when a CRM record changes, or on a schedule.
+- [Cadences](/crm/functional/v1.0/settings/cadences) — Automate multi-stage outreach: chain tasks, calls and emails that advance by themselves as each activity reaches a given status.
+- [Workflow Rules](/crm/functional/v1.0/settings/automations) — Run an action when a record meets the conditions on a workflow rule.
 
-   **Purpose:** Configure lead management pipeline.  
-   **Access:** Settings → **Lead**  
-   **Key Features:**  
-1. **Lead Stage:** Define pipeline stages with probability and final stage enforcement  
-2. **Web to Lead :** Embed lead capture forms on external websites  
-3. **Mail to Lead :** Auto-create leads from incoming email (requires Incoming Mail config)  
-     
-8. **Process Builder Settings**  
-   **Purpose**: Define structured workflows for approvals and reviews across the CRM.  
-   **Access**: Settings → **Process Builder**  
-   **Key Features:**  
-1. **Review Processes:** Configure multi-step review workflows (e.g., deal review, record sign-off) that route records through defined reviewers in sequence  
-2. **Approval Processes:** Define approval rules and chains for actions that require managerial or team sign-off before proceeding
+## Lead
 
-   
+- [Lead Stages](/crm/functional/v1.0/settings/lead-stage) — Define the stages a lead moves through in the pipeline, including their order, probability and stage type (Open, Converted or Lost).
+- [Lost Reasons](/crm/functional/v1.0/settings/lost-reasons) — Manage the reasons offered when a lead is marked as Lost.
+- [Email to Record](/crm/functional/v1.0/settings/mail-to-lead) — Turn incoming email into a lead or a contact, using mailbox, sender and keyword rules. The menu name was Mail to Lead in earlier versions.
+- [Web to Lead](/crm/functional/v1.0/settings/web-to-lead) — Build a lead capture form inside the CRM, embed it on any external website, and have every submission create a lead automatically.
 
-9. **Duplicate Control Settings**  
-   **Purpose**: Prevent and manage duplicate records across the CRM.  
-   **Access**: Settings → **Duplicate Control**  
-   **Key Features:**  
-1. **Matching Rules**: Define field-level rules for identifying potential duplicates  
-2. **Duplicate Rules:** Set threshold and merge policies based on matching rule scores
+## Duplicate Control
 
+- [Matching Rules](/crm/functional/v1.0/settings/matching-rules) — Define which fields are compared when the CRM looks for duplicate records.
+- [Duplicate Rules](/crm/functional/v1.0/settings/duplicate-rules) — Set what happens when a record matches a matching rule.
 
-10. ###  **Opportunity Settings**
+## Process Builder
 
-    **Purpose:** Configure opportunity management and deal monitoring.  
-    **Access:** Settings → **Opportunity**  
-    **Key Features:**  
-1. **Opportunity Stage:** Define sales pipeline stages with Open/Closed classification  
-2. **Opportunity Team Settings:** Enable and configure team selling mode  
-3. **Opportunity Split Settings:** Configure split-commission types (visible only when team selling is enabled)  
-4. **Big Deal Alert:** Configure high-value opportunity notifications
+- [Review Process](/crm/functional/v1.0/settings/review-process) — Set up field-level approval workflows that keep matching records out of the list view until an approver has signed off on the required fields.
+- [Approval Process](/crm/functional/v1.0/settings/approval-process) — Build automated review workflows that hold new or edited CRM records until the right people have approved them.
 
-11. ###  **Forecast Settings**
+## WhatsApp
 
-    **Purpose:** Configure forecasting parameters.  
-    **Access:** Settings → **Forecast**  
-    **Key Features:**  
-1. **Forecast Type:** Define forecast categories (e.g., Best Case, Committed, Pipeline)  
-2. **Forecast Target:** Set revenue targets per user, team, or period
+- [WhatsApp](/crm/functional/v1.0/settings/whatsapp) — Connect a WhatsApp Business account, send approved templates, and answer chats with flows and bot rules.
 
-12.  **Theme Settings**  
-    **Purpose**: Customize the visual appearance of the CRM.  
-    **Access**: Settings → **Theme**  
-    **Key Features:**  
-1. **Color Themes:** Create and apply custom color themes across the entire CRM interface
- 
+## Opportunity
 
-13. ###  **Data Management**
+- [Opportunity Stages](/crm/functional/v1.0/settings/opportunity-stage) — Define the stages an opportunity moves through before it closes, including order, probability, stage type (Open, Closed Won or Closed Lost).
+- [Opportunity Teams & Splits](/crm/functional/v1.0/settings/opportunity-teams-split) — Collaborate on individual opportunities with defined team roles and access levels, and attribute revenue or quantity credit across the people involved.
+- [Big Deal Alert](/crm/functional/v1.0/settings/big-deal-alert) — Watch high-value opportunities, set alert thresholds and have the right people notified by mail or in-app notification as soon as the conditions are met.
 
-    **Purpose:** Manage data migration, export, and retention.  
-    **Access**: Settings → **Data Management**  
-    **Key Features:**  
-1. **Import Data:** Bulk migration with field mapping (CSV, XLS, XLSX)  
-2. **Export Data:** Bulk export of CRM records to CSV/Excel  
-3. **Recycle Bin:** Manage soft-deleted records with restore or permanent delete options
+## Field Management
 
-14.  **About System**  
-    **Purpose**: View system metadata and version information.  
-    **Access**: Settings → **About System**  
-    **Key Features:**  
-1. **Version Info**: Displays the current Horilla CRM version and system build details
+- [Field Management](/crm/functional/v1.0/settings/field-management) — Add fields, choose which fields a create form shows, and decide which fields are required, per company.
+
+## Theme Manager
+
+- [Colour Theme](/crm/functional/v1.0/settings/colour-theme) — Change the appearance of the whole application by activating one of the pre-built colour themes.
+
+## Data Management
+
+- [Import Data](/crm/functional/v1.0/settings/import-data) — Bring external data into the CRM through a step-by-step wizard with field mapping, value mapping and downloadable templates.
+- [Export Data](/crm/functional/v1.0/settings/export-data) — Extract and download CRM data on demand, or schedule recurring exports that are emailed to you automatically.
+- [Recycle Bin](/crm/functional/v1.0/settings/recycle-bin) — Hold deleted records temporarily so they can be restored or removed for good, with a configurable expiry period behind it.
+
+## About System
+
+- [Version Info](/crm/functional/v1.0/settings/version-info) — Check the version of the core system and of each installed module, and read what every release added or changed. Each installed module has its own version on the same page.

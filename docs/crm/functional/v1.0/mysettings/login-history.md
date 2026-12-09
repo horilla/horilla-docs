@@ -1,36 +1,42 @@
-# **User Login History – Functional Guide**
+# User Login History
 
-## **Introduction**
+Review your own login activity, keep track of active sessions and export the records when they are needed.
 
-The User Login History Module in Horilla CRM provides users with full visibility into their login activities. By offering a detailed log of session events, devices, browsers, and IP addresses, it helps ensure transparency, security, and accountability. Users can easily review their own access history, track active sessions, and export records for further analysis or compliance reporting.
-![alt text](media/login_history/image-1.png)
+## Introduction
 
-## **Key Features and Functionalities**
+The Login History module gives you complete visibility of your own login activity. It records session events together with the device, browser and IP address used, so that access is transparent, secure and accountable. From here you can review your access history, follow which sessions are still active and export the records for analysis or for compliance reporting.
 
-### **1.1 Login History Overview**
+![Login history page in Horilla CRM](../assets/shots/login-history-1.png)
 
-**Purpose:** Provide users with a centralized dashboard of their login activities for monitoring and tracking.  
- Accessible via **My Settings → Login History**.
+*The login history page.*
 
-* Displays session details including Browser, Login Time, IP Address, Active Status, and Login/Logout status.
+## Key Features and Functionalities
 
-* Green/Red indicators show whether a session is currently active or inactive.
+### 1.1 Login History Overview
 
-### **1.2 Session Management**
+**Purpose:** provide a central dashboard of your login activity for monitoring and tracking.
 
-**Purpose:** Allow users to monitor and manage their current and past sessions.
+Go to **My Settings → Login History** to open it. Each record shows:
 
-* Active sessions are highlighted for quick visibility.
+- **Browser** – the browser used for the session.
+- **Login Time** – when the session started, shown in your own date and time format and time zone.
+- **IP Address** – the address the login came from.
+- **Active Status** – whether the session is still live.
+- **Login/Logout status** – the event recorded for the session.
 
-* Provides transparency by showing all login/logout events chronologically
+Green and red indicators make it easy to tell at a glance whether a session is active or inactive.
 
+### 1.2 Session Management
 
-### **1.3 Export Functionality**
+**Purpose:** monitor and manage your current and past sessions.
 
-**Purpose:** Enable users to generate reports of login activities in different formats.
+- Active sessions are highlighted so that they stand out in the list.
+- All login and logout events are listed in chronological order.
 
-* Export selected records to **CSV, Excel, or PDF** for record-keeping or audits.
+### 1.3 Export Functionality
 
-* Multi-select checkboxes allow bulk export of multiple sessions at once.
+**Purpose:** produce reports of login activity in different file formats.
 
-* Ensures that compliance and reporting requirements can be met easily.
+- Records can be exported as **CSV**, **Excel** or **PDF**.
+- Multi-select checkboxes let you export several sessions in one go.
+- This supports compliance and reporting requirements.

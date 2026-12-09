@@ -1,227 +1,226 @@
-# **Company Information Settings – Functional Guide**
+# Company Information
 
-## **Introduction**
+Configure organisation-wide data and system behaviour: company profile, fiscal year, working hours, shift hours, holidays, currencies and data retention.
 
-The **Company Information** module in Horilla CRM Settings provides a centralized interface for managing essential organizational data and system configurations. Found under the **General** settings section, this module enables administrators to configure company details, fiscal year settings, business hours, holidays, currency management, and data retention policies.
+## Introduction
 
-This module acts as the **foundation for system-wide configurations**, impacting reporting, scheduling, financial calculations, and operational workflows across the CRM.
+The Company Information module sits in the General settings section and acts as the central place for organisational data and system configuration. Administrators use it to set company details, fiscal year settings, working hours, shift hours, holidays, currency management and data retention policies.
 
-## **Key Features and Functionalities**
+Because these values are system-wide, they feed into reporting, scheduling, financial calculations and workflows across the CRM.
 
-### **Accessing Company Information**
+## Key Features and Functionalities
 
-Navigate to: **Settings  → General → Company Information**  
- Here, administrators can view and manage organizational details and configurations.
+### 1. Accessing Company Information
 
-## **1\. Company Details Tab**
+Go to **Settings → General → Company Information**. From there, administrators can view and manage the organisation's details and configuration, which are arranged across tabs.
 
-**Purpose:** Manage core organizational profile information.
+### 2. Company Details Tab
 
-![company info](media/company-info/image-1.png)
+**Purpose:** manage the core organisational profile.
 
-* **Company Profile:** Configure logo, name, phone, fax, email, website, and address (country, state/province, city, postal code).
+- **Company profile:** logo, name, phone, fax, email, website and address (country, state/province, city, postal code).
+- **Operational details:** time zone, the languages the company offers, currency, number of employees and annual revenue. A user's language list is limited to the languages chosen here. A language already saved on a user stays selectable.
+- **Editing:** use the pencil icon in the top-right corner of the tab.
 
-* **Operational Details:** Define timezone, language, currency, number of employees, and annual revenue.
+![Company Details tab showing the organisation profile fields](../assets/shots/company-details.png)
 
-**Edit Functionality:**
+*Company Details tab.*
 
-* Use the **pencil icon** (top-right corner) to edit company details.
+### 3. Fiscal Year Tab
 
-## **2\. Fiscal Year Tab**
+**Purpose:** configure the financial year used for reporting and forecasting.
 
-**Purpose:** Configure financial year settings for reporting and forecasting.
+- **Fiscal Year Type:** **Standard Fiscal Year** (the default) or **Custom Fiscal Year**, which is set up through the **Manage Fiscal Year** button.
+- **Start Date Month:** January by default; it can be changed.
+- **Display Fiscal Year Based On:** **Starting Year** or **Ending Year**.
+- **Preview Calendar:** shows how the fiscal year will be laid out.
+- **Manage Fiscal Year:** switches between the standard and custom fiscal year.
 
-![company info](media/company-info/image-2.png)
+![Fiscal Year tab with fiscal year type and start month options](../assets/shots/company-fiscal.png)
 
-* **Fiscal Year Type:**
+*Fiscal Year tab.*
 
-  * *Standard Fiscal Year* (default).
+![Manage Fiscal Year dialog for switching between standard and custom](../assets/shots/company-fiscal-manage.png)
 
-  * *Custom Fiscal Year* – configurable via **Manage Fiscal Year** button.
+*Manage Fiscal Year.*
 
-* **Start Date Month:** Default \= January (can be changed).
+#### Custom Fiscal Year options
 
-* **Display Fiscal Year Based On:** Choose **Starting Year** or **Ending Year**.
+When **Custom** is selected, the calendar can follow either a year-based or a quarter-based pattern.
 
-* **Preview Calendar Button:** View fiscal year layout.  
-  
-![company info](media/company-info/image-3.png)
+| Pattern type | Option | Structure |
+| --- | --- | --- |
+| Year-based | 3-3-3-4 | Q1 three periods, Q2 three, Q3 three, Q4 four |
+| Year-based | 3-3-4-3 | Q1 three periods, Q2 three, Q3 four, Q4 three |
+| Year-based | 3-4-3-3 | Q1 three periods, Q2 four, Q3 three, Q4 three |
+| Year-based | 4-3-3-3 | Q1 four periods, Q2 three, Q3 three, Q4 three |
+| Quarter-based | 4-4-5 | Each quarter has three periods of 4, 4 and 5 weeks |
+| Quarter-based | 4-5-4 | Each quarter has three periods of 4, 5 and 4 weeks |
+| Quarter-based | 5-4-4 | Each quarter has three periods of 5, 4 and 4 weeks |
 
+![Custom fiscal year pattern options](../assets/shots/company-fiscal-custom.png)
 
-* **Manage Fiscal Year Button:** Switch between **Standard** and **Custom** fiscal year.
+*Custom Fiscal Year options.*
 
-### **Custom Fiscal Year Options**
+#### Fields to fill
 
-![company info](media/company-info/image-4.png)
+| Field | Description |
+| --- | --- |
+| Start Date Month | Month in which the fiscal year starts. |
+| Start Date Day | Exact day the fiscal year starts. |
+| Week Start Day | First day of the week, for example Sunday or Monday. |
+| Display Fiscal Year Based On | Label the year by its starting year or its ending year. |
+| Number of Weeks By | How weeks are counted — monthly or quarterly. |
+| Period Display Option | How periods are displayed in reports. |
 
-When selecting **Custom Fiscal Year**, administrators can configure the fiscal calendar using **Year-Based** or **Quarter-Based** patterns.
+### 4. Working Hours Tab
 
-#### **Year-Based Patterns**
+The tab is **Working Hours**. It has two buttons: **Business Hours** and **Shift Hours**.
 
-* **3-3-3-4** → Q1 (3 periods), Q2 (3), Q3 (3), Q4 (4)  
-* **3-3-4-3** → Q1 (3), Q2 (3), Q3 (4), Q4 (3)  
-* **3-4-3-3** → Q1 (3), Q2 (4), Q3 (3), Q4 (3)  
-* **4-3-3-3** → Q1 (4), Q2 (3), Q3 (3), Q4 (3)
+**Purpose:** define working hours and schedules. More than one schedule can exist, for example a 24x7 schedule alongside standard office hours, and one of them can be marked as the default.
 
-  #### **Quarter-Based Patterns**
+The management table lists **Name**, **Time Zone**, **Business Hour Type**, **Week Start Day**, **Is Default** and **Actions**. From Actions you can edit or delete a schedule, and new schedules can be created.
 
-* **4-4-5** → Each quarter has 3 periods: 4 weeks, 4 weeks, 5 weeks  
-* **4-5-4** → Each quarter has 3 periods: 4 weeks, 5 weeks, 4 weeks  
-* **5-4-4** → Each quarter
+![Business Hours tab listing the configured schedules](../assets/shots/company-hours.png)
 
-  #### **Fill Fields** 
+*Business Hours tab.*
 
-* **Start Date Month** → Select the starting month of the fiscal year.  
-* **Start Date Day** → Define the exact starting day.  
-* **Week Start Day** → Choose the first day of the week (e.g., Sunday, Monday).  
-* **Display Fiscal Year Based On** → Choose **Starting Year** or **Ending Year**.  
-* **Number of Weeks By** → Define how weeks are calculated (monthly/quarterly).  
-* **Period Display Option** → Select display format for periods in reports.  
-   has 3 periods: 5 weeks, 4 weeks, 4 weeks  
-  
+#### Create Business Hours
 
-## **3\. Business Hours Tab**
+| Field | Description |
+| --- | --- |
+| Name | Descriptive name for the schedule. |
+| Time Zone | Timezone the schedule applies to. |
+| Week Start Day | Day the week starts on, such as Sunday or Monday. |
+| Business Hour Type | Type of schedule, for example 24x7 or office hours. |
+| Is Default | Checkbox making this the default schedule. |
+| Is Active | Checkbox controlling whether the schedule is active. |
 
-**Purpose:** Define organizational working hours and schedules.
+![Create Business Hours form](../assets/shots/company-hours-form.png)
 
-![company info](media/company-info/image-5.png)
+*Create Business Hours.*
 
+### 5. Shift Hours
 
-* **Business Hours Management Table:**  
-   Columns → Name, Time Zone, Business Hour Type, Week Start Day, Is Default, Actions
+On **Working Hours**, click **Shift Hours**. The heading is **Shift Hours**, and the line under it reads “Set up shift-based working hours for employees with non-standard schedules.”
 
-* Supports multiple schedules (e.g., 24x7, standard office hours).
+Click **Add** to open **Create Shift Hour**. The list shows **Name**, **Shift Hours**, **Week Days**, **Time Zone** and **Assigned Users**, with **Edit** and **Delete**. Shift Hours is **Same Hour Every Day** or **Different Hour Per Day**. When the hours differ by day, Week Days says **Hours vary by day**. When none exist yet, the panel says “Nothing to show yet. Please add your Shift Hours.” and offers **Add New**.
 
-* Configurable timezone and week start day.
+![Shift Hours list with APAC Night, Saturday Support and Weekday Desk](../assets/shots/company-shift-hours.png)
 
-* One schedule can be marked as **Default**.
+*Shift Hours. Each shift, its days and hours, time zone and how many people are assigned.*
 
-**Actions Available:**
+#### Create Shift Hour
 
-* Edit business hours
+| Field | Description |
+| --- | --- |
+| Name | Name of the shift. Placeholder: e.g. US Shift, APAC Support. |
+| Time Zone | Timezone the shift uses. |
+| Shift Hours | **Same Hour Every Day**  or  **Different Hour Per Day** . |
+| Week Days | Sunday through Saturday. Tick the days this shift covers. |
+| Default Start Time / Default End Time | Hours used when Shift Hours is Same Hour Every Day. Times are 24-hour: 5:30 PM is 17:30. |
+| Break Hours 1 / Break Hours 2 | **No break hours** ,  **Same hours every day**  or  **Different hours every day** . |
+| Assigned Users | People who work this shift. Filter narrows the list. |
 
-* Delete business hours
+![Create Shift Hour form with name, timezone, week days, breaks and assigned users](../assets/shots/company-shift-hours-form.png)
 
-* Create new business hours
+*Create Shift Hour.*
 
-**Create Business Hours:**
+**Save** stores the shift. **Save & New** stores it and opens a blank form. People chosen under Assigned Users see those hours in [My Settings → Shift Hours](/crm/functional/v1.0/mysettings/shift-hours).
 
-![company info](media/company-info/image-6.png)
+### 6. Holidays Tab
 
-* Name: Enter a descriptive schedule name.
+**Purpose:** maintain the company holiday calendar. Both single-day and multi-day holidays are supported, as are holidays that recur every year such as New Year or Independence Day.
 
-* Time Zone: Select relevant timezone.
+The management table lists **Holiday Name**, **Start Date**, **End Date**, **Recurring** and **Actions**, where holidays can be edited, deleted or created.
 
-* Week Start Day: Choose day (e.g., Sunday, Monday).
+![Holidays tab listing the holiday calendar](../assets/shots/company-holiday-list.png)
 
-* Business Hour Type: e.g., 24x7, office hours.
+*Holidays tab.*
 
-* Is Default  
-* Is Active
+#### Create Holiday
 
-## **4\. Holidays Tab**
+| Field | Description |
+| --- | --- |
+| Holiday Name | Name of the holiday. |
+| Start Date / End Date | Duration of the holiday. |
+| All Users | Applies the holiday to every user. |
+| Specific Users | Applies the holiday only to the selected users. |
+| Recurring | Repeats the holiday annually. |
+| Holiday Frequency and Yearly Repeat Type | Settings that define the repeat pattern. |
 
-**Purpose:** Manage the company holiday calendar.  
+Each mistake is shown on its field. A date that is already a holiday is refused. The repeat choices explain how an annual holiday is applied.
 
-![company info](media/company-info/image-7.png)
+![Create Holiday form](../assets/shots/company-holiday-form.png)
 
+*Create Holiday.*
 
-* **Holiday Management Table:**  
-   Columns → Holiday Name, Start Date, End Date, Recurring, Actions
+### 7. Currencies Tab
 
-* Supports single-day or multi-day holidays.
+**Purpose:** manage the company currency, live rates and dated rates. Currency management stays on this tab. It is not part of the company create or edit form.
 
-* Allows recurring annual holidays (e.g., New Year, Independence Day).
+The currency settings (the enable switch, the default currency, the exchange rate options and **Refresh Now**) are controlled by the change permission on multiple currencies only. Users who can only view see the switch and the selects greyed out, and no **Refresh Now** button. The tab has three panels once multiple currencies are on: **Rates & Formatting**, **Currencies** and **Dated Exchange Rates**.
 
-**Actions Available:**
+#### Rates & Formatting
 
-* Edit holiday
+- **Default Currency:** the currency every other currency is converted from. Changing it recalculates conversion rates. A preferred currency on a user stays inside that user's company.
+- **Enable Multiple Currency:** allow records in more than one currency. Turning it off hides the other currency options.
+- **Auto Fetch Exchange Rate:** fetch rates when a currency is added, when the default changes, and when rates are refreshed. Turn it off to type every rate.
+- **Keep Rates Up To Date:** refresh the other currencies daily or weekly. The default currency stays at 1. **Refresh Now** fetches immediately, and **Last Refreshed** shows when that last happened.
+- **Rate alert:** administrators are told when a rate moves past the configured threshold.
+- **Keep Rate History:** save a dated exchange rate whenever a rate is added or changes, so older records keep the rate that applied then.
+- **Formatting:** decimal places and number grouping for amounts.
 
-* Delete holiday
+#### Currencies
 
-* Create holiday
+The currency table shows **Currency Code**, **Name**, **Default Currency**, **Conversion Rate**, **Decimal Places** and **Number Grouping Format**. Rows are edited with the pencil icon and removed with the trash icon.
 
-**Create Holiday:**
+![Currencies tab with default currency and currency list](../assets/shots/company-currency-table.png)
 
-![company info](media/company-info/image-8.png)
+*Currencies tab.*
 
+#### Add New Currency
 
-* Holiday Name: Enter holiday name.
+| Field | Description |
+| --- | --- |
+| Currency | Chosen from a dropdown. |
+| Conversion Rate | Rate against the default currency. |
+| Decimal Places | Precision used for amounts. |
+| Number Grouping Format | Grouping style, for example 1,234,567. |
 
-* Start Date / End Date: Define duration.
+![Add New Currency form](../assets/shots/company-currency-form.png)
 
-* All Users: Apply to all users.
+*Add New Currency.*
 
-* Specific Users: Assign to selected users only.
+#### Additional currency features
 
-* Recurring: Enable annual repetition.
+- **Duplicate currencies:** a currency the company already has cannot be added again, from the form or by import. The message is “This currency has already been added.”
+- **Change Default Currency:** done from the default-currency control; the system recalculates rates automatically.
+- **Dated Exchange Rates:** set a different conversion rate for a date range. Pick the range, or use **New Exchange Rates**. A dated rate can be edited or deleted. The **Dated Exchange Rates** panel shows only when the company has more than one currency.
 
-* Holiday Frequency & Yearly Repeat Type: Configure repeat pattern.
+![Dated exchange rates for a date range](../assets/shots/company-dated-rates.png)
 
-## **5\. Currencies Tab**
+*Managing conversion rates.*
 
-**Purpose:** Manage multi-currency settings and exchange rates.
+### 8. Recycle Bin Policy Tab
 
-![company info](media/company-info/image-9.png)
+**Purpose:** control how long deleted records can be recovered.
 
-* **Default Currency:** Company’s primary currency.
+- **Default Expire Days:** the retention period for deleted records; the default is 30 days. When that period ends, the records are removed permanently.
+- **No expiry:** keep deleted records until someone removes them. While this is on, the days field and its save button stay disabled.
+- **Save:** applies the updated retention setting.
 
-* **Enable Multiple Currencies:** Toggle ON to support multiple currencies.
+![Recycle Bin Policy tab with the default expire days setting](../assets/shots/company-recycle.png)
 
-* **Currency Management Table:**  
-   Columns → Currency Code, Name, Default Currency, Conversion Rate, Decimal Places, Number Grouping Format
+*Recycle Bin Policy tab.*
 
-**Add New Currency:**
+## Benefits
 
-![company info](media/company-info/image-10.png)
-
-
-* Currency: Select from dropdown.
-
-* Conversion Rate: Define against default currency.
-
-* Decimal Places: Specify precision.
-
-* Number Grouping Format: e.g., 1,234,567.
-
-**Actions Available:**
-
-* Edit currency (pencil icon)
-
-* Delete currency (trash icon)
-
-**Additional Currency Features:**
-
-* **Change Default Currency:** Update via form or checkbox. System recalculates rates automatically.
-
-* **Update Conversion Rates:** Change conversion rate across currencies.
-
-* **Dated Exchange Rates:** Add exchange rates valid for specific dates.  
-
-![company info](media/company-info/image-11.png)
-
-
-## **6\. Recycle Bin Policy Tab**
-
-**Purpose:** Configure record retention and recovery policy.
-
-![company info](media/company-info/image-12.png)
-
-
-* **Default Expire Days:** Specify how long deleted records remain recoverable (default \= 30 days).
-
-* **Save Button:** Apply updated retention settings.
-
-## **Benefits**
-
-* **Centralized Configuration:** One place for all organization-level settings.
-
-* **Multi-Currency Support:** Handle global operations with flexible exchange rates.
-
-* **Flexible Scheduling:** Define multiple business hours and holiday calendars.
-
-* **Financial Integration:** Fiscal year settings integrated with analytics and forecasting.  
-* **Data Governance:** Control over retention periods for compliance.  
-* **User-Friendly Design:** Tab-based layout with clear action buttons.  
-* **System-Wide Impact:** Configurations apply across all CRM modules.  
-* **Scalable Management:** Supports growth with multiple currencies, schedules, and policies.
+- Organisation-level settings are configured in one central place.
+- Multi-currency support with flexible exchange rates.
+- Flexible scheduling through business hours, shift hours and holiday calendars.
+- Fiscal year settings feed analytics and forecasting.
+- Retention controls support data governance.
+- A tab-based layout with clear action buttons.
+- Settings apply system-wide across CRM modules.
+- Scales to multiple currencies, schedules and policies.

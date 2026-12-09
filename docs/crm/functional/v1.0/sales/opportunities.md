@@ -1,146 +1,149 @@
-# **Opportunities – Functional Guide**
+# Opportunities
 
-## **Introduction**
+Manage active sales deals through the pipeline stages, track their progress and close them, with related contacts, activities and follow-ups in one place.
 
-The Opportunities module in Horilla CRM is designed to simplify and optimize the management of active sales deals. It provides a structured and efficient way to track opportunities through pipeline stages, monitor progress, and close deals. With a user-friendly interface and powerful features, the module helps teams organize deal information, manage related contacts and activities, and ensure timely follow-ups — enabling a seamless sales workflow from prospect to close.
+## Introduction
 
-## **Key Features and Functionalities**
+The Opportunities module is where active sales deals are managed. It lets sales teams move deals through the pipeline stages, monitor how each deal is progressing, close deals, and manage the contacts, activities and follow-ups attached to them.
 
-### **Opportunities Overview**
+## Key Features and Functionalities
 
-**Purpose:** Provide a centralized view of all opportunities for efficient management.
+### 1. Opportunities Overview
 
-**Access:** Sales → Opportunities
+**Purpose:** see and manage every opportunity from one centralised list.
 
-![opportunities](media/opportunities/image-1.png)
+1. Go to **Sales → Opportunities**. The page opens on the Kanban view. List, the tabular view, is on the view toolbar.
+2. In List view, use the search box and filters to narrow the opportunities by criteria such as opportunity name, stage or owner.
+3. Columns can be sorted, and the filters applied to the list can be customised.
+4. Select opportunities with the row checkboxes to run bulk actions: **Update**, **Export** and **Bulk Delete**.
 
-* View all opportunities in a structured tabular format.  
-* Use search and filters to quickly locate opportunities based on criteria such as name, stage, or owner.  
-* Columns are sortable and filters are customizable for better usability.  
-* Perform bulk actions by selecting opportunities using checkboxes: **Update**, **Export**, **Bulk Delete**.
+![Opportunities list view in Horilla CRM](../assets/shots/opportunities-1.png)
 
-### **Kanban View**
+*Opportunities list view.*
 
-**Purpose:** Offer a visual representation of opportunities organized by their current sales stage.
+### 2. Kanban View
 
-![opportunities](media/opportunities/image-2.png)
+**Purpose:** follow the sales pipeline visually, stage by stage.
 
+- Each column represents a stage of the sales pipeline.
+- How opportunities are categorised into stages is customised through the Kanban settings.
+- Drag and drop an opportunity card from one column to another to move it to a different stage.
 
-* View opportunities organized into columns representing different stages.  
-* Customize stage categorization through Kanban settings.  
-* Use drag-and-drop to move opportunities between stages.  
-* Easily track pipeline progress and movement.
+![Opportunities Kanban view](../assets/shots/opportunities-2.png)
 
-### **Card View**
+*Kanban view, with one column per pipeline stage.*
 
-**Purpose:** Present opportunities in a compact, easy-to-scan format.
+### 3. Card View
 
-* Switch to Card View from the toolbar.  
-* Each card displays key details: Name, Stage, Amount, Owner.  
-* Supports the same search and filter options as List View.
+**Purpose:** scan opportunities as compact summary cards.
 
-![opportunities](media/opportunities/image-3.png)
+- Switch to Card View from the view toolbar.
+- Each card shows the key details: **Name**, **Stage**, **Amount** and **Owner**.
+- The same search and filter options available in List View apply here.
 
+![Opportunities card view](../assets/shots/opportunities-3.png)
 
-### **Group By View**
+*Card view.*
 
-**Purpose:** Organize opportunities into categorized groups for better analysis.
+### 4. Group By View
 
-* Switch to Group By View from the toolbar.  
-* Group opportunities by fields such as Stage, Owner, Lead Source, Account.  
-* View opportunities in collapsible sections for easier comparison.  
-* Helps identify trends, concentrations, and gaps across categories.
+**Purpose:** organise opportunities into collapsible groups for comparison.
 
-![opportunities](media/opportunities/image-4.png)
+- Switch to Group By View from the view toolbar.
+- Group opportunities by **Stage**, **Owner**, **Lead Source** or **Account**.
+- Each group appears as a section that can be expanded or collapsed, making sets of deals easier to compare.
 
+![Opportunities grouped by stage, with deals listed under Prospecting](../assets/shots/opportunities-4.png)
 
-### **Chart View**
+*Group By view.*
 
-**Purpose:** Visualize opportunity data for insights and reporting.
+### 5. Chart View
 
-![opportunities](media/opportunities/image-5.png)
+**Purpose:** analyse opportunity data graphically.
 
+- Switch to Chart View from the view toolbar.
+- Charts summarise opportunities by stage, by source and by ownership, giving a view of pipeline health and deal distribution.
 
-* Switch to Chart View from the toolbar.  
-* Displays graphical representations of opportunity stages, sources, and ownership.  
-* Useful for analyzing pipeline health and deal distribution trends.
+![Opportunities chart view](../assets/shots/opportunities-5.png)
 
-### **Split View**
+*Chart view.*
 
-**Purpose:** Improve efficiency by viewing list and details simultaneously.
+### 6. Split View
 
-![opportunities](media/opportunities/image-6.png)
+**Purpose:** read opportunity details without leaving the list.
 
-* Activate Split View from the toolbar.  
-* Left panel: Opportunity list.  
-* Right panel: Opportunity details.  
-* Clicking an opportunity instantly loads its details without page navigation.
+- Activate Split View from the view toolbar.
+- The left panel holds the opportunity list; the right panel shows the details of the selected opportunity.
+- Selecting an opportunity on the left loads its details on the right, with no page navigation.
 
-### **Timeline View**
+![Opportunities split view](../assets/shots/opportunities-6.png)
 
-**Purpose:** Display opportunities in chronological order.
+*Split view: list on the left, details on the right.*
 
-![opportunities](media/opportunities/image-7.png)
+### 7. Timeline View
 
+**Purpose:** see opportunities in chronological order.
 
-* Switch to Timeline View from the toolbar.  
-* Organizes opportunities based on creation or activity dates.  
-* Helps identify activity trends and peak sales periods.
+- Switch to Timeline View from the view toolbar.
+- Opportunities are ordered by creation date or activity date, which makes trends and peak periods visible.
 
-### **Creating a New Opportunity**
+![Opportunities timeline view](../assets/shots/opportunities-7.png)
 
-**Purpose:** Capture and store new opportunity information.
+*Timeline view.*
 
-Click the **New** button on the Opportunities page to open the creation form. The form supports two modes, which can be switched at any time:
+### 8. Creating a New Opportunity
 
-##### **Multi-Step Form**
+**Purpose:** capture and store the information of a new deal.
 
-Designed for guided and structured data entry divided into steps:
+Click **New** on the Opportunities page to open the creation form. The form offers two entry modes, and you can switch between them at any time while filling it in.
 
-![opportunities](media/opportunities/image-8.png)
+#### Multi-Step Form
 
+1. **Step 1 – Opportunity Information:** Opportunity Owner, Opportunity Name, Account, Amount, Expected Close Date, Stage.
+2. **Step 2 – Additional Information:** Probability, Lead Source, Campaign.
+3. **Step 3 – Description.**
+4. Use **Next** and **Previous** to move between the steps, then click **Save** to create the opportunity.
 
-* **Step 1 — Opportunity Information:** Owner, Name, Account, Amount, Expected Close Date, Stage  
-* **Step 2 — Additional Information:** Probability, Lead Source, Campaign  
-* **Step 3 — Description**
+![Multi-step opportunity creation form](../assets/shots/opportunities-n-multi.png)
 
-Use **Next** and **Previous** to move between steps. Click **Save** to create the opportunity.
+*Multi-step opportunity creation form.*
 
-#### **Single-Step Form**
+#### Single-Step Form
 
-Designed for quick data entry when all information is readily available:
+- All opportunity fields are presented on one page for quick data entry.
+- Use the toggle in the form header to switch to single-step mode.
+- Click **Save** to create the opportunity.
 
-![opportunities](media/opportunities/image-9.png)
+![Single-step opportunity creation form](../assets/shots/opportunities-n-single.png)
 
+*Single-step opportunity creation form.*
 
-* Displays all opportunity fields on a single page.  
-* Allows faster input without step navigation.  
-* Use the **toggle** in the form header to switch to Single-Step mode.  
-* Click **Save** to create the opportunity.
+### 9. Opportunity Detailed Information
 
-### **Opportunity Detailed Information**
+**Purpose:** work with everything recorded against a single opportunity.
 
-**Purpose:** Provide a complete view and management interface for each opportunity.
+- Open the detail view by clicking an opportunity from any of the views above.
+- Related lists cover the **Contacts** attached to the deal along with their roles, the **opportunity team** and the **opportunity splits**.
+- Further sections hold **Activities**, **Cadences**, **Notes and Attachments** and **History**.
+- **Add Members** on the opportunity team is required. Each member row must be complete, for example a message reads "Member Role is required for member row 2.", and an empty form shows "Add at least one member." Users who are already members are not offered in the member dropdown.
+- Clicking anywhere on a Kanban card, list row or card-view item opens the opportunity. Kanban and Group By list every stage, even one with no opportunities.
 
-![opportunities](media/opportunities/image-10.png)
+Edit Details checks the opportunity the same way a normal save does. **Probability** stays read-only. Changing **Stage** refreshes Probability, and **Expected Revenue** follows Amount × Probability. An empty Amount clears Expected Revenue. The separate Edit action is not shown when Edit Details can edit the record.
 
-Open by clicking an opportunity from any view. Includes:
+![Opportunity detail view](../assets/shots/opportunities-n-detail.png)
 
-* Related lists (Contacts with roles, opportunity team,opportunity splits)  
-* Activities  
-* Cadences  
-* Notes and attachments  
-* History
+*Opportunity detail view with related lists, activities, cadences, notes and history.*
 
-### **Closing an Opportunity**
+### 10. Closing an Opportunity
 
-**Purpose:** Mark an opportunity as won or lost when it reaches the final stage.
+**Purpose:** record the final outcome of a deal.
 
-![opportunities](media/opportunities/image-11.png)
+1. Open the opportunity's detail view and click the last pill in the progress bar.
+2. A selection modal appears offering two outcomes: **Closed Won** for a successful deal and **Closed Lost** for an unsuccessful one.
+3. Select the outcome to finalise the opportunity.
 
-* Click the final stage in the progress bar on the opportunity detail view.  
-* A selection modal appears with two options:  
-  * **Closed Won** — marks the deal as successfully closed.  
-  * **Closed Lost** — marks the deal as lost.  
-* Select the appropriate outcome to finalize the opportunity.
+Each pipeline stage has a **Stage Type**: **Open**, **Closed Won** or **Closed Lost**. Stages are always ordered with the open stages first, then Closed Won, then Closed Lost. The stage funnel charts on the dashboard count every opportunity that reached a stage, show only the open stages and Closed Won, and leave lost opportunities out.
 
+![Closing an opportunity: Closed Won or Closed Lost selection modal](../assets/shots/opportunities-n-single.png)
+
+*Closing an opportunity as Closed Won or Closed Lost.*

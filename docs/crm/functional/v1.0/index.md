@@ -1,119 +1,202 @@
-# **CRM Documentation**
+# CRM Documentation
 
-## **What is Horilla CRM?**
+Functional guide to Horilla CRM — sales, marketing, customer data, scheduling, analytics, automation, messaging and administration in a single open-source platform.
 
-Horilla CRM is a comprehensive, open-source Customer Relationship Management solution engineered to unify sales, marketing, customer data management, scheduling, analytics, automation, and system administration into one cohesive platform. Designed with scalability, flexibility, and usability in mind, Horilla CRM empowers businesses to efficiently manage the entire customer lifecycle — from lead generation and campaign execution to deal closure, forecasting, and beyond.
+## What is Horilla CRM?
 
-By connecting every customer touchpoint — from initial engagement and campaigns to sales opportunities, activities, and analytics — Horilla CRM ensures complete visibility across your organization's interactions. Its intuitive design, configurable structure, real-time capabilities, and robust reporting tools make it a powerful system for enhancing productivity, improving collaboration, and driving informed decision-making.
+Horilla CRM is an open-source customer relationship management platform that brings sales, marketing, customer data, scheduling, analytics, automation and administration together in one system. This documentation covers the complete working cycle it supports, from capturing a lead through to managing deals and forecasting revenue.
 
-### **Integrated Platform Foundation**
+## Integrated Platform Foundation
 
-At its core, Horilla CRM operates as a fully integrated workspace that unifies all customer-facing operations. Sales management, marketing campaigns, customer data, scheduling, analytics, automation, and administrative controls are brought together into a single cohesive system — eliminating data silos and ensuring seamless information flow across all business functions. Real-time notifications via WebSockets and background task processing via Celery keep the platform responsive and up to date without manual intervention.
+Every module shares a single workspace, so records, people and activity stay connected rather than siloed. Real-time notifications are delivered over WebSockets, and background processing is handled by Celery.
 
-### **Comprehensive Modules**
+## Comprehensive Modules
 
-Horilla CRM is organized into purpose-built modules that together form a complete CRM suite.
+The product is organised into functional areas. Each guide below describes the screens, fields, actions and workflows of its module.
 
-#### **Sales**
+### Sales
 
-Manage the complete sales lifecycle with modules for Leads, Campaigns, Opportunities, and Forecast.
+- [Leads](/crm/functional/v1.0/sales/leads) Lead capture and tracking, with a lead scoring engine, Web-to-Lead forms and Email to Record.
+- [Campaigns](/crm/functional/v1.0/sales/campaigns) Marketing campaign planning and tracking.
+- [Opportunities](/crm/functional/v1.0/sales/opportunities) Deal management, including big deal alerts and split revenue.
+- [Forecast](/crm/functional/v1.0/sales/forecast) Revenue forecasting and target tracking.
 
-* **Leads** — Capture, qualify, score, and nurture potential customers. Includes a lead scoring engine, Web-to-Lead public forms, Mail-to-Lead email automation, customizable pipeline stages, and full conversion to accounts, contacts, and opportunities.  
-* **Campaigns** — Plan, execute, and track multi-channel marketing campaigns. Monitor campaign performance, lead attribution, conversion rates, and ROI in real time.  
-* **Opportunities** — Manage deals through a configurable sales pipeline. Track stage probability, big deal alerts, split revenue, opportunity teams, and forecasting alignment.  
-* **Forecast** — Project revenue against targets with configurable forecast types and periods. Monitor sales performance and accuracy across teams.
+### People
 
-#### **People**
+- [Accounts](/crm/functional/v1.0/people/accounts) Company records and their relationships.
+- [Contacts](/crm/functional/v1.0/people/contacts) Individual people linked to accounts and deals.
 
-Centralize and manage all organizational relationships with dedicated modules for Accounts and Contacts.
+### My Jobs
 
-* **Accounts** — Maintain detailed company and organization profiles, account hierarchies, linked contacts, and interaction history.  
-* **Contacts** — Manage individual contact profiles with full relationship tracking, activity history, and association to accounts and opportunities.
+- [My Bookings](/crm/functional/v1.0/myjobs/bookings) Meetings booked through a public booking page, for hosts and participants.
+- [Approval Jobs](/crm/functional/v1.0/myjobs/approval-jobs) Records waiting on the signed-in user for approval.
+- [Review Jobs](/crm/functional/v1.0/myjobs/review-jobs) Records waiting on the signed-in user for review.
 
-#### **Schedule**
+### Schedule
 
-Manage all time-based activities with Calendar and Activities modules.
+- [Calendar](/crm/functional/v1.0/schedule/calendar) Scheduling, with two-way Google Calendar sync.
+- [Activities](/crm/functional/v1.0/schedule/activities) Tasks, calls, meetings and other follow-up work.
 
-* **Calendar** — Schedule and visualize activities across Month, Week, Day, and Year views with color-coded activity types. Includes Google Calendar two-way sync with real-time push notifications.  
-* **Activities** — Create and track Tasks, Events, Meetings, and Calls linked to any CRM record. Manage unavailability and monitor progress through list and Kanban layouts.
+### Analytics
 
-#### **Analytics**
+- [Reports](/crm/functional/v1.0/analytics/reports) Reporting with export to CSV, Excel, PDF and PNG.
+- [Dashboards](/crm/functional/v1.0/analytics/dashboards) Live metric dashboards. Named ranges cover today, yesterday, this week and this month, plus a custom range.
 
-Transform data into actionable insights with Reports and Dashboards.
+### Mobile
 
-* **Reports** — Build customizable data reports with tables, pivot views, and charts. Schedule and export reports in CSV, Excel, PDF, and PNG formats.  
-* **Dashboards** — Design personalized visual dashboards with KPI cards, ECharts-based charts, and real-time metrics for comprehensive business intelligence.
+- [Phone layout](/crm/functional/v1.0/mobile) Optional layout at `/m/` with My work, Agenda and Records.
 
-#### **Settings**
+### Settings
 
-Configure system-wide parameters from a centralized administrative hub.
+Each group below is one menu in the Settings sidebar, in the same order as the product.
 
-* **General Settings** — Company information, branches, departments, users, and groups.  
-* **Mail Settings** — Incoming and outgoing mail server configuration, mail templates, and automation rules.  
-* **Base Settings** — Pipeline stage management (Lead Stages, Opportunity Stages), scoring rules, relationship roles, recycle bin, and data import/export controls.  
-* **Integrations** — Google Calendar integration toggle, Web-to-Lead form builder, and Mail-to-Lead email account configuration.
+#### General
 
-#### **My Settings**
+- [Company Information](/crm/functional/v1.0/settings/company-information)
+- [Users](/crm/functional/v1.0/settings/users)
+- [Roles and Permissions](/crm/functional/v1.0/settings/roles-permissions)
+- [Booking Pages](/crm/functional/v1.0/settings/booking-pages)
 
-Personalize each user's individual CRM experience.
+#### Base
 
-* User profile, regional formatting, and localization preferences.  
-* Login history and session transparency.  
-* Opportunity team management.  
-* Keyboard shortcut configuration.
+- [Branches & Departments](/crm/functional/v1.0/settings/branches-and-departments)
+- [Relationship Roles](/crm/functional/v1.0/settings/relationship-roles)
+- [Scoring Rules](/crm/functional/v1.0/settings/scoring-rules)
 
-### **Key Capabilities**
+#### Mail
 
-#### **Flexible Visualization**
+- [Outgoing Mail Configuration](/crm/functional/v1.0/settings/outgoing-mail-configuration)
+- [Incoming Mail Configuration](/crm/functional/v1.0/settings/incoming-mail-configuration)
+- [Mail Template](/crm/functional/v1.0/settings/mail-template)
+- [Inbox and Outbox](/crm/functional/v1.0/settings/inbox)
 
-Every major module supports multiple view modes to match different work styles:
+#### Integrations
 
-* **List View** — Tabular data with sorting, filtering, and column customization.  
-* **Kanban View** — Visual pipeline management with drag-and-drop stage updates.  
-* **Card View** — Compact card layout for a quick overview of records.  
-* **Group By View** — Segment records by any field for comparative analysis.  
-* **Chart View** — ECharts-based visualizations for trend and distribution analysis.  
-* **Split View** — Side-by-side list and detail panel for fast review and editing.  
-* **Timeline View** — Chronological view of records based on dates and activity.
+- [Google Calendar Sync](/crm/functional/v1.0/settings/google-calendar-sync)
+- [Meeting Integration](/crm/functional/v1.0/settings/meeting-integration)
+- [Call Integration](/crm/functional/v1.0/settings/calls-integration)
 
-#### **Advanced Filtering and Customization**
+#### Notifications
 
-* Customizable filters with multiple conditions and saved filter sets.  
-* Column personalization and field reordering.  
-* Recently Viewed, Recently Created, and Recently Modified record tracking.
+- [Notification Template](/crm/functional/v1.0/settings/notification-template)
 
-#### **Automation and Integration**
+#### Automations
 
-* **Workflow Automations** — Trigger email notifications or in-app alerts on record create, update, delete, or on a schedule, with AND/OR condition logic.  
-* **Sales Cadences** — Multi-step automated follow-up sequences for lead nurturing.  
-* **Google Calendar Sync** — Bidirectional real-time sync with push notification delivery.  
-* **Mail-to-Lead** — Automatic lead creation from IMAP and Microsoft Outlook inboxes.  
-* **Web-to-Lead** — Embeddable public lead capture forms for external websites.
+- [Message Automations](/crm/functional/v1.0/settings/mail-and-notification)
+- [Cadences](/crm/functional/v1.0/settings/cadences)
+- [Workflow Rules](/crm/functional/v1.0/settings/automations)
 
-#### **Robust Data Management**
+#### Lead
 
-* Bulk operations: Update, Delete, and Export across all modules.  
-* Multi-format export: CSV, Excel, PDF, PNG.  
-* Import tools with field mapping for bulk data entry.  
-* Recycle bin with record restoration.  
-* Complete audit trails and change history on every record.  
-* Duplicate detection and record merging.
+- [Lead Stages](/crm/functional/v1.0/settings/lead-stage)
+- [Lost Reasons](/crm/functional/v1.0/settings/lost-reasons)
+- [Email to Record](/crm/functional/v1.0/settings/mail-to-lead)
+- [Web to Lead](/crm/functional/v1.0/settings/web-to-lead)
 
-#### **Real-Time Collaboration**
+#### Duplicate Control
 
-* WebSocket-powered live notifications delivered instantly in-app.  
-* Real-time dashboard metric updates.  
-* Activity streaming across linked records.
+- [Matching Rules](/crm/functional/v1.0/settings/matching-rules)
+- [Duplicate Rules](/crm/functional/v1.0/settings/duplicate-rules)
 
-#### **Access Control and Security**
+#### Process Builder
 
-* Four-layer permission model: Model-level, Field-level, Row-level (owner-based), and Role hierarchy.  
-* Company-based multi-tenancy — each company's data is fully isolated.  
-* User groups with defined access levels.  
-* Opportunity team access control (Read/Write or Read-Only).  
-* Login history monitoring and session tracking.
+- [Review Process](/crm/functional/v1.0/settings/review-process)
+- [Approval Process](/crm/functional/v1.0/settings/approval-process)
 
-### **Tailored Adaptability**
+#### WhatsApp
 
-Horilla CRM's modular architecture and configurable structure make it suitable across diverse industries and business models — from small teams managing local relationships to enterprises coordinating complex multi-branch sales operations. Its open-source foundation ensures it can be extended and tailored to meet specific organizational requirements.
+- [WhatsApp](/crm/functional/v1.0/settings/whatsapp)
 
+#### Opportunity
+
+- [Opportunity Stages](/crm/functional/v1.0/settings/opportunity-stage)
+- [Opportunity Teams & Splits](/crm/functional/v1.0/settings/opportunity-teams-split)
+- [Big Deal Alert](/crm/functional/v1.0/settings/big-deal-alert)
+
+#### Field Management
+
+- [Field Management](/crm/functional/v1.0/settings/field-management)
+
+#### Theme Manager
+
+- [Colour Theme](/crm/functional/v1.0/settings/colour-theme)
+
+#### Data Management
+
+- [Import Data](/crm/functional/v1.0/settings/import-data)
+- [Export Data](/crm/functional/v1.0/settings/export-data)
+- [Recycle Bin](/crm/functional/v1.0/settings/recycle-bin)
+
+#### About System
+
+- [Version Info](/crm/functional/v1.0/settings/version-info)
+
+### My Settings
+
+Per-user preferences that affect only the signed-in user.
+
+- [Profile](/crm/functional/v1.0/mysettings/profile)
+- [Product Tours](/crm/functional/v1.0/mysettings/product-tours)
+- [Regional & Formatting](/crm/functional/v1.0/mysettings/regional-formatting)
+- [Change Password](/crm/functional/v1.0/mysettings/change-password)
+- [Login History](/crm/functional/v1.0/mysettings/login-history)
+- [Holiday](/crm/functional/v1.0/mysettings/holiday)
+- [Shift Hours](/crm/functional/v1.0/mysettings/shift-hours)
+- [Google Calendar](/crm/functional/v1.0/mysettings/google-calendar) Shown when an administrator has enabled Google Calendar for the company.
+- [Opportunity Team](/crm/functional/v1.0/mysettings/opportunity-teams) Shown when an administrator has enabled team selling for the company.
+- [Short Keys](/crm/functional/v1.0/mysettings/short-keys)
+- [Meeting](/crm/functional/v1.0/mysettings/google-calendar#meeting-accounts) Shown when an administrator has enabled meeting integration for the company.
+- [Calls](/crm/functional/v1.0/settings/calls-integration) Shown when an administrator has enabled call integration for the company.
+
+## Key Capabilities
+
+### Flexible Visualisation
+
+Records can be viewed as a **List**, **Kanban** board, **Card** grid, **Group By** breakdown, **Chart**, **Split** view, **Timeline** or **Oldest First**. Group By can expand the groups in view and continue as the user scrolls, and those groups support the same bulk actions as the list. A detail page edits its fields through **Edit Details**, which checks the form the same way a normal save does and shows each mistake under its field.
+
+### Advanced Filtering and Customisation
+
+- Multi-condition filters that can be saved and reused.
+- Personalised column selection per list.
+- Recently Viewed, Recently Created and Recently Modified tracking.
+
+### Automation and Integration
+
+- Message automations.
+- Workflow rules.
+- Sales cadences.
+- WhatsApp accounts, templates, flows and bot rules. Incoming webhooks are accepted only when Meta's signature matches the account's app secret.
+- Google Calendar synchronisation.
+- Email to Record, which can create a Lead or a Contact from the Inbox.
+- Web-to-Lead forms.
+- Public booking pages.
+- A Product Tour of Home and Leads, plus tours for the other main record screens. A step is skipped when it is not on the page.
+
+### Robust Data Management
+
+- Bulk update, delete and export.
+- Export in multiple formats.
+- Import with field mapping.
+- Recycle Bin for deleted records.
+- Audit trails.
+- Duplicate detection and record merging.
+
+### Real-Time Collaboration
+
+- Live in-app notifications.
+- Dashboard metrics that update in real time.
+- Streaming activity feeds.
+
+### Access Control and Security
+
+- A four-layer permission model: model level, field level, row/owner level and role hierarchy. Users granted access to a record can act on it according to that grant.
+- A company chooses the languages it offers. A user's language list is limited to those languages.
+- Currency rates can refresh on a schedule, and each non-default currency can keep a dated history.
+- Company-based multi-tenancy.
+- User groups.
+- Opportunity team access granted as Read/Write or Read-Only.
+- Login history per user.
+
+## Tailored Adaptability
+
+The platform suits both small sales teams and multi-branch enterprises, and because it is open source it can be extended to fit requirements that the standard configuration does not cover.

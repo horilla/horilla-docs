@@ -1,117 +1,113 @@
-# **Outgoing Mail Configuration – Functional Guide**
+# Outgoing Mail Configuration
 
-## **1\. Introduction**
+Set up and manage the mail server connections the CRM uses to send outbound email.
 
-The Horilla CRM Outgoing Mail Configuration module is a critical component designed to establish and manage email server connections for sending outbound communications. It provides a secure, flexible, and user-friendly system that enables businesses to configure multiple email accounts, supporting both Microsoft Outlook/Office 365 OAuth authentication and other mail servers using SMTP protocols. The module facilitates seamless email integration, ensuring reliable communication with leads, contacts, and customers while supporting multiple mail configurations for different business needs.
+## Introduction
 
-## **2\. Key Features and Functionalities**
+The Outgoing Mail Configuration module is where email server connections for sending messages are created and maintained. Multiple configurations are supported, and connections can be made either to Microsoft Outlook / Office 365 through OAuth or to other mail servers through SMTP.
 
-### **2.1 Outgoing Mail Configurations Overview**
+## Key Features and Functionalities
 
-* **Purpose:** Display all configured outgoing mail servers in a centralized table view for easy access and management.  
-* Users can navigate to the "Settings" section in the header and select "Mail" \> "Outgoing Mail Server" to view the configuration list.  
-* The interface displays key information including:  
-  * Email Host Username (sender email address)  
-  * Type (Outlook or Mail)  
-  * Actions (various management icons)  
-* Includes a search functionality to quickly locate specific mail configurations.  
-* Features sortable columns with the ability to sort by "Email Host Username" and "Type" using the sorting indicators in the column headers.
+### 1. Outgoing Mail Configurations Overview
 
-![mail](media/outgoing_mail/image-1.png)
+**Purpose:** view every configured outgoing mail server in one table.
 
-### **2.2 Creating a New Mail Configuration**
+- Navigate to **Settings → Mail → Outgoing Mail Server**.
+- The table has three columns: **Email Host Username** (the sender address), **Type** (Outlook or Mail) and **Actions** (the management icons).
+- The row buttons are Refresh Token and Login (Outlook servers), Send Test Mail, Edit and Delete. Edit and Delete show disabled for users without the change or delete permission, and the **Actions** column is hidden when no row has a button the user can use. Adding a server needs the add permission on mail servers.
+- Use the search box to locate a specific configuration.
+- Sort by **Email Host Username** or **Type** using the indicators in the column headers.
 
-* **Purpose:** Enable the addition of new outgoing mail server configurations to support email sending capabilities.  
-* Click the "New" button to initiate the setup process.  
-* A modal dialog "Select Mail Server Type" appears with two configuration options:  
-  * **Outlook Mail Server:** For Microsoft Azure/Office 365 OAuth authentication  
-  * **Other Mail Servers:** For SMTP, Gmail, Yahoo, or any other mail server  
-* Users select the appropriate server type by clicking either "Select Outlook" or "Select Other" button.
+![Outgoing mail server list with email host username, type and actions columns](../assets/shots/outgoing-list.png)
 
-![mail](media/outgoing_mail/image-2.png)
+*The outgoing mail configurations list.*
 
-### **2.3 Configuring Outlook Mail Server**
+### 2. Creating a New Mail Configuration
 
-* **Purpose:** Set up Microsoft Outlook/Office 365 email integration using OAuth authentication.  
-* After selecting "Outlook Mail Server" from the server type selection modal, the "Create Mail Configuration" form opens.
+**Purpose:** add a new outgoing mail server configuration.
 
-![mail](media/outgoing_mail/image-3.png)
+1. Click **New**.
+2. In the **Select Mail Server Type** modal, choose one of the two options:
+   - **Outlook Mail Server** – Microsoft Azure / Office 365 using OAuth. Click **Select Outlook**.
+   - **Other Mail Servers** – SMTP, Gmail, Yahoo or other servers. Click **Select Other**.
 
-**Authentication Credentials:**
+![Select Mail Server Type modal with Outlook and Other Mail Servers options](../assets/shots/outgoing-type.png)
 
-* Client ID   
-* Outlook client secret   
-* Tenant ID  
-* Email Host Username  
-* Display Name  
-* Redirect URI
+*Choosing the mail server type.*
 
-**Endpoints (pre-populated with default values):**
+### 3. Configuring an Outlook Mail Server
 
-* OAuth authorization endpoint: `https://login.microsoftonline.com/cor`  
-* OAuth token endpoint: `https://login.microsoftonline.com/cor`  
-* Microsoft Graph API endpoint: `https://graph.microsoft.com/v1.0`
+**Purpose:** integrate a Microsoft Outlook or Office 365 account using OAuth.
 
-**Additional Options:**
+Selecting Outlook opens the **Create Mail Configuration** form.
 
-* Primary Mail Server toggle switch  
-* Click the "Save" button to finalize the configuration.
+![Create Mail Configuration form for an Outlook outgoing mail server](../assets/shots/outgoing-outlook.png)
 
-### **2.4 Configuring Other Mail Servers**
+*The Outlook mail configuration form.*
 
-* **Purpose:** Set up SMTP-based email servers including Gmail, Yahoo, or custom mail servers.  
-* After selecting "Other Mail Servers" from the server type selection modal, the "Outgoing Mail Server Configuration" form opens.
+#### Authentication credentials
 
-![mail](media/outgoing_mail/image-4.png)
+- Client ID
+- Outlook client secret
+- Tenant ID
+- Email Host Username
+- Display Name
+- Redirect URI
 
-**Server Connection Details:**
+#### Endpoints
 
-* Host  
-* Port   
-* Default From Mail   
-* Email Host Username 
+These fields are pre-populated:
 
-**Authentication and Display:**
+| Endpoint | Default value |
+| --- | --- |
+| OAuth authorization endpoint | `https://login.microsoftonline.com/cor` |
+| OAuth token endpoint | `https://login.microsoftonline.com/cor` |
+| Microsoft Graph API endpoint | `https://graph.microsoft.com/v1.0` |
 
-* Display Name   
-* App Password 
+#### Additional options
 
-**Security Settings:**
+- **Primary Mail Server** toggle.
 
-* Use TLS dropdown   
-* Use SSL dropdown   
-* Fail Silently dropdown
+Click **Save** to finalise the configuration.
 
-**Additional Options:**
+### 4. Configuring Other Mail Servers
 
-* Primary Mail Server toggle switch   
-* Use dynamic display name toggle switch   
-* Email Send Timeout (seconds) (required \- timeout duration for email sending attempts)  
-* Click the "Save" button to finalize the configuration.
+**Purpose:** set up an SMTP-based server such as Gmail, Yahoo or a custom server.
 
-### **2.5 Managing Existing Configurations**
+Selecting Other opens the **Outgoing Mail Server Configuration** form.
 
-* **Purpose:** Provide comprehensive management and control options for configured mail servers.  
-* Primary Mail Server enforcement — Only one configuration can be marked as Primary at a time. Setting a new configuration as Primary automatically removes the Primary designation from the previous one. If no configuration exists yet, the first one created is automatically set as Primary.
-* Each mail configuration row in the table includes multiple action icons that vary based on the mail server type:  
-  **For Outlook Mail Server Configurations:**  
-* Refresh token  
-* Login Outlook  
-* Send test mail  
-* Edit  
-* Delete  
-  **For Other Mail Server Configurations:**  
-* Send test mail  
-* Edit  
-* Delete
+![Outgoing Mail Server Configuration form for an SMTP mail server](../assets/shots/outgoing-smtp.png)
 
-## **3\. Best Practices**
+*The SMTP mail server configuration form.*
 
-* Configure at least one mail server before attempting to send emails from the CRM.  
-* Designate one configuration as the Primary Mail Server for default email operations.  
-* For Outlook configurations, ensure proper Azure AD app registration and permissions are set up beforehand.  
-* For other mail servers using Gmail or similar providers, use app-specific passwords rather than regular account passwords for enhanced security.  
-* Test each configuration after setup using the envelope icon to verify successful email delivery.  
-* Maintain secure storage of client secrets and passwords; use the visibility toggle only when necessary.  
-* Regularly review and update mail configurations to ensure continued functionality and security compliance.
+#### Fields
 
+| Group | Fields |
+| --- | --- |
+| Server connection details | Host, Port, Default From Mail, Email Host Username |
+| Authentication and display | Display Name, App Password |
+| Security settings (dropdowns) | Use TLS, Use SSL, Fail Silently |
+| Additional options | Primary Mail Server toggle; Use dynamic display name toggle; Email Send Timeout in seconds (required) – the duration allowed for sending attempts |
+
+Click **Save** to finalise the configuration.
+
+::: tip Note
+The guide does not state specific SMTP host names or port numbers for this form.
+:::
+
+### 5. Managing Existing Configurations
+
+- Only one configuration can be the primary one. Setting a new configuration as primary removes the flag from the previous one, and the first configuration created becomes primary automatically.
+- The row actions depend on the server type:
+  - **Outlook:** Refresh token, Login Outlook, Send test mail, Edit, Delete.
+  - **Other servers:** Send test mail, Edit, Delete.
+
+## Best Practices
+
+- Configure at least one mail server before trying to send email from the CRM.
+- Designate one configuration as the Primary Mail Server for default operations.
+- For Outlook, complete the Azure AD app registration and permissions beforehand.
+- For Gmail and similar providers, use app-specific passwords rather than the regular account password.
+- Test each configuration after setup with the envelope (send test mail) icon.
+- Store client secrets and passwords securely, using the visibility toggle only when needed.
+- Review and update the configurations regularly.

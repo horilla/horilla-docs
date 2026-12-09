@@ -1,49 +1,53 @@
-# **Horilla CRM Relationship Roles \- Functional Guide**
+# Relationship Roles
 
-## **Introduction**
+Define role hierarchies across internal teams, customers and partners to organise data, control access and support collaboration.
 
-The **Organizational Structure & Role Management** module provides administrators with tools to configure and define role hierarchies across teams, customers, and partners. These configurations ensure proper data organization, access control, and efficient collaboration throughout the CRM.
+## Introduction
 
-## **Key Features and Functionalities**
+The Organizational Structure & Role Management module lets administrators define role hierarchies across teams, customers and partners. These configurations underpin data organisation, access control and collaboration throughout the CRM.
 
-### **1.1 Team Role Management**
+## Key Features and Functionalities
 
-**Purpose:** Establish internal team roles to manage responsibilities and permissions.
+### 1.1 Team Role Management
 
-*  Team roles control feature access, workflow assignments, and collaboration boundaries across different functional groups.  
-* Team roles define the level of access and responsibility for internal users. They control permissions, feature visibility, and workflow ownership within the organization.
+**Purpose:** set up internal team roles that manage responsibilities and permissions.
 
+- Team roles control feature access, workflow assignments and collaboration boundaries across functional groups.
+- They set the access levels and responsibilities of internal users, covering permissions, feature visibility and workflow ownership.
 
-![alt text](media/relationship_roles/image-1.png)
+The create and edit forms for team, customer and partner roles check the permission by mode: adding a role needs the add permission and editing needs the change permission.
 
-### **1.2 Customer Role Management**
+![Team role management settings](../assets/shots/relationship-roles-1.png)
 
-**Purpose:** Classify customers based on relationship type.
+*Team role management.*
 
-* Customer roles enable tailored communication, workflows, and services aligned to each customer segment.  
-* Customer roles classify the type of relationship a customer holds (e.g., Prospect, Active Customer, Partner). These roles help tailor communication, processes, and service delivery.
+### 1.2 Customer Role Management
 
-![alt text](media/relationship_roles/image-2.png)
+**Purpose:** classify customers by the type of relationship they hold.
 
-### **1.3 Partner Role Management**
+- Customer roles make tailored communication, workflows and services possible for each customer segment.
+- They record the relationship a customer holds — for example Prospect, Active Customer or Partner — which then guides communication, processes and service delivery.
 
-**Purpose:** Configure partner relationship categories for external collaboration.
+![Customer role management settings](../assets/shots/relationship-roles-2.png)
 
-*  Partner roles define collaboration models, partner hierarchies, and access permissions for joint processes.  
-* Partner roles define relationship categories for external business partners. They support role-based collaboration, access rights, and partner-specific workflows.
+*Customer role management.*
 
-![alt text](media/relationship_roles/image-3.png)
+### 1.3 Partner Role Management
 
-## **Benefits**
+**Purpose:** configure partner relationship categories for external collaboration.
 
-* Establishes a **clear organizational hierarchy** for efficient management.
+- Partner roles define collaboration models, partner hierarchies and access permissions for joint processes.
+- They set the relationship categories used for external business partners, supporting role-based collaboration, access rights and partner-specific workflows.
 
-* Provides **role-based access control** to protect sensitive information.
+![Partner role management settings](../assets/shots/relationship-roles-3.png)
 
-* Enhances **collaboration across teams, customers, and partners**.
+*Partner role management.*
 
-* Supports **personalized engagement strategies** for different customer categories.
+## Benefits
 
-* Improves **reporting accuracy** by aligning data with organizational structure.
-
-* Strengthens **partner collaboration** with controlled role definitions.
+- A clear organisational hierarchy makes management more efficient.
+- Role-based access control protects sensitive information.
+- Collaboration improves across teams, customers and partners.
+- Engagement strategies can be personalised for different customer categories.
+- Reporting accuracy improves because roles align with the organisational structure.
+- Partner collaboration is stronger thanks to controlled role definitions.

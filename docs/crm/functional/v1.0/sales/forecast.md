@@ -1,128 +1,106 @@
-# **Forecast – Functional Guide**
+# Forecast
 
-## **Introduction**
+Open Forecast from Sales to read each forecast type as a tab, with the period table inside the selected tab. Manage the types and the targets from Settings.
 
-The **Horilla CRM Forecast Module** is a sophisticated feature designed to streamline sales forecasting and target management within the CRM ecosystem. It provides a comprehensive, intuitive interface that empowers businesses to set **revenue and quantity targets**, track performance against goals, and gain visibility into sales pipeline metrics. This module supports *customizable forecast types*, fiscal-year-based navigation, period-based target setting, role-based target assignment, and real-time achievement tracking.
+## Introduction
 
-## **Key Features and Functionalities**
+Forecast tracks target, closed revenue, commit, best case, and open pipeline for the fiscal year. Active forecast types appear as tabs on the Forecast page. The table for the selected type loads inside that tab. Forecast Types and Forecast Targets are configured under Settings.
 
-### **1\. Forecast Types Management**
+## 1. Forecast
 
-**Purpose:** Define and manage different categories of forecasts to align with business objectives.
+**Location:** **Sales → Forecast**.
 
-#### **Accessing Forecast Types**
+The page header shows **Forecast**, an **All Users** selector, and a period range. **All Users** includes **My Forecast** and the other users you can view. The period range defaults to the fiscal year, for example Period 1 (Jan 2026) through Period 12 (Dec 2026). Choose a beginning period and an ending period to narrow the table.
 
-* Navigate to Settings → Forecast → Forecast Type.  
-* Displays all configured forecast categories in a list.
+![Forecast page with forecast type tabs and the period table inside the selected tab](../assets/shots/forecast-1.png)
 
-![forecast](media/forecast/image-1.png)
+*Forecast, with one tab per forecast type and the period table inside the selected tab.*
 
-#### **Viewing Forecast Types**
+### 1.1 Forecast type tabs
 
-* Columns displayed: **Forecast Type Name**, **Forecast Type** *(Deal Quantity or Deal Revenue Amount)*, **Is Active**.  
-* Actions: **Edit** or **Delete** each forecast type.
+Each active forecast type is a tab. The tab title is the forecast type name, such as **Revenue Amount Forecast**, **Expected Revenue Forecast**, or **Quantity Forecast**. Selecting a tab loads that type's table. Under the tabs, the page states the measurement for the open tab, for example **Forecast Type: Deal Revenue Amount**.
 
-#### **Creating a New Forecast Type**
+**Chart Analysis** opens a chart of the figures in the current tab, using the same user and period range.
 
-* Click **New** to open the creation form.
+### 1.2 Table inside the tab
 
-![forecast](media/forecast/image-2.png)
+The table belongs to the selected tab. Its columns are:
 
-* Fill in:  
-  * **Forecast Type Name** *(required)*  
-  * **Forecast Type** *(required)* — Deal Revenue Amount or Deal Quantity  
-  * **Description** *(optional)*  
-  * **Filter Opportunities** — configure advanced filtering conditions using *Field*, *Operator*, *Value*, and *Logical Operator*. Click **\+ Add More** to add multiple conditions.  
-* Click **Save**.
+**Period**: The fiscal period, with its start and end dates.
 
-#### **Managing Existing Forecast Types**
+**Target**: The target set for that period. Revenue types show an amount. Quantity types show a deal count.
 
-* Use the **search bar** to locate specific forecast types.  
-* **Edit** using the pencil icon or **Delete** using the trash icon.
+**Achievement**: Closed value against the target, with a progress bar and the percentage achieved.
 
-### **2\. Forecast Targets Configuration**
+**Gap**: The difference between target and achievement, and that difference as a percentage.
 
-**Purpose:** Set and manage performance targets for team members across specific periods and forecast types.
+**Closed**: Opportunities that are closed.
 
-#### **Accessing Forecast Targets**
+**Commit Forecast**: Opportunities in the commit forecast.
 
-* Navigate to Settings → Forecast → Forecast Target.  
-* Filter the list using **Forecast Type** and **Forecast Period** dropdowns at the top.
+**Best Case**: Opportunities in the best case.
 
-![forecast](media/forecast/image-3.png)
+**Open Pipeline**: Opportunities still open in the pipeline.
 
+The first row is **Total** for every period in the range. Each period below it can be expanded to show the period total, a row for each role, and a row for each team member. A role row can be opened to show the roles under it and the people in that role. Clicking a **Closed**, **Commit Forecast**, **Best Case**, or **Open Pipeline** value opens the opportunities that make up that figure. The same action is available on the total row, a period row, and a user row.
 
-#### **Viewing Forecast Targets**
+## 2. Forecast Types
 
-* Columns displayed: **Assigned User**, **Role**, **Target**, **Actions**.
+**Location:** **Settings → Forecast → Forecast Types**.
 
-#### **Creating a New Forecast Target**
+This page defines the categories that become the tabs on the Forecast page. The description on the page is *Define the categories used to group your sales forecasts.*
 
-* Click **Set Target** to open the target creation form.
+![Forecast Types settings list with name, type, active status, and actions](../assets/shots/forecast-2.png)
 
-![forecast](media/forecast/image-4.png)
+*Forecast Types.*
 
-* Toggle options to simplify bulk entry:  
-  * **Role-Based Assignment** — enable to assign targets by role; the user list filters to only users with the selected role.  
-  * **Same Period for All** — apply a single period across all target rows.  
-  * **Same Forecast Type for All** — use the same forecast type for all rows.  
-  * **Same Target for All** — set a uniform target value for all rows.  
-* Per-row fields *(shown when corresponding toggle is off)*:  
-  * Select **User**  
-  * Select **Period**  
-  * Select **Forecast Type**  
-  * Enter **Target Amount**  
-* Click **\+ Add More** to add additional rows for multiple users or periods.  
-* The system *validates for duplicate combinations* (same user \+ period \+ forecast type) and prevents saving duplicates.  
-* Click **Save** to finalize.
+The list columns are **Forecast Type Name**, **Forecast Type**, **Is Active**, and **Actions**. Forecast Type is one of:
 
-#### **Managing Existing Targets**
+- **Deal Revenue Amount**
+- **Deal Revenue Expected Amount**
+- **Deal Quantity**
 
-* **Edit** targets using the pencil icon or **Delete** using the trash icon.
+Use the search box to find a type. Each row has edit and delete actions.
 
-### **3\. Forecast Dashboard and Performance Tracking**
+### 2.1 Creating a forecast type
 
-**Purpose:** Provide real-time visibility into forecast achievement, pipeline health, and period-over-period performance.
+1. Click **New**.
+2. Enter **Forecast Type Name**, choose **Forecast Type**, and add a **Description** if you need one.
+3. Under **Filter Opportunities**, add the conditions that decide which opportunities count. Each condition has **Field**, **Operator**, **Value**, and **Logical Operator**. Click **+ Add More** for another condition.
+4. Click **Save**.
 
-#### **Accessing the Forecast Dashboard**
+Only an active forecast type appears as a tab on the Forecast page. If none are set, that page asks you to create one and offers **Go To Forecast Type**.
 
-* Click **Forecast** from the main left sidebar.
+## 3. Forecast Targets
 
-![forecast](media/forecast/image-5.png)
+**Location:** **Settings → Forecast → Forecast Targets**.
 
+This page sets the target amounts that the Forecast table reads. The description on the page is *Set sales targets for your team's forecasts.*
 
-#### **Dashboard Filters**
+![Forecast Targets settings with forecast type and period filters](../assets/shots/forecast-3.png)
 
-* **All Users** dropdown — filter the dashboard to a specific user.  
-* **Fiscal Year** selector — navigate between fiscal year instances using **Previous** and **Next** controls. Defaults to the *current active fiscal year*.  
-* **Forecast Type** tabs — toggle between configured forecast types; each tab shows its own metrics.
+*Forecast Targets, filtered by forecast type and period.*
 
-#### **Dashboard Metrics**
+Two filters sit above the list:
 
-**Overview Row** *(Total — all periods):*
+- **Forecast Type** – one of the types defined on Forecast Types.
+- **Forecast Period** – the fiscal period the targets belong to. The page opens on the current period when one is in progress.
 
-* **Target**, **Achievement** *(progress bar with closed amount / target and percentage)*, **Gap**, **Closed**, **Commit Forecast**, **Best Case**, **Open Pipeline**.
+The list shows the targets for that type and period. When none exist yet, the page says *Nothing to show yet. Please add your Forecast Targets.* Saved rows show the assigned user, role, and target, with edit and delete actions.
 
-**Period-by-Period Breakdown:**
+### 3.1 Setting a target
 
-* Each period *(e.g., January 2025, February 2025\)* is shown as an *expandable row*.  
-* Each row shows: **Target**, **Achievement**, **Gap**, **Closed**, **Commit Forecast**, **Best Case**, **Open Pipeline** for that period.
+1. Click **Set Target**. **Forecast Period** and **Forecast Type** are already filled with the ones picked on the page behind it. Required fields are marked with a red star, and errors show under the field after you click **Save**.
+2. **Set Target For** is one choice:
+   - **User** sets a target for one or more users.
+   - **Role** takes one total and divides it among the users in that role.
+   - **Role Hierarchy** divides that total across the selected role and the roles under it. The total is split equally among the users of the lowest roles. A role above them shows the roles below it plus its own share, which starts at 0. Changing a role's figure gives that role its own share, and the button then reads **Reset Split**.
+3. For a user target, fill the user, period, forecast type, and amount. Click **+ Add More** for another user.
+4. For a role target, choose the role, the period, the forecast type, and the one total.
+5. Click **Save**.
 
-**Expanded Period View:**
+Which users you can set targets for follows the forecast target permissions. With only the view own permission you can set targets for users in the roles below yours, not for yourself.
 
-![forecast](media/forecast/image-6.png)
-
-
-* Shows the period total in the first row.  
-* Lists each individual team member's contribution with their own **Target**, **Achievement**, **Gap**, **Closed**, **Commit Forecast**, **Best Case**, and **Open Pipeline** values.
-
-
-**Opportunity Detail Modal**
-
-![forecast](media/forecast/image-7.png)
-
-* Clicking any **Closed**, **Commit Forecast**, **Best Case**, or **Open Pipeline** value opens a modal popup listing the opportunities that make up that figure.
-* The modal is organised into four tabs: **Closed**, **Committed**, **Best Case**, and **Open Pipeline**.
-* Each tab displays the opportunity name and its amount (or quantity for quantity-based forecast types).
-* Clicking an opportunity name navigates directly to that opportunity's detail view.
-* This works at the **total row level**, at each **period row level**, and at the **individual user level** inside an expanded period.
+::: warning Warning
+A user, period, and forecast type can be saved together only once. A duplicate combination is rejected.
+:::

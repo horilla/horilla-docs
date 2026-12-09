@@ -1,152 +1,173 @@
-# **Calendar – Functional Guide**
+# Calendar
 
-## **Introduction**
+A unified, time-based view for managing every CRM activity.
 
-The Horilla CRM Calendar Module provides users with a unified interface to manage all CRM-related activities in a time-based format. It helps schedule, track, and organize tasks, meetings, events, and availability directly within the CRM. With multiple calendar views, quick actions, and integration with other modules, the Calendar ensures that users never miss critical engagements while maintaining full control of their schedules.
+## Introduction
 
-## **Key Features and Functionalities**
+The Calendar module provides a unified, time-based view for managing CRM activities.
 
-### **1.1 Calendar Views**
+## Key Features and Functionalities
 
-**Purpose:** Provide flexible time-based perspectives for managing activities.
+### 1.1 Calendar Views
 
-* **Month View** – Displays all activities in a monthly grid.  
-![alt text](media/calendar/image-1.png)  
+**Purpose:** offer flexible time-based perspectives on the schedule.
 
-* **Week View** – Shows detailed scheduling across the week.  
-![alt text](media/calendar/image-2.png)  
+**Month View**: A monthly grid of activities.
 
-* **Day View** – Focused view of a single day’s activities.  
-![alt text](media/calendar/image-3.png)  
-    
-* **Year View** – Provides a broader overview of activity distribution across the year.  
-![alt text](media/calendar/image-4.png) 
+**Week View**: Detailed weekly scheduling.
 
-* Navigation options: Today, Previous, Next.  
- ![alt text](media/calendar/image-5.png) 
+**Day View**: Focus on a single day.
 
+**Year View**: A yearly overview of how activities are distributed.
 
-### **1.2 Activities and Activity Preference** 
+![Calendar month view](../assets/shots/calendar-1.png)
 
-**Purpose:** Display CRM activities in an interactive, color-coded calendar interface.
+*Month view.*
 
-* Supports multiple activity types: **Task, Event, Meeting, Unavailability**.  
-* Activities appear on their scheduled start and end times.  
-* **Colors are user-configurable** (each user can define preferences for activity types).  
-* Users can filter which activity types are visible (e.g., only show Tasks & Meetings).  
-* Users can choose which activity types to display.  
-* Customizable **color coding per user** for activity types.
+The sidebar can filter by **team members** and by **status**. In Team view, unavailability is shown for the members who remain after the filter. **Color by Type / Status** switches how events are coloured. An event popup can **Open Related Record**. All-day activities span whole days. An unavailability block can end earlier today; a date before today is still refused.
 
-![alt text](media/calendar/image-6.png) 
+![Calendar week view](../assets/shots/calendar-n-week.png)
 
-### **1.3 Creating a New Activity**
+*Week view.*
 
-**Purpose:** Enable users to schedule and manage CRM-related activities.
+![Calendar day view](../assets/shots/calendar-n-day.png)
 
-* Add activities directly from the calendar.
+*Day view.*
 
-* Once saved, activities are instantly visible in the selected calendar view.  
-  
+![Calendar year view](../assets/shots/calendar-n-year.png)
 
-![alt text](media/calendar/image-7.png) 
+*Year view.*
 
-![alt text](media/calendar/image-8.png) 
+Move around the calendar with the **Today**, **Previous** and **Next** controls.
 
-### **1.4 Activity Detail View**
+![Calendar navigation controls](../assets/shots/calendar-n-page.png)
 
-**Purpose:** Provide quick and complete access to activity information.
+*Calendar navigation.*
 
-* **Short Detail Popup (on calendar click):**
+### 1.2 Activities and Activity Preference
 
-  * Shows Subject, Description, Assigned User, Dates, and Status.
+**Purpose:** present activities on an interactive, colour-coded calendar.
 
-  * Quick actions: **Edit, Delete, Mark Complete, Info (full view)**.
+- The supported activity types are **Task**, **Event**, **Meeting** and **Unavailability**.
+- Activities are placed on the calendar at their start and end times.
+- Colours are configurable per user and per activity type.
+- The visible activity types can be filtered, so each user chooses which types to display.
 
-* **Full Detail View (via Info):**
+![Colour-coded activities and the activity type menu](../assets/shots/calendar-preferences.png)
 
-  * Displays all fields with inline editing.
+*Activities and activity preferences.*
 
-  * History tab to track updates (status changes, reassignments, etc.).
+### 1.3 Creating a New Activity
 
-  * Progress tracking for status updates (e.g., Pending → Completed).
+**Purpose:** schedule CRM activities.
 
-![alt text](media/calendar/image-9.png) 
+- Activities can be added directly from the calendar.
+- Once saved, an activity appears immediately in the selected view.
 
-### **1.5 Unavailability Management**
+![Creating a new activity from the calendar](../assets/shots/calendar-create-menu.png)
 
-**Purpose:** Allow users to block specific times to avoid scheduling conflicts.
+*Creating a new activity.*
 
-* Users can mark themselves unavailable for specific dates or time slots.
+![Activity creation form](../assets/shots/calendar-create-form.png)
 
-* Appears on the calendar as a dedicated activity type.
+*Activity creation form.*
 
-* Notes to explain the unavailability reason.
+### 1.4 Activity Detail View
 
-![alt text](media/calendar/image-10.png)  
+**Purpose:** give both quick and full access to an activity's information.
 
-![alt text](media/calendar/image-11.png)  
+#### Short detail popup
 
-**1.6 Custom Calendars**
+- Opens when an activity is clicked on the calendar.
+- Shows **Subject**, **Description**, **Assigned User**, **Dates** and **Status**.
+- Quick actions: **Edit**, **Delete**, **Mark Complete** and **Info**.
 
-Purpose: Allow users to create personalized calendar overlays linked to any CRM module.
+#### Full detail view
 
-![alt text](media/calendar/image-12.png) 
+- Opened from the **Info** action.
+- Shows all fields, which can be edited inline.
+- A **History** tab records status changes and reassignments.
+- Progress is tracked, for example from Pending to Completed.
 
-* Accessible via the \+ button next to My Calendars in the right sidebar  
-* Custom calendars display records from any permitted CRM module as color-coded events on the calendar grid  
-* Each custom calendar appears in the sidebar alongside default calendar types with its own visibility checkbox
+![Activity detail popup on the calendar](../assets/shots/calendar-activity-detail.png)
 
-**Creating a Custom Calendar**
+*Activity detail view.*
 
-Purpose: Enable users to build a custom calendar overlay linked to a specific CRM module.
+### 1.5 Unavailability Management
 
-![alt text](media/calendar/image-13.png) 
+**Purpose:** block out time so scheduling conflicts are avoided.
 
-* Click the \+ button in the sidebar to open the Create Custom Calendar modal
+- Mark unavailability for whole dates or for specific time slots.
+- Unavailability is shown as its own activity type.
+- Notes can record the reason for the unavailability.
+- Any user can mark themselves unavailable, and change or delete their own block, without a calendar permission. Nobody can change another user's block, and unavailability cannot be added to a day that is over. In the Team view, managers also see the blocks of their subordinates, view only.
+- The calendar titles, the time axis and the event times follow your own date and time format.
 
-Fill in the required details:
+![Mark Unavailability form on the calendar](../assets/shots/calendar-unavailability.png)
 
-* Calendar Name — Name displayed in the sidebar and on calendar events  
-* Color — Color applied to all events from this calendar on the grid  
-* Module — The CRM module whose records will be shown as events  
-* Start Date Field — The date field used as the event start date  
-* End Date Field — The date field used as the event end date (optional)  
-* Display Name Field — The field whose value is shown as the event title on the grid  
-* Optionally add Conditions to filter which records from the module appear  
-* Click Save to create the calendar; it appears in the sidebar and events render on the grid immediately
+*Unavailability management.*
 
-**Custom Calendar Event Detail View**
+### 1.6 Custom Calendars
 
-Purpose: Provide quick access to record information directly from the calendar.
+**Purpose:** overlay the calendar with records from any CRM module.
 
-![alt text](media/calendar/image-14.png)
+- Custom calendars are created with the **+** button beside **My Calendars** in the right sidebar.
+- Records from the modules you are permitted to see appear as colour-coded events.
+- Each custom calendar has its own visibility checkbox.
 
-* Clicking a custom calendar event opens a small popup showing the event title, Start Date, and End Date  
-* An Info button navigates to the full detail view of the linked record if available
+![Custom calendars listed in the right sidebar](../assets/shots/calendar-n-page.png)
 
-**Managing Custom Calendars**
+*Custom calendars.*
 
-Purpose: Give users control over visibility, appearance, and configuration of their custom calendars.
+#### Creating a Custom Calendar
 
-![alt text](media/calendar/image-15.png)
+- Click the **+** button to open the Create Custom Calendar modal.
+- Complete the fields:
+  - **Calendar Name**
+  - **Color**
+  - **Module**
+  - **Start Date Field**
+  - **End Date Field** (optional)
+  - **Display Name Field**
+  - **Conditions** (optional)
+- Click **Save**. The calendar appears in the sidebar and renders its events immediately.
 
-* Each custom calendar in the sidebar has a dropdown menu with the following actions:  
-* Display This Only — Shows only the selected calendar and hides all others  
-* Color — Change the calendar's display color; updates the sidebar and grid events immediately  
-* Update — Opens the edit form with all existing configuration pre-filled for modification  
-* Delete — Removes the calendar permanently after a confirmation prompt  
-* The visibility checkbox on each custom calendar can be toggled to show or hide its events on the grid; preferences are saved automatically per user
+![Create Custom Calendar modal](../assets/shots/calendar-custom.png)
 
-##  **Benefits**
+*Creating a custom calendar.*
 
-* Centralized scheduling of all CRM activities.
+#### Custom Calendar Event Detail View
 
-* Visual clarity with flexible views and color coding.
+- Clicking an event opens a popup showing its title, **Start Date** and **End Date**.
+- The **Info** button opens the full view of the linked record, where one is available.
 
-* Improved productivity with direct actions from the calendar interface.
+![Custom calendar event detail popup](../assets/shots/calendar-n-page.png)
 
-* Prevents scheduling conflicts with unavailability tracking.
+*Custom calendar event detail.*
 
-* Strengthens CRM’s 360° engagement tracking by linking activities with records.  
-* Custom Calendars extend visibility to any CRM module, giving teams a date-driven view of opportunities, leads, and other records directly on the calendar
+#### Managing Custom Calendars
 
+The sidebar dropdown for each custom calendar offers these actions:
+
+**Display This Only**: Show only this calendar.
+
+**Color**: Change the display colour; the change applies immediately.
+
+**Update**: Edit the calendar, with its existing settings pre-filled.
+
+**Delete**: Remove the calendar permanently, after a confirmation.
+
+**Visibility checkbox**: Show or hide the calendar's events; the preference is saved automatically for each user.
+
+![Custom calendar management dropdown](../assets/shots/calendar-n-page.png)
+
+*Managing custom calendars.*
+
+## Benefits
+
+- Centralised scheduling of CRM activities.
+- Visual clarity through the different views and colour coding.
+- Productivity gains from acting on activities directly in the calendar.
+- Conflict prevention through unavailability tracking.
+- Stronger 360-degree engagement tracking, because activities are linked to records.
+- Custom calendars give date-driven views of any module.

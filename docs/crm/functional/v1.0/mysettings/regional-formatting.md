@@ -1,47 +1,48 @@
-# **Horilla CRM Regional Formatting – Functional Guide**
+# Regional Formatting
 
-## **Introduction**
+Control how dates, times, language, time zone, currency and numbers are displayed to you across the CRM.
 
-The **Regional Formatting** settings in Horilla CRM allow users to define how dates, times, currencies, and numbers are displayed across the system. These preferences are user-specific, ensuring that each individual sees data in a format consistent with their regional standards.
+## Introduction
 
-Once configured, the selected formats are applied globally to the corresponding field types. This guarantees uniform data presentation across all modules and pages within the CRM, while still accommodating individual user preferences.
-![alt text](media/regional_formatting/image-1.png)
+Regional Formatting gathers the display preferences that decide how date and time values, interface language, time zone, currency and numbers appear in your CRM. The settings are personal to your own account and apply across every module.
 
-## **Key Features and Functionalities**
+![Regional formatting settings page in Horilla CRM](../assets/shots/regional-formatting-1.png)
 
-### **1.1 Date Time Format**
+*The Regional Formatting settings.*
 
-**Purpose:** Configure display format for all date and time fields across the CRM system.
+## Key Features and Functionalities
 
-* Select from predefined date-time format options (e.g., YYYY-MM-DD HH:MM:SS).  
-* Separate date format selection for date-only fields (e.g., Mon DD YYYY).  
-* Time format options include 12-hour AM/PM or 24-hour display.  
-* Changes apply instantly to all date and time fields in leads, campaigns, contacts, and activities.
+### 1.1 Date Time Format
 
-### **1.2 Language and Time Zone Configuration**
+**Purpose:** define how all date and time fields in the CRM are displayed.
 
-**Purpose:** Set interface language and time zone for proper localization and time conversion.
+- Pick a combined date-and-time format from the predefined options, for example **YYYY-MM-DD HH:MM:SS**.
+- Fields that show only a date have their own format choice, for example **Mon DD YYYY**.
+- Time can be displayed either in 12-hour AM/PM form or in 24-hour form.
+- A change applies immediately to the date and time fields in leads, campaigns, contacts and activities.
 
-* Language dropdown affects CRM interface elements and labels.  
-* Time zone selection (GMT, PST, etc.) converts all time-sensitive data automatically.  
-* Enables consistent time display for global teams across different time zones.  
-* Affects meeting schedules, campaign timing, and activity timestamps.
+### 1.2 Language and Time Zone Configuration
 
-### **1.3 Currency and Number Formatting**
+**Purpose:** set the interface language and the time zone used for time-sensitive data.
 
-**Purpose:** Configure monetary and numerical display formats for financial fields.
+- The language dropdown changes the interface elements and labels.
+- The time zone selection, for example **GMT** or **PST**, converts time-sensitive data automatically.
+- This keeps the displayed time consistent for teams working in different time zones.
+- It affects meeting schedules, campaign timing and activity timestamps.
 
-* Currency selection (INR, USD, EUR, etc.) applies to all revenue and budget fields.  
-* Number format options control thousand separators and grouping.  
-* "No Grouping" displays numbers without separators (1000000).  
-* Grouped format displays with separators (1,000,000).  
-* Affects deal values, campaign budgets, and financial reports throughout CRM.
+### 1.3 Currency and Number Formatting
 
-### **1.4 Settings Application Scope**
+**Purpose:** set how currency and numeric values are displayed in financial fields.
 
-**Purpose:** Ensure formatting preferences apply consistently across all CRM modules.
+- The currency selection, for example **INR**, **USD** or **EUR**, is applied to revenue and budget fields.
+- The number format options control thousand separators and digit grouping.
+- **No Grouping** displays a number without separators, such as 1000000.
+- The grouped format displays separators, such as 1,000,000.
+- These settings affect deal values, campaign budgets and financial reports.
 
-* User-specific settings do not affect other users' displays.  
-* Changes reflect immediately without requiring page refresh or logout.  
-* Settings persist across browser sessions and maintain consistency.  
-* Apply to all modules including Leads, Contacts, Campaigns, Opportunities etc..
+### 1.4 Settings Application Scope
+
+- The settings are user-specific: they change only your own display and never that of other users.
+- Changes take effect without refreshing the page or logging out.
+- The preferences persist across browser sessions.
+- They apply to every module, including Leads, Contacts, Campaigns and Opportunities.

@@ -12,6 +12,36 @@
       "source": "/hr/functional/v2.4/:path*",
       "destination": "/hr/functional/v2/:path*",
       "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/mysettings/oppotunity-teams",
+      "destination": "/crm/functional/v1.0/mysettings/opportunity-teams",
+      "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/settings/branches-&-departments",
+      "destination": "/crm/functional/v1.0/settings/branches-and-departments",
+      "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/settings/duplicate-control",
+      "destination": "/crm/functional/v1.0/settings/duplicate-rules",
+      "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/settings/groups-permissions",
+      "destination": "/crm/functional/v1.0/settings/roles-permissions",
+      "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/settings/lead-stage-&-opportunity-stage",
+      "destination": "/crm/functional/v1.0/settings/lead-stage",
+      "permanent": true
+    },
+    {
+      "source": "/crm/functional/v1.0/settings/mail-&-notification",
+      "destination": "/crm/functional/v1.0/settings/mail-and-notification",
+      "permanent": true
     }
   ]
 }

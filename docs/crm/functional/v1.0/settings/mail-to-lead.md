@@ -1,144 +1,137 @@
-# **Automating Lead Capture with Mail to Lead in Horilla CRM**
+# Email to Record
 
-## **Introduction**
+Turn incoming email into a lead or a contact, using mailbox, sender and keyword rules. The menu name was Mail to Lead in earlier versions.
 
-**Mail to Lead** in Horilla CRM is an automation feature that converts incoming emails into lead records based on predefined configuration rules.
+## Introduction
 
-This functionality ensures that all relevant email inquiries are captured as leads without manual intervention, improving response time and reducing data entry efforts.
+Email to Record turns an incoming email into a lead or a contact when the mailbox, sender and keyword rules match.
 
-## **Purpose**
+## Purpose
 
-* Automate lead creation from incoming emails  
-* Standardize lead capture process  
-* Reduce manual data entry errors  
-* Ensure timely follow-up on customer inquiries  
-* Filter and capture only relevant communications
+- Automate lead creation from incoming email.
+- Standardise how leads are captured.
+- Reduce manual data entry errors.
+- Make sure customer enquiries receive timely follow-up.
+- Capture only the relevant messages.
 
-## **Navigation Path**
+## Navigation Path
 
-To access Mail to Lead configuration:
+Go to **Settings → Lead → Email to Record**. The page description is “Automatically create leads or contacts from incoming emails.” Each saved configuration lists **Incoming Mail**, **Type**, **Owner** and **Actions**. **New** opens the create form. Matching mail is the mail shown in [Inbox](/crm/functional/v1.0/settings/inbox).
 
-![alt text](media/mail_to_lead/image-1.png)
+![Email to Record list with inbox.demo@horilla.com, type Mail, and owner Adam Lui](../assets/shots/guide-email-record.png)
 
-**Settings → Lead → Mail to Lead**
+*Email to Record with a saved configuration.*
 
-This opens the Mail to Lead configuration module where users can create, edit, and manage rules.
+## Creating a Mail to Lead Configuration
 
-## **Creating a Mail to Lead Configuration**
+1. Click the **Add New** button.
+2. The **Create Mail to Lead Config** form opens.
 
-To create a new configuration:
+![Create Mail to Lead Config form](../assets/shots/mail-to-lead-n-single.png)
 
-![alt text](media/mail_to_lead/image-2.png)
+*Create Mail to Lead Config form.*
 
-1. Click on the **Add New** button  
-2. The **Create Mail to Lead Config** form will open
+The form records the mailbox, what to create, who owns the record, which senders are accepted, and the keywords. **Incoming Mail**, **Create As**, **Owner** and **Keywords** are required. The fields appear in the order Incoming Mail, Create As, Keywords, Accept Emails From, Owner.
 
-**1\. Incoming Mail**
+### 1. Incoming Mail
 
-* Defines the email inbox to monitor  
-* Only emails received in the selected mailbox are processed  
-* Supports multiple configurations for different mailboxes
+- Sets the inbox to monitor.
+- Only emails received in the selected mailbox are processed. It must be an active incoming mail configuration.
+- Several configurations can be set up for different mailboxes.
 
-**2\. Lead Owner**
+### 2. Create As
 
-* Specifies the user assigned to created leads  
-* All leads generated from this configuration are assigned to this user  
-* Ensures ownership and accountability
+- **Lead** creates a lead. This is the default.
+- **Contact** creates a contact from the same email.
 
+### 3. Apply Assignment Rule
 
-**3\. Accept Emails From (Optional)**
+- Used when the record is created as a lead.
+- When it is on, assignment rules choose the owner, and the selected owner is used only when no rule matches.
+- When it is off, the selected owner is always used.
 
-* Filters emails based on sender address or domain  
-* If defined, only matching senders will create leads  
-* If empty, all incoming emails are considered
+### 4. Owner
 
-**4\. Keywords (Mandatory)**
+- Sets the user the created record is assigned to when assignment rules do not decide the owner.
 
-* Defines trigger words or phrases  
-* Only emails containing these keywords will generate leads  
-* Used to filter high-intent or relevant inquiries
+### 5. Accept Emails From (optional)
 
-### **Configuration List View**
+- Filters by sender address or domain.
+- When set, only matching senders create leads.
+- Left empty, all incoming emails are considered.
+- Every entry must be a valid email address. Valid entries are lowercased and duplicates are dropped.
 
-After saving, configurations are displayed in a list view.
+### 6. Keywords (mandatory)
 
-![alt text](media/mail_to_lead/image-3.png)
+- Defines the trigger words or phrases.
+- Only emails containing these keywords create leads.
+- Helps filter for high-intent or otherwise relevant enquiries.
+- At least one keyword is needed. Blanks and duplicates are dropped, and each keyword can be up to 100 characters.
 
-**Displayed Information:**
+#### Configuration List View
 
-* Incoming Mail  
-* Type (Mail)  
-* Lead Owner
+Once saved, configurations appear in a list.
 
-**Available Actions:**
+- **Displayed columns:** Incoming Mail, Type (Mail), Lead Owner.
+- **Available actions:** Edit, Delete.
 
-* Edit configuration  
-* Delete configuration
+This gives one place to manage all Mail to Lead rules.
 
-This allows centralized management of all Mail to Lead rules.
+## System Workflow
 
-**System Workflow**
+Once a configuration is active, the system processes email automatically.
 
-Once a Mail to Lead configuration is active, the system processes emails automatically.
+### Workflow Steps
 
-### **Workflow Steps:**
+1. The system monitors the configured mailbox.
+2. An incoming email arrives.
+3. The email is checked against the sender filter (if one is defined) and the keywords (mandatory).
+4. If the conditions match: a lead record is created, **Lead Source** is set to `Mail`, the email content is saved in the lead description, and the lead is assigned to the configured owner.
 
-1. System monitors configured mailbox  
-2. Incoming email is received  
-3. Email is validated against:  
-   * Sender (if defined)  
-   * Keywords (mandatory)  
-4. If conditions match:  
-   * Lead record is created  
-   * Lead Source is set to **Mail**  
-   * Email content is stored in lead description  
-   * Lead is assigned to configured owner
+No manual action is needed after setup.
 
-No manual interaction is required after setup.
+## Data Handling
 
-## **Data Handling**
+### Lead Creation Rules
 
-![alt text](media/mail_to_lead/image-4.png)
+- Each qualifying email creates one lead.
+- Duplicate handling depends on the system configuration, where applicable.
+- The email body is stored as lead context.
 
-### **Lead Creation Rules**
+### Lead Fields Auto-Populated
 
-* Each qualifying email generates one lead  
-* Duplicate handling depends on system configuration (if applicable)  
-* Email body is stored as lead context
+| Field | Value |
+| --- | --- |
+| Lead Source | Mail |
+| Description | Email content |
+| Owner | The configured user |
 
-### **Lead Fields Auto-Populated**
+## Use Cases
 
-* Lead Source → Mail  
-* Description → Email content  
-* Owner → Configured user
+- Capturing sales enquiries from shared inboxes.
+- Turning website contact emails into leads.
+- Filtering high-intent emails with keywords.
+- Managing several business email channels.
 
-## **Use Cases**
+## Benefits
 
-* Capturing sales inquiries from shared inboxes  
-* Converting website contact emails into leads  
-* Filtering high-intent emails using keywords  
-* Managing multiple business email channels
+- Automated lead capture.
+- Faster response times.
+- Less manual work.
+- More consistent data.
+- Better lead filtering and quality control.
 
-## **Benefits**
+## Best Practices
 
-* Automated lead capture  
-* Faster response time  
-* Reduced manual workload  
-* Improved data consistency  
-* Better lead filtering and quality control
+- Use dedicated inboxes for lead capture, such as sales or info addresses.
+- Choose precise, relevant keywords.
+- Restrict sender domains where needed.
+- Assign owners according to the team structure.
+- Review and update configurations regularly.
 
-## **Best Practices**
+## Limitations and Considerations
 
-* Use dedicated inboxes for lead capture (e.g., sales@, info@)  
-* Define precise and relevant keywords  
-* Restrict sender domains where necessary  
-* Assign lead owners based on team structure  
-* Periodically review and update configurations
-
-## **Limitations / Considerations**
-
-* Emails without defined keywords will not create leads  
-* Overly broad keywords may generate irrelevant leads  
-* Misconfigured sender filters may block valid inquiries  
-* Requires proper mailbox setup and monitoring
-
+- Emails without the keywords will not create leads.
+- Broad keywords can produce irrelevant leads.
+- An incorrect sender filter can block valid enquiries.
+- A properly configured and monitored mailbox is required.

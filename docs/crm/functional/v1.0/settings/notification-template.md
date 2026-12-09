@@ -1,76 +1,59 @@
-# **Notification Template in Horilla CRM \- A Complete Functional Guide**
+# Notification Template
 
-## **Overview**
+Create reusable notification templates tied to system models and reuse them in automation workflows.
 
-The **Notification Template** feature allows users to create reusable notification templates linked to specific system models. These templates can be used in automation workflows, including **Mail Automation**.
+## Overview
 
-## **Navigation**
+Notification Templates are reusable messages linked to a CRM model. Message Automations use them when the delivery channel is **Send as Notification**.
 
-**Settings → Notifications → Notification Template**
+## Navigation
 
-![alt text](media/notification_template/image-1.png)
+Go to **Settings → Notifications → Notification Template**.
 
-## **Notification Template List**
+![Navigating to the Notification Template page in Horilla CRM settings](../assets/shots/notification-template-1.png)
 
-The **Notification Template** page displays all created templates.
+*Reaching the Notification Template page.*
 
-![alt text](media/notification_template/image-2.png)
+## Notification Template List
 
-### **Available Information**
+The list page shows every template that has been created.
 
-* **Template Title**  
-* **Related Model**  
-* **Actions**  
-  * Edit  
-  * Delete
+![Notification Templates list showing New Contact Assigned, New Account Assigned, Campaign Started, Deal Won and New Lead Assigned](../assets/shots/guide-notification-list.png)
 
-### **Available Actions**
+*The notification template list.*
 
-Users can:
+- **Information shown:** Template Title and Related Model.
+- **Row actions:** Edit and Delete. Editing needs the change permission and creating needs the add permission, so a user with only the change permission can edit templates.
+- **Available actions:** view templates, search templates and create a new template.
 
-* View existing templates  
-* Search templates  
-* Create a new template
+## Create Notification Template
 
-## **Create Notification Template**
+1. Click **New** to open the Create Notification Template form.
+2. Fill in the fields:
+   - **Template Title** – the name of the template. It must be unique in the company; a duplicate shows “A notification template with this title already exists in this company.”
+   - **Related Model** – the system model the template is associated with. Any available model can be selected from the list.
 
-To create a new notification template, click **New**.
+![Create Notification Template form with template title and related model fields](../assets/shots/notification-template-n-single.png)
 
-This opens the **Create Notification Template** form.
+*The Create Notification Template form.*
 
-### **Fields**
+## Template Detail View
 
-#### **Template Title**
+- Clicking a **Template Title** opens its detail view.
+- The detail view is used to reach the template's configuration and its related information.
 
-Specifies the name of the notification template.
+![Notification template detail view](../assets/shots/notification-template-n-detail.png)
 
-#### **Related Model**
+*The template detail view.*
 
-Defines the model associated with the template.
+## Usage in Automation
 
-Users can select any available model from the list.
+On a message automation, choose **Send as Notification**. The **Notification Template** field then lists the templates whose related model matches the automation's module.
 
-![alt text](media/notification_template/image-3.png)
+## Expected Behaviour
 
-## **Template Detail View**
-
-Once a template is created, clicking the **Template Title** opens the template detail view.
-
-The detail view is used to access the template configuration and associated information.
-
-![alt text](media/notification_template/image-4.png)
-
-## **Usage in Automation**
-
-Notification templates created here can be used while configuring **Mail Automation**.
-
-This allows users to reuse predefined notification structures in automated workflows.
-
-## **Expected Behavior**
-
-* Users can create notification templates.  
-* Users can associate templates with available models.  
-* Created templates are listed in the Notification Template page.  
-* Clicking a template title opens its detail view.  
-* Templates are available for use in **Mail Automation**.
-
+- Users can create notification templates.
+- Templates can be associated with any available model.
+- Created templates appear on the Notification Template page.
+- Clicking a template title opens its detail view.
+- Templates can be selected on a message automation that sends a notification.

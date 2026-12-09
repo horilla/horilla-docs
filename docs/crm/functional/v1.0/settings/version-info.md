@@ -1,64 +1,68 @@
-# **Horilla CRM Version Info – Functional Guide**
+# Version Info
 
-## **Overview**
+Check the version of the core system and of each installed module, and read what every release added or changed. Each installed module has its own version on the same page.
 
-The **Version Info** section allows users to view the current version details of the **Core System** and installed modules. It also provides release information for both the latest and previous versions.
+## Overview
 
-This helps users understand the changes introduced in each release, including new features, improvements, and updates.
+- The Version Info section lets users view the current version details for the Core System and for the installed modules.
+- It also provides release information for the latest and previous versions.
+- Users can review what each release adds, including new features, improvements and updates.
 
-## **Navigation**
+## Navigation
 
-**Settings → About System → Version Info**
+Go to **Settings → About System → Version Info**. The page needs the **Can View About System** permission; users without it do not see the menu item and are refused if they open the page. The page title is **Modules & Versions**, with the line “Version Information & Installed Packages”. The **Core System** card shows the core version. Installed modules, including Reports, Dashboards, Mail and Automations, each have their own version card.
 
-![alt text](media/version_info/image-1.png)
+![Modules and Versions page with the Core System card and module cards](../assets/shots/guide-version.png)
 
-## **Functionality**
+*Version Info in Settings.*
 
-### **Version Info Page**
+## Functionality
 
-The **Version Info** page displays:
+### Version Info Page
 
-* **Core System version card**  
-* **Installed module version cards**  
-* **Version number** for each item  
-* **Short description** of the system/module
+The page displays:
 
-### **View Version Details**
+- A Core System version card.
+- Installed module version cards.
+- A version number for each item.
+- A short description of each system or module.
 
-![alt text](media/version_info/image-2.png)
+### View Version Details
 
-Users can click on a version card to open the **Version Details** popup.
+Clicking a version card opens a **Version Details** popup.
 
-The popup displays:
+![Version Details popup for a system or module](../assets/shots/version-info-n-detail.png)
 
-* Name of the system/module  
-* Current version  
-* Description  
-* Version-wise update history
+*Version Details popup.*
 
-### **Version History**
+The popup shows:
 
-The **Version Details** popup shows:
+- The name of the system or module.
+- The current version.
+- A description.
+- A version-by-version update history.
 
-![alt text](media/version_info/image-3.png)
+### Version History
 
-* **Current version updates**  
-* **Previous version updates**
+The Version Details popup shows both the current version's updates and those of previous versions.
 
-This allows users to review changes introduced across multiple versions.
+![Version history listing updates for current and previous versions](../assets/shots/version-info-n-page.png)
 
-## **Purpose**
+*Version history.*
 
-The **Version Info** section helps users to:
+This lets users review changes across multiple versions.
 
-* Identify the currently installed version  
-* Review newly added features  
-* Understand improvements and updates  
-* Check previous version changes
+## Purpose
 
-## **Expected Behavior**
+The section helps users:
 
-* The **Version Info** page should list available version cards.  
-* Clicking a card should open detailed version information.  
-* Users should be able to understand what has changed in the current and earlier versions.
+- Identify the installed version.
+- Review newly added features.
+- Understand improvements and updates.
+- Check the changes made in previous versions.
 
+## Expected Behaviour
+
+- The Version Info page should list the available version cards.
+- Clicking a card should open detailed version information.
+- Users should be able to see what changed in the current and in earlier versions.

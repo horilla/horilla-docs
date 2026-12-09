@@ -1,76 +1,41 @@
-# **User Profile Settings – Functional Guide**
+# User Profile Settings
 
-## **Introduction**
+Keep your personal details, work information and system preferences up to date from a single place.
 
-The User Profile Settings Module in Horilla CRM provides users with comprehensive control over their personal information, work details, and system preferences. By offering a centralized interface for managing account details, localization settings, and contact information, it ensures users can maintain accurate profiles while customizing their system experience. Users can easily update their information, configure display preferences, and manage their professional details within the organization.
+## Introduction
 
-![profile](media/profile/image-1.png)
+The user profile gathers your personal details, address, place in the organisation and the regional preferences used to display the CRM. Open **My Settings** and select your name at the top of the sidebar. The page title is your name, and **Edit** sits at the top right.
 
-## **Key Features and Functionalities**
+![Adam Lui profile with Personal Information, Address, Work Info and Localization, and an Edit button](../assets/shots/profile-view.png)
 
-### **1.1 Personal Information Management**
+*The profile page before editing.*
 
-**Purpose:** Enable users to maintain accurate personal identification and contact details for system-wide use. Accessible via **My Settings → User Profile**.
+## Key Features and Functionalities
 
-* Displays and manages **First Name, Last Name, Email Address, and Contact Number**.  
-* Email validation ensures proper format and uniqueness across the system.  
-* Contact information integrates with notification systems and organizational directory.
+### 1.1 Personal Information
 
-### **1.2 Address Configuration**
+The read-only section shows **First Name**, **Last Name**, **Email** and **Contact Number**.
 
-**Purpose:** Allow users to specify their geographical location for regional customization and compliance.
+### 1.2 Address
 
-* Captures **City, State/Province, Country, and ZIP/Postal Code** information.  
-* State/Province uses standardized ISO codes (e.g., IN-KL for Kerala, India).  
-* Address validation ensures proper formatting based on selected country standards.
+The section shows **Country**, **State/Province**, **City** and **ZIP/Postal Code**.
 
-### **1.3 Work Information Setup**
+### 1.3 Work Info
 
-**Purpose:** Maintain professional details and organizational hierarchy within the CRM system.
+The section shows **Company**, **Department** and **Role**. Company is displayed here and is not a field on the edit form.
 
-* Manages **Company, Department, and Role** assignments for proper access control.  
-* Company field links to organizational master data for consistency.  
-* Department and Role selections integrate with permission systems and reporting structures.
+### 1.4 Localization
 
-### **1.4 Localization Preferences**
+The section shows **Language**, **Time Zone**, **Preferred Currency**, **Date Time Format**, **Date Format** and **Time Format**. Each format choice includes an example, such as *YYYY-MM-DD (2006-10-25)* and *HH:MM:SS AM/PM (01:45:00 PM)*.
 
-**Purpose:** Customize user interface display formats and regional settings for optimal user experience.
+### 1.5 Editing the Profile
 
-* Configures **Language, Time Zone, Preferred Currency, Date Format, and Time Format**.  
-* Language selection affects the entire interface display in real-time.  
-* Time zone settings impact all datetime displays, scheduling, and calendar integrations.  
-* Currency preference becomes default for financial reports and transaction displays.  
-* Date and time formats provide preview examples for user clarity (e.g., "Mon DD YYYY (Oct 25 2006)" and "HH:MM AM/PM (01:45 PM)").
+Click **Edit** at the top right. The same page becomes a form, and the top right changes to **Cancel** and **Save**. **Cancel** returns to the read-only page. **Save** stores the changes.
 
-#### **1.5 Profile Image**
+**Personal Information** adds **Profile Image**, which accepts JPG or PNG, beside First Name, Last Name, Email and Contact Number. Contact Number has a country-code list and the placeholder “Enter Contact Number”.
 
-**Purpose:** Personalize the user account with a profile photo displayed across the CRM.
+**Address** uses dropdowns for Country and State/Province, and text fields for City and ZIP/Postal Code. **Work Info** uses dropdowns for Department and Role. **Localization** uses dropdowns for Language, Time Zone, Preferred Currency, Date Time Format, Date Format and Time Format.
 
-* The profile page displays the user's current profile image or a generated avatar if no image has been uploaded.
+![Profile edit form with Cancel and Save, covering Personal Information, Address, Work Info and Localization](../assets/shots/profile-edit.png)
 
-#### **1.6 Editing the Profile**
-
-* Click the **Edit icon (pencil)** at the top right of the profile page to open the edit form.  
-* Two form modes are available and can be switched between at any time:
-
-  ##### **Multi-Step Form**
-
-Breaks the profile into focused steps:
-
-![profile](media/profile/image-2.png)
-
-* **Step 1 — Personal Information:** First Name, Last Name, Email, Contact Number  
-* **Step 2 — Address Information:** City, State, Country, ZIP Code  
-* **Step 3 — Work Information:** Company, Department, Role  
-* **Step 4 — Localization Information:** Language, Time Zone, Currency, Date Format, Time Format
-
-Use **Next** and **Previous** to navigate between steps. Click **Save** to apply changes.
-
-##### **Single-Step Form**
-
-![profile](media/profile/image-3.png)
-
-* Displays all profile fields on one page for faster editing.  
-* Click the **toggle** in the form header to switch to single-step mode.  
-* Click **Save** to apply changes or **Cancel** to discard.
-
+*The profile after Edit, with Cancel and Save.*
