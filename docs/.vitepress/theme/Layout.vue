@@ -54,7 +54,9 @@ const CRM_MODULES: Record<string, [string, string]> = {
   sales: ['Sales', 'Sales & Marketing'],
   people: ['People', 'Customers'],
   analytics: ['Analytics', 'Insights'],
+  myjobs: ['My Jobs', 'Work'],
   schedule: ['Schedule', 'Time & Activities'],
+  mobile: ['Mobile', 'Personal'],
   settings: ['Settings', 'Administration'],
   mysettings: ['My Settings', 'Personal'],
 }

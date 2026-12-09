@@ -1,102 +1,134 @@
-## **Opportunity Teams & Splits: Functional Guide**
+# Opportunity Teams & Splits
 
-### **Introduction**
+Collaborate on individual opportunities with defined team roles and access levels, and attribute revenue or quantity credit across the people involved.
 
-The **Opportunity Teams** and **Opportunity Splits** features in Horilla CRM enable structured team collaboration and revenue attribution on individual opportunities. Team Selling must be enabled before either feature is accessible. Once enabled, users can assign team members to opportunities with defined roles and access levels, and optionally split revenue or quantity credit across those members using configurable split types.
+## Introduction
 
-1. ### **Enable Team Selling**
+- Opportunity Teams and Opportunity Splits let users collaborate on individual opportunities and attribute revenue or quantity credit across team members.
+- **Team Selling** must be enabled before either feature is accessible.
+- Once enabled, users can assign team members with defined roles and access levels, and can split credit across members using configurable split types.
 
-**Path:** Settings → Opportunity → Opportunity Team Settings
+## 1. Enable Team Selling
 
-![alt text](media/team_split/image-1.png)
+**Path:** **Settings → Opportunity → Opportunity Team Settings**. The page title is **Team Selling Setup**. **Enable Team Selling** is on, and the status reads “Team Selling enabled — opportunity teams are available across your system.” **Opportunity Split Settings** is in the menu. Turning the switch off deletes existing opportunity teams and their members.
 
-Team Selling is disabled by default. Navigate to the path above and click **Enable Team Selling** to activate the feature for your company. Once enabled, the Opportunity Teams list in My Settings and all split-related features become accessible. Disabling Team Selling hides all team and split features across the system.
+**Access Control** asks “Choose who can use team selling.” **All Users** is **Active**. **Specific Roles** and **Specific Users** show **Click To Select**.
 
-2. ### **Opportunity Teams (My Settings)**
+![Team Selling Setup with Enable Team Selling on and All Users active](../assets/shots/guide-opp-teams.png)
 
-**Path:** My Settings → Opportunity Team *(This menu item appears only after Team Selling is enabled)*
+*Team Selling enabled, with Access Control.*
 
-#### **2.1 Teams List**
+- Team Selling is disabled by default. Click **Enable Team Selling** on the path above to activate it.
+- Once enabled, the Opportunity Teams list under My Settings and all split features become available.
+- Disabling Team Selling hides all team and split features system-wide.
 
-Displays all teams created by the logged-in user, with columns for Team Name and Description. Each team supports Edit and Delete actions. Click a team name to open its detail view.
+## 2. Opportunity Teams (My Settings)
 
-![alt text](media/team_split/image-2.png)
+**Path:** **My Settings → Opportunity Team**.
 
-#### **2.2 Create a Team**
+### 2.1 Teams List
 
-Click **New** to open the team creation form. Fill in the Team Name and Description, then use **Add Members** to select users, assign a team role, and set an opportunity access level (Read/Write or Read-Only) per member. Click **\+ Add More** to include multiple members at once, then click **Save**.
+- Lists the teams owned by the signed-in user, with columns for **Team Name** and **Description**.
+- Each team has **Edit** and **Delete** actions.
+- Clicking a team name opens its detail view.
 
-![alt text](media/team_split/image-3.png)
+![Opportunity Teams list with Enterprise Pursuit](../assets/shots/guide-opp-team-list.png)
 
-#### **2.3 Team Detail View**
+*The Opportunity Teams list.*
 
-Shows the team name and all members with columns for Team Member, Member Role, and Access Level. Per-member actions include Edit (to update role or access level) and Remove. Click **New** to add more members to an existing team.
+### 2.2 Create a Team
 
-![alt text](media/team_split/image-4.png)
+1. Click **New** to open the team form.
+2. Enter a **Team Name** and **Description**.
+3. Use **Add Members** to select users. For each member, assign a team role and an opportunity access level (**Read/Write** or **Read-Only**).
+4. Click **+ Add More** to add several members at once.
+5. Click **Save**.
 
-### **Opportunity Teams (Opportunity Detail View)**
+### 2.3 Team Detail View
 
-When Team Selling is enabled, a **Team Members** related list appears on the opportunity detail view.
+- Shows the team name and its members, with columns for **Team Member**, **Member Role** and **Access Level**.
+- Per-member actions: **Edit** and **Remove**.
+- Click **New** to add members to an existing team.
 
-![alt text](media/team_split/image-5.png)
+![Enterprise Pursuit members: Suresh Thomas as Deal Owner with Read/Write, and Aishwarya Reddy as Sales Engineer with Read Only](../assets/shots/guide-opp-team-detail.png)
 
-#### **3.1 Add Members Manually**
+*The Enterprise Pursuit team.*
 
-Click **New** in the Team Members related list, select one or more users, assign their Team Role and Opportunity Access level, then click **Save**.
+## 3. Opportunity Teams (Opportunity Detail View)
 
-![alt text](media/team_split/image-6.png)
+With Team Selling enabled, a **Team Members** related list appears on each opportunity's detail view.
 
-#### **3.2 Add Default Team**
+### 3.1 Add Members Manually
 
-Click **Add Default Team**, select an existing Opportunity Team from the dropdown, and all members are added instantly with their pre-configured roles and access levels. Members already on the opportunity are skipped automatically.
+1. Click **New** in the Team Members related list.
+2. Select one or more users and assign each a **Team Role** and an **Opportunity Access** level.
+3. Click **Save**.
 
-![alt text](media/team_split/image-7.png)
+### 3.2 Add Default Team
 
-#### **3.3 Manage Members**
+- Click **Add Default Team** and select an existing Opportunity Team from the dropdown.
+- All of its members are added at once with their preset roles and access levels.
+- Members already on the opportunity are skipped automatically.
 
-Use **Edit** to update a member's role or access level, or **Remove** to take them off the opportunity.
+### 3.3 Manage Members
 
-![alt text](media/team_split/image-8.png)
+- Click **Edit** to change a member's role or access level.
+- Click **Remove** to take a member off the opportunity.
 
-### **Opportunity Split Settings**
+## 4. Opportunity Split Settings
 
-**Path:** Settings → Opportunity → Opportunity Split Settings *(This menu item appears only after Team Selling is enabled)*
+**Path:** **Settings → Opportunity → Opportunity Split Settings**. The page description is “Configure how revenue is split between team members on an opportunity.”
 
-#### **4.1 Enable Opportunity Splits**
+### 4.1 Enable Opportunity Splits
 
-Toggle **Enable Opportunity Splits** to activate revenue splitting. Disabling this option removes all existing split data permanently.
+**Enable Opportunity Split** is on. The status reads “Opportunity Splits enabled — users can now split opportunities.”
 
-![alt text](media/team_split/image-9.png)
+![Opportunity Split Settings with the switch on, Revenue and Overlay active, and Expected Revenue types inactive](../assets/shots/guide-opp-splits.png)
 
-#### **4.2 Split Types**
+*Opportunity Split Settings with the split types.*
 
-All configured split types are listed with columns for Split Label, Split Field, Totals 100%, and Is Active. Each type can be toggled active or inactive. Four split types are created automatically:
+::: warning Warning
+Disabling this option permanently deletes all existing split data.
+:::
 
-![alt text](media/team_split/image-10.png)
+### 4.2 Split Types
 
-* **Revenue** — splits the Amount field; percentages must total 100%.  
-* **Overlay** — splits the Amount field; percentages do not need to total 100%.  
-* **Expected Revenue** — splits the Expected Revenue field; percentages must total 100%.  
-* **Expected Revenue Overlay** — splits the Expected Revenue field; no 100% requirement.  
-* **Allow All Users in Splits** —Toggle **Allow All Users in Splits** to control who can be assigned a split. When off (the default), only opportunity team members can be assigned splits. When on, any active company user is eligible.
+- The list shows all split types with the columns **Split Label**, **Split Field**, **Totals 100%** and **Is Active**.
+- Each type can be toggled active or inactive.
 
-### **Opportunity Splits (Opportunity Detail View)**
+Four split types are created automatically:
 
-When Opportunity Splits are enabled, a **Splits** section appears on the opportunity detail view with a tab for each active split type.
+| Split type | Field split | Must total 100% |
+| --- | --- | --- |
+| Revenue | Opportunity - Amount | Yes |
+| Overlay | Opportunity - Amount | No |
+| Expected Revenue | Opportunity - Expected Revenue | Yes |
+| Expected Revenue Overlay | Opportunity - Expected Revenue | No |
 
-#### **5.1 Split Tabs**
+**Let users add members to opportunity teams while editing splits** is off. While it is off, only opportunity team members can receive a split. Turning it on lets any active company user be assigned a split.
 
-Each active split type appears as a separate tab (e.g., Revenue, Overlay, Expected Revenue). Switch between tabs to manage splits for different split types independently.
+## 5. Opportunity Splits (Opportunity Detail View)
 
-![alt text](media/team_split/image-11.png)
+When splits are enabled, a **Splits** section appears on the opportunity detail view, with one tab per active split type.
 
-#### **5.2 Manage Opportunity splits**
+### 5.1 Split Tabs
 
-Each tab shows a table with User, Split Percentage, and Split Amount columns. Click **\+ Add Row** to add a new assignment, select a user, then enter either a Split Percentage (the amount is calculated automatically) or a Split Amount (the percentage is recalculated automatically).
+- Each active split type, for example Revenue, Overlay or Expected Revenue, has its own tab.
+- Each tab is managed independently of the others.
 
-![alt text](media/team_split/image-12.png)
+### 5.2 Manage Opportunity Splits
 
-*  **Totals and Validation:** The table footer shows the Total Percentage and Total Amount across all rows. Split types with Totals 100% required will be validated before saving; overlay types accept any total.
+- Each tab shows a table with **User**, **Split Percentage** and **Split Amount** columns.
+- Click **+ Add Row**, select a user, then enter either a **Split Percentage** (the amount is calculated automatically) or a **Split Amount** (the percentage is recalculated automatically).
 
-*  **Save and Recalculate:** Click **Save** to store all split rows for the active split type. If the opportunity's amount or expected revenue changes later, click **Recalculate** to update all split amounts proportionally based on saved percentages. Individual rows can be removed using the delete icon.
+#### Totals and Validation
 
+- The table footer shows the **Total Percentage** and **Total Amount**.
+- Split types that require 100% are validated before saving.
+- Overlay types accept any total.
+
+#### Save and Recalculate
+
+- Click **Save** to store the rows for the active split type.
+- If the opportunity's amount or expected revenue changes, click **Recalculate** to update split amounts proportionally from the saved percentages.
+- Remove an individual row with the delete icon.

@@ -1,155 +1,148 @@
-# **Roles and Permissions – Functional Guide**
+# Roles and Permissions
 
-## **Introduction**
+Manage organisational roles, grant permissions to roles and individual users, and control access down to the field level.
 
-The Horilla CRM Roles and Permissions Module enables administrators to manage organizational roles, assign permissions to users and roles, and maintain system access control. This module supports role-based permissions, individual user permission assignments, field-level access control, and dedicated Super User management to ensure organizational security and continuity.
+## Introduction
 
-## **Key Features and Functionalities**
+Go to **Settings → Roles and Permissions**. The page title is **Roles and Permissions**. The description is “Control what each role can view, create, edit, or delete.” The note on the page reads “To manage field-level permissions, simply click the name of a model.” The **Roles and Permissions** item shows in Settings only to users who hold at least one of the view or change permissions for permissions or roles.
 
-### **2.1 Roles Overview**
+Three tabs divide the page: **Roles**, **Permissions** and **Super Users**. Roles hold the shared permissions and the people in that role. The Permissions tab sets exceptions for one user, or for several users at once. Super Users bypass these limits.
 
-**Purpose:** Manage all organizational roles and assign permissions to roles.
+## Key Features and Functionalities
 
-**Access:** Settings → Roles and Permissions → Role tab
+### 1. Roles Overview
 
-![alt text](media/roles_permissions/image-1.png)
+**Purpose:** manage each organisational role and the permissions attached to it.
 
-**Key Features:**
+**Access:** **Settings → Roles and Permissions → Roles**.
 
-* View all roles with member count  
-* Assign permissions to roles using checkboxes (Create, Edit, Delete, View, View Own, Import)  
-* Use "Select All" to assign all permissions at once  
-* Click "Add Roles \+" to create new roles
+- **+ Add Roles** creates a role.
+- The list shows every role and the number of members. Selecting a role opens its **Permissions** and **Members** switches. **Permissions** is selected by default.
+- **Select All** checks every permission for that role. **Search Models...** filters the model list. The checkbox beside a model and **Select All** stay in step with the permissions: unticking a single permission also unticks its model checkbox and **Select All**.
+- A standard model has two rows: **Create**, **Change**, **View**, **Delete**, **Export**, then **Create Own**, **Change Own**, **View Own**, **Delete Own** and **Export Own**.
+- Some system rows use one permission, such as **Can View About System** or **Can Change Profile**.
+- A checkbox applies as soon as it changes. The checkbox beside a model name checks every permission on that row.
+- Clicking the model name opens **Field Level Permissions** for that role.
 
-### **2.2 Role Members Management**
+![Roles tab with CEO selected, Select All, Search Models, and permission checkboxes for each model](../assets/shots/guide-roles.png)
 
-**Purpose:** Manage users within a role.
+*Roles, with CEO selected and its Permissions open.*
 
-**Access:** Role tab → Members button
+### 2. Role Members Management
 
-![alt text](media/roles_permissions/image-2.png)
+**Purpose:** manage the users that belong to the selected role.
 
-**Key Features:**
+**Access:** **Roles** tab → select a role → **Members**.
 
-* View all members in the selected role  
-* "+ Add Member" button to add users to the role  
-* Delete icon to remove members from the role
+- **+ Add Member** opens **Add User to Role**. The dropdown shows each user's current role next to the name, for example “Jane Doe (Sales Manager)”, or “(No role)”, because adding a user moves them from their old role.
+- The table columns are **Employee**, **Email** and **Actions**.
+- The delete icon asks “Are you sure you want to delete the user from this role?”
 
-### **2.3 Permissions Overview**
+![Members of the CEO role, with Add Member, Employee, Email and a delete action](../assets/shots/guide-role-members.png)
 
-**Purpose:** Assign permissions to individual users.
+*Members of the CEO role.*
 
-**Access:** Settings → Roles and Permissions → Permissions tab
+### 3. Permissions Overview
 
-![alt text](media/roles_permissions/image-3.png)
+**Purpose:** assign permissions to one user, separately from the role.
 
+**Access:** **Settings → Roles and Permissions → Permissions**.
 
-**Key Features:**
+- The heading is **User Permissions**. Super Users are not listed here.
+- **Search Users...** filters the list. **Assign** opens the bulk dialog in the next section.
+- Each row shows the user's name and role. Opening the row reveals **Select All**, **Search Models...** and the same permission checkboxes used on a role.
+- A checkbox applies as soon as it changes. Clicking a model name opens **Field Level Permissions** for that user.
 
-* View all users with their roles  
-* Search bar to find users quickly  
-* Click on user to expand and configure individual permissions  
-* Same permission options as roles (Create, Edit, Delete, View, View Own, Import)
+![Permissions tab with User Permissions and Suresh Thomas expanded to model checkboxes](../assets/shots/guide-user-permissions.png)
 
+*User Permissions, with one user expanded.*
 
-### **2.4 Bulk Permission Assignment**
+### 4. Bulk Permission Assignment
 
-**Purpose:** Assign permissions to multiple users simultaneously.
+**Purpose:** assign the same permissions to several users at once.
 
-**Access:** Permissions tab → Assign button
+**Access:** **Permissions** tab → **Assign**.
 
-![alt text](media/roles_permissions/image-4.png)
+1. The dialog title is **Assign Users**. Under **Users**, choose people in the **Select Users** field. **Filter** narrows that list.
+2. **Select All** and **Search Models...** work as they do on a role. Set the checkboxes for the models those users should have.
+3. Click **Save** to apply those permissions to every selected user.
 
-**Key Features:**
+![Assign Users dialog with Select Users, Filter, Select All, Search Models and Save](../assets/shots/guide-assign-users.png)
 
-* Select multiple users using the dropdown  
-* Configure permissions for selected users  
-* Click "Save" to apply permissions to all selected users at once
+*Assign Users, opened from the Permissions tab.*
 
+### 5. Field Level Permissions
 
+**Purpose:** choose whether each field is editable, read only, or hidden.
 
-### **2.5 Field Level Permissions**
+![Field Level Permissions for the CEO role on Account, with Read Only, Read and Write and Don't Show](../assets/shots/guide-field-permissions.png)
 
-**Purpose:**  
- Control visibility and edit access for individual fields within CRM forms and detail views.
+*Field Level Permissions for Account on the CEO role.*
 
-![alt text](media/roles_permissions/image-5.png)
+#### Access
 
-### **Access**
+- **For a role:** **Roles** tab, select the role, then click a model name. Models without field permissions show “Field permissions not available for this model” and do not open the dialog.
+- **For a user:** **Permissions** tab, open the user, then click a model name.
+- **For several users:** open **Assign Users** and click a model name. With nobody selected, the dialog warns “No users selected. Please select atleast one user.”
 
-* **Roles**  
-  * Settings → Roles and Permissions → Role tab  
-  * Click a model name in the permission panel  
-* **Users**  
-  * Settings → Roles and Permissions → Permissions tab  
-  * Expand a user  
-  * Click a model name in the permission panel
+#### Permission types
 
-### **Permission Types**
+| Permission | Effect |
+| --- | --- |
+| Read and Write | The field is visible and editable. |
+| Read Only | The field is visible but cannot be edited. |
+| Don't Show | The field is hidden completely. |
 
-* **Read and Write**  
-  * Field is visible and editable  
-* **Read Only**  
-  * Field is visible but cannot be edited  
-* **Don’t Show**  
-  * Field is completely hidden
+#### Field permission modal
 
+The title is **Field Level Permissions**. The header names the **Role**, the **User**, or the count of **Selected Users**, and the **Model**.
 
-### **Field Permission Modal**
+- Columns are **Fields**, **Read Only**, **Read and Write** and **Don't Show**. A required field is marked with *.
+- **Save** stores the choices. Nothing is stored until Save.
 
-The modal includes:
+::: tip Note
+The dialog says “Required fields are always visible when creating or duplicating. Permissions for these fields apply only during editing.”
+:::
 
-* Context header showing:  
-  * Role, User, or Bulk User mode  
-  * Model name  
-* Field list with:  
-  * Field names  
-  * Permission options:  
-    * Read Only  
-    * Read and Write  
-    * Don’t Show  
-* Save All Changes button
+#### Permission priority
 
-Required fields are always visible during record creation and duplication.
+Permissions are resolved in this order:
 
-### **Permission Priority**
+1. User-specific permission
+2. Role permission
+3. Model default permission
+4. Read and Write, as the fallback default
 
-Permissions are applied in the following order:
+#### Form behaviour
 
-1. User-specific permission  
-2. Role permission  
-3. Model default permission  
-4. Read and Write (fallback default)
+- Hidden fields are removed from the form.
+- Read-only fields remain visible but are locked.
+- Required fields stay visible during create and duplicate actions.
 
-### **Form Behavior**
+#### Bulk assignment
 
-* Hidden fields are removed from the form  
-* Readonly fields are visible but locked  
-* Required fields remain visible during create and duplicate actions
+- On **Assign Users**, select the users, then click a model name.
+- **Save** on Field Level Permissions writes the same field choices for every selected user.
 
-### **Bulk Assignment**
+#### Superuser access
 
-* Multiple users can be selected from the Permissions tab  
-* The same field permissions can be applied to all selected users at once
+- Superusers bypass all field-level restrictions.
+- Every field stays visible and editable for them.
 
-### **Superuser Access**
+### 6. Super Users Management
 
-* Superusers bypass all field level restrictions  
-* All fields remain visible and editable
+**Purpose:** manage administrator accounts that bypass role, user and field permissions.
 
-### **2.6 Super Users Management**
+**Access:** **Settings → Roles and Permissions → Super Users**.
 
-**Purpose:** Manage and control administrator accounts.
+- **Add** opens **Add Super Users**. The field is **Users**, with the placeholder **Select Users** and the help “Select one or more users to grant superuser privileges.”
+- The table columns are **First Name**, **Role** and **Actions**.
+- **Remove** asks “Are you sure you want to remove superuser status from this user?”
 
-**Access:** Settings → Roles and Permissions → Super Users tab
+::: warning Warning
+At least one Super User must remain, so **Remove** stays disabled while only one Super User is listed.
+:::
 
-![alt text](media/roles_permissions/image-6.png)
+![Super Users tab with First Name, Role, Add and Remove](../assets/shots/guide-super-users.png)
 
-
-**Key Features:**
-
-* View all Super Users with their roles  
-* Can add additional users as superuser  
-* Remove button to remove that user superuser status   
-* Constraint: At least one Super User must exist  
-* Last Super User's remove button is disabled to prevent removal
+*Super Users, with Add and Remove.*

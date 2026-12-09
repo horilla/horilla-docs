@@ -1,98 +1,91 @@
-# **Horilla CRM Recycle Bin – Functional Guide**
+# Recycle Bin
 
-## **Introduction**
+Hold deleted records temporarily so they can be restored or removed for good, with a configurable expiry period behind it.
 
-The **Recycle Bin Module** in Horilla CRM ensures that accidentally deleted records are not lost permanently. It provides a secure temporary storage for deleted data, allowing users to restore or permanently delete records when needed. By offering granular control and configurable expiry policies, the Recycle Bin enhances data security, prevents accidental loss, and aligns with organizational data retention policies.
+## Introduction
 
-## **Key Features and Functionalities**
+The Recycle Bin is temporary storage for deleted records, allowing users either to restore them or to delete them permanently. It improves data security, guards against accidental loss, and supports organisational retention policies through a configurable expiry period.
 
-### **1.1 Recycle Bin Overview**
+## Key Features and Functionalities
 
-**Purpose:** Provide a centralized location to manage deleted records across all CRM modules.
+### 1.1 Recycle Bin Overview
 
-![alt text](media/recyclebin/image-1.png)
+**Purpose:** a central place to manage deleted records from every CRM module.
 
-* Accessible via **Settings → Data Management → Recycle Bin**.
+**Location:** **Settings → Data Management → Recycle Bin**.
 
-* Displays essential record details including:
+Each record is listed with:
 
-  * **Record Name**
+| Detail | Contents |
+| --- | --- |
+| Record Name | Name of the deleted record. |
+| Type | Module the record came from, shown by the model's display name, such as Lead Stage. |
+| Deleted By | User who deleted it. |
+| Deleted At | Timestamp of the deletion. |
 
-  * **Type (Module Name)**
+- Search, filtering and sorting are supported.
+- Action buttons: **Restore**, which undoes the deletion, and **Permanent Delete**, which removes the record forever.
+- Multi-selection checkboxes enable bulk operations.
 
-  * **Deleted By (User)**
+![Recycle Bin list showing deleted records with type, deleted by and deleted at](../assets/shots/recycle-bin-list.png)
 
-  * **Deleted At (Timestamp)**
+*Recycle Bin overview.*
 
-* Supports **search, filtering, and sorting** to quickly locate deleted records.
+![Recycle Bin actions for restoring and deleting records](../assets/shots/recycle-bin-actions.png)
 
-* Provides action buttons for **Restore** (undo deletion) and **Permanent Delete** (remove forever).
+*Recycle Bin actions.*
 
-* Bulk operations are supported via multi-selection checkboxes.
+### 1.2 Restoring Deleted Records
 
-![alt text](media/recyclebin/image-2.png)
+**Purpose:** recover records that were deleted by mistake.
 
-### **1.2 Restoring Deleted Records**
+- Restore a single record with the **Restore** icon in the Actions column.
+- Restore several at once by selecting them and clicking the **Restore** button.
+- A confirmation prompt appears before the restoration goes ahead.
+- Restored records return immediately to their original module with data integrity preserved.
 
-**Purpose:** Allow users to recover accidentally deleted records.
+### 1.3 Permanent Deletion of Records
 
-* Records can be restored individually using the **Restore icon** in the Actions column.
+**Purpose:** remove unwanted records securely and deliberately.
 
-* Bulk restore is available by selecting multiple records and clicking the **Restore button**.
+- Delete a single record with the **Delete** icon.
+- Delete several at once with the **Delete** button after selecting them.
+- A confirmation dialog appears first.
 
-* A confirmation prompt ensures users validate the action before restoration.
+::: warning Warning
+Permanently deleted records cannot be recovered.
+:::
 
-* Once restored, the record is immediately reinstated in its original module with full data integrity preserved.  
-  
+### 1.4 Empty Recycle Bin
 
-### **1.3 Permanent Deletion of Records**
+**Purpose:** clear every deleted record in one action.
 
-**Purpose:** Provide secure and controlled removal of unwanted records.
+- Permanently deletes all items currently held in the Recycle Bin.
+- A confirmation dialog appears first.
+- It is intended for administrators clearing large volumes of data.
 
-* Records can be permanently deleted from the Recycle Bin individually using the **Delete icon**.
+::: warning Warning
+Once confirmed, emptying the Recycle Bin cannot be undone.
+:::
 
-* Bulk deletion is supported via the **Delete button** after selecting multiple records.
+### 1.5 Bulk Actions and Selection
 
-* A confirmation dialog appears before deletion to prevent accidental data loss.
+**Purpose:** manage large volumes of deleted data more efficiently.
 
-* Once permanently deleted, records cannot be recovered.
+- Selection options: **Select All**, **Unselect** and a **Selected (count)** indicator.
+- Bulk actions: restore the selected records, or delete them permanently.
+- Selected records are highlighted before any action is carried out.
 
-### **1.4 Empty Recycle Bin**
+### 1.6 Recycle Bin Policy (expiry settings)
 
-**Purpose:** Quickly clear all deleted records in one action.
+**Purpose:** automate data retention and compliance.
 
-* The **Empty Recycle Bin** option permanently deletes all items currently in the recycle bin.
+- **Location:** Settings → General → Company Information → Recycle Bin Policy.
+- Administrators set a **Default Expiry Days** value for deleted records.
+- When that period ends, the records are removed permanently and automatically.
+- **No expiry** keeps deleted records until someone removes them. While it is on, the days field cannot be saved.
+- Users who cannot change the policy see the days field and the **No expiry** checkbox disabled, with its label dimmed and a “Read-only” tooltip, and no Save button.
 
-* A **confirmation dialog** is displayed before execution to prevent accidental data loss.
+![Recycle Bin policy settings with default expiry days](../assets/shots/company-recycle.png)
 
-* Once confirmed, all records are removed permanently and cannot be recovered.
-
-* Useful for administrators who want to clear large amounts of deleted data in a single step.
-
-### **1.5 Bulk Actions and Selection**
-
-**Purpose:** Improve efficiency in managing large volumes of deleted data.
-
-* Options include **Select All**, **Unselect**, and **Selected (count)** indicators.
-
-* Bulk actions available:
-
-  * **Restore selected records**
-
-  * **Permanently delete selected records**
-
-* Selected records are clearly highlighted to ensure user clarity before taking action.
-
-### **1.6 Recycle Bin Policy (Expiry Settings)**
-
-![alt text](media/recyclebin/image-3.png)
-
-**Purpose:** Automate data retention and compliance management.
-
-* Accessible via **Settings → General → Company Information → Recycle Bin Policy**.
-
-* Administrators can define **Default Expiry Days** for deleted records.
-
-* When the expiry period is reached, records are automatically and permanently removed from the Recycle Bin.
-
-* Ensures compliance with organizational data policies without manual intervention.
+*Recycle Bin policy.*

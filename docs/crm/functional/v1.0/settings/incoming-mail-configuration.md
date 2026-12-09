@@ -1,120 +1,111 @@
-# **Horilla CRM Incoming Mail Configuration – Functional Guide**
+# Incoming Mail Configuration
 
-## **1\. Introduction**
+Set up and manage the mail server connections the CRM uses to receive inbound email.
 
-The Horilla CRM Incoming Mail Configuration module is a critical component designed to establish and manage email server connections for receiving inbound communications. It provides a secure, flexible, and user-friendly system that enables businesses to configure multiple email accounts, supporting both Microsoft Outlook/Office 365 OAuth authentication and other mail servers using IMAP protocols. The module facilitates seamless email integration, ensuring reliable communication management from leads, contacts, and customers while supporting multiple mail configurations for different business needs.
+## Introduction
 
-## **2\. Key Features and Functionalities**
+The Incoming Mail Configuration module is where email server connections for receiving messages are set up and maintained. It supports Microsoft Outlook and Office 365 accounts through OAuth, and other mail servers through IMAP.
 
-### **2.1 Incoming Mail Configurations Overview**
+Several mail accounts can be configured for different purposes, so that inbound messages from leads, contacts and customers are handled from inside the CRM.
 
-**Purpose:** Display all configured incoming mail servers in a centralized table view for easy access and management.
+## Key Features and Functionalities
 
-* Users can navigate to the "Settings" section in the header and select "Mail" \> "Incoming Mail Server" to view the configuration list.  
-* The interface displays key information including:  
-  * Email Host Username (receiver email address)  
-  * Type (Outlook or Mail)  
-  * Actions (various management icons)  
-* Includes a search functionality to quickly locate specific mail configurations.  
-* Features sortable columns with the ability to sort by "Email Host Username" and "Type" using the sorting indicators in the column headers.
+### 1. Incoming Mail Configurations Overview
 
-![incoming mail](media/incoming_mail/image-1.png)
+**Purpose:** list every configured incoming mail server in a single table.
 
-### **2.2 Creating a New Mail Configuration**
+- Navigate to **Settings → Mail → Incoming Mail Server**.
+- The table shows three columns: **Email Host Username** (the receiving email address), **Type** (Outlook or Mail) and **Actions** (the management icons).
+- A search box is available for locating a specific configuration.
+- The **Email Host Username** and **Type** columns can be sorted using the indicators in their headers.
 
-**Purpose:** Enable the addition of new incoming mail server configurations to support email receiving capabilities.
+![Incoming mail server list showing email host username, type and actions columns](../assets/shots/incoming-list.png)
 
-* Click the "New" button to initiate the setup process.  
-* A modal dialog "Select Mail Server Type" appears with two configuration options:  
-  * **Outlook Mail Server:** For Microsoft Azure/Office 365 OAuth authentication  
-  * **Other Mail Servers:** For IMAP, Gmail, Yahoo, or any other mail server  
-* Users select the appropriate server type by clicking either "Select Outlook" or "Select Other" button.
+*The incoming mail configurations list.*
 
-![incoming mail](media/incoming_mail/image-2.png)
+### 2. Creating a New Mail Configuration
 
+**Purpose:** add a new incoming mail server.
 
-### **2.3 Configuring Outlook Mail Server**
+1. Click **New**.
+2. The **Select Mail Server Type** dialog opens with two choices:
+   - **Outlook Mail Server** – for Microsoft Azure / Office 365 accounts using OAuth.
+   - **Other Mail Servers** – for IMAP, Gmail, Yahoo or other servers.
+3. Click **Select Outlook** or **Select Other** to continue to the matching form.
 
-**Purpose:** Set up Microsoft Outlook/Office 365 email integration using OAuth authentication for receiving emails.
+![Select Mail Server Type dialog with Outlook and Other Mail Servers options](../assets/shots/incoming-type.png)
 
-After selecting "Outlook Mail Server" from the server type selection modal, the "Create Mail Configuration" form opens.
+*Choosing the mail server type.*
 
-![incoming mail](media/incoming_mail/image-3.png)
+### 3. Configuring an Outlook Mail Server
 
-**Authentication Credentials:**
+**Purpose:** connect a Microsoft Outlook or Office 365 account using OAuth.
 
-* Client ID   
-* Outlook client secret   
-* Tenant ID   
-* Email Host Username   
-* Display Name   
-* Redirect URI 
+Choosing **Outlook Mail Server** opens the **Create Mail Configuration** form.
 
-**Endpoints (pre-populated with default values):**
+![Create Mail Configuration form for an Outlook mail server](../assets/shots/incoming-outlook.png)
 
-* OAuth authorization endpoint: `https://login.microsoftonline.com/cor`  
-* OAuth token endpoint: `https://login.microsoftonline.com/cor`  
-* Microsoft Graph API endpoint: `https://graph.microsoft.com/v1.0`
+*The Outlook mail configuration form.*
 
-**Additional Options:**
+#### Authentication credentials
 
-* Primary Mail Server toggle switch 
+| Field | Description |
+| --- | --- |
+| Client ID | The application (client) identifier taken from Azure. |
+| Outlook client secret | The secret created for the Azure application. |
+| Tenant ID | The Azure directory (tenant) identifier. |
+| Email Host Username | The email address that will receive the mail. |
+| Display Name | The name shown for the account. |
+| Redirect URI | The OAuth redirect address. |
 
-Click the "Save" button to finalize the configuration.
+#### Endpoints
 
-### **2.4 Configuring Other Mail Servers**
+These fields arrive pre-filled with default values:
 
-**Purpose:** Set up IMAP-based email servers including Gmail, Yahoo, or custom mail servers for receiving emails.
+| Endpoint | Default value |
+| --- | --- |
+| OAuth authorization endpoint | `https://login.microsoftonline.com/cor` |
+| OAuth token endpoint | `https://login.microsoftonline.com/cor` |
+| Microsoft Graph API endpoint | `https://graph.microsoft.com/v1.0` |
 
-After selecting "Other Mail Servers" from the server type selection modal, the "Create Mail Configuration" form opens.
+#### Additional options
 
-![incoming mail](media/incoming_mail/image-4.png)
+- **Primary Mail Server** toggle.
 
+Click **Save** to store the configuration.
 
-**Server Connection Details:**
+### 4. Configuring Other Mail Servers
 
-* Host  
-* Port 
+**Purpose:** connect an IMAP-based server such as Gmail, Yahoo or a custom mail server.
 
-**Authentication:**
+Choosing **Other Mail Servers** opens the **Create Mail Configuration** form.
 
-* Email Host Username  
-* Password 
+![Create Mail Configuration form for a non-Outlook IMAP mail server](../assets/shots/incoming-other.png)
 
-**Additional Options:**
+*The form for other (IMAP) mail servers.*
 
-* Primary Mail Server toggle switch (to designate this as the default receiving account)
+#### Fields
 
-Click the "Save" button to finalize the configuration.
+- **Server connection details:** Host, Port.
+- **Authentication:** Email Host Username, Password.
+- **Additional options:** the **Primary Mail Server** toggle, which marks this account as the default receiving account.
 
-### **2.5 Managing Existing Configurations**
+Click **Save** to store the configuration.
 
-**Purpose:** Provide comprehensive management and control options for configured mail servers.
+### 5. Managing Existing Configurations
 
-Each mail configuration row in the table includes multiple action icons that vary based on the mail server type:
+Each row in the list carries action icons, which differ by server type:
 
-**For Outlook Mail Server Configurations:**
+- **Outlook configurations:** Refresh token, Login Outlook, Edit, Delete.
+- **Other mail server configurations:** Edit, Delete.
 
-* Refresh token icon  
-* Login Outlook icon  
-* Edit icon   
-* Delete icon
+## Best Practices
 
-**For Other Mail Server Configurations:**
-
-* Edit icon   
-* Delete icon 
-
-## **3\. Best Practices**
-
-1. Configure at least one mail server before attempting to receive emails into the CRM.  
-2. Designate one configuration as the Primary Mail Server for default email receiving operations.  
-3. For Outlook configurations, ensure proper Azure AD app registration and permissions (specifically Mail.Read and Mail.ReadWrite permissions) are set up beforehand.  
-4. For other mail servers using Gmail or similar providers:  
-   * Use app-specific passwords rather than regular account passwords for enhanced security  
-   * Enable IMAP access in your email provider's settings  
-   * For Gmail, use `imap.gmail.com` as the host and port `993`  
-5. Verify that firewall and security settings allow incoming connections on the specified IMAP ports.  
-6. Maintain secure storage of client secrets and passwords; use the visibility toggle only when necessary.  
-7. Regularly refresh OAuth tokens for Outlook configurations to ensure continued functionality.  
-8. Review and update mail configurations periodically to ensure continued functionality and security compliance.
+1. Configure at least one mail server before expecting the CRM to receive email.
+2. Mark one configuration as the **Primary Mail Server** so there is a default receiving account.
+3. For Outlook, register the application in Azure AD beforehand and grant the `Mail.Read` and `Mail.ReadWrite` permissions.
+4. For Gmail and similar providers: use an app-specific password rather than the main account password, enable IMAP access in the provider's settings, and for Gmail use host `imap.gmail.com` with port `993`.
+5. Make sure firewall and security settings allow incoming connections on the IMAP port.
+6. Store client secrets and passwords securely, revealing them only when needed.
+7. Refresh OAuth tokens regularly for Outlook configurations.
+8. Review the mail configurations periodically so they keep working and stay compliant with security requirements.

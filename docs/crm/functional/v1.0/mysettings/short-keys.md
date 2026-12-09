@@ -1,38 +1,60 @@
-# **Short Keys – Functional Guide**
+# Short Keys
 
-## **Introduction**
+Move between CRM sections quickly using keyboard shortcuts you can adapt to your own workflow.
 
-The **Short Keys Module** in **Horilla CRM** enhances user efficiency by enabling quick navigation across various CRM sections using customizable keyboard shortcuts. This module empowers users to create, modify, and manage their own shortcuts while maintaining flexibility and compatibility across different operating systems.
+## Introduction
 
-By supporting both **predefined system shortcuts** and **user-defined shortcuts**, Horilla ensures that every user can tailor their workspace for faster access and improved productivity.
+The Short Keys module lets you jump between sections of the CRM with customisable keyboard shortcuts. You can create, change and manage your own shortcuts, and the module works with both predefined and user-defined combinations across operating systems. Open it from **My Settings → Short Keys**.
 
-![alt text](media/short_keys/image-1.png)
+![Short Keys settings page in Horilla CRM](../assets/shots/short-keys-1.png)
 
-## **Key Features and Functionalities**
+*The Short Keys settings page.*
 
-1.1 **Predefined Short Keys**
+## Key Features and Functionalities
 
-* **Purpose:** Supplies a default set of shortcuts to all users upon account creation, ensuring a quick start to optimized workflow.  
-* **Access:** Easily accessible under My Settings → Short Keys.  
-* **Details:** Includes a range of shortcuts such as ALT \+ F (Forecast), ALT \+ D (Dashboards), ALT \+ R (Reports), and more, presented in a customizable table.  
-* **Behavior:** These default keys are automatically assigned and adjusted based on the user’s operating system for immediate usability.
+### 1.1 Predefined Short Keys
 
-1.2 **Customization Options**
+**Purpose:** give every user a default set of shortcuts as soon as the account is created, so the optimised workflow is available straight away.
 
-* **Purpose:** Empowers users to personalize their shortcut setup to match their specific workflow needs.  
-* **Functionality:** Users can add new shortcuts using the "New" button, modify existing ones with the edit/pencil icon, or delete them using the trash icon. Each action is performed directly within the Short Keys interface.  
-* **Process:** Select a desired page or command, assign a unique key combination, and save the changes to update the shortcut list.
+The defaults are presented in a customisable table. The shortcuts named on the page are:
 
-1.3 **Operating System Adaptation**
+| Key combination | Action |
+| --- | --- |
+| `ALT`  +  `F` | Forecast |
+| `ALT`  +  `D` | Dashboards |
+| `ALT`  +  `R` | Reports |
 
-* **Purpose:** Ensures that shortcuts are intuitive and functional across different operating systems.  
-* **Behavior:** The command key (e.g., ALT on Windows, Option on macOS, or equivalent on Ubuntu) adapts automatically based on the user agent detected, providing a consistent experience regardless of the device.  
-* **Benefit:** Enhances accessibility and usability by aligning shortcuts with the user’s platform-specific keyboard layout.
+::: tip Note
+The documentation states that the default set includes further shortcuts beyond these three ("and more"), but it does not name them.
+:::
 
-1.4 **Dynamic Shortcut Display**
+The default keys are assigned automatically and are adjusted to the user's operating system so that they work immediately.
 
-* **Purpose:** Assists users in exploring and learning available shortcuts without needing to memorize them.  
-* **Functionality:** By holding a command key (e.g., ALT) for 2-3 seconds, a pop-up window appears, listing all currently available shortcuts tailored to the user’s operating system and existing configurations.  
-* **Benefit:** This interactive feature promotes ease of use, reduces the learning curve, and encourages users to fully leverage the shortcut system.
+### 1.2 Customization Options
 
-![alt text](media/short_keys/image-2.png)
+**Purpose:** let users tailor their shortcut setup to their own workflow.
+
+- Add a shortcut with the **New** button.
+- Change an existing shortcut with the edit (pencil) icon.
+- Remove a shortcut with the trash icon.
+
+To set a shortcut up, fill the form in this order: select the **Page**, then the **Command Key**, then type the **Key**. Together they make a unique combination such as Alt + R. Then save.
+
+### 1.3 Operating System Adaptation
+
+**Purpose:** keep shortcuts intuitive and functional on every operating system.
+
+- The command key adapts automatically based on the detected user agent: `ALT` on Windows, `Option` on macOS, or the equivalent on Ubuntu.
+- This gives a consistent experience whatever the device, and aligns the shortcuts with the platform's own keyboard layout for better accessibility and usability.
+
+### 1.4 Dynamic Shortcut Display
+
+**Purpose:** help users discover and learn the available shortcuts without having to memorise them.
+
+- Hold the command key (for example `ALT`) for 2–3 seconds and a pop-up window appears listing every shortcut currently available.
+- The list is tailored to the user's operating system and to the shortcuts they have configured.
+- This interactive reference makes the system easier to adopt and shortens the learning curve.
+
+![Pop-up listing the currently available keyboard shortcuts](../assets/shots/short-keys-n-page.png)
+
+*The dynamic shortcut pop-up.*

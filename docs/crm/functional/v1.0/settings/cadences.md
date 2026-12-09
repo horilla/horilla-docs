@@ -1,213 +1,176 @@
-# **Complete Guide to Cadences – Horilla CRM**
+# Cadences
 
-## **Overview**
+Automate multi-stage outreach: chain tasks, calls and emails that advance by themselves as each activity reaches a given status.
 
-Cadences define automated, multi-stage outreach workflows for CRM records. A cadence triggers a sequence of tasks, calls, and emails based on configured conditions.
+## Overview
 
-Each stage progresses automatically when the previous stage’s activity reaches a defined status. Cadences support branching, allowing different follow-up actions based on different outcomes.
+- Cadences are automated, multi-stage outreach workflows for CRM records. A cadence triggers a sequence of tasks, calls and emails once its conditions are met.
+- Each stage moves forward automatically when the previous stage's activity reaches a configured status.
+- Cadences support branching, so different outcomes lead to different follow-ups.
+- Cadences can be applied to four modules: **Lead**, **Contact**, **Account** and **Opportunity**.
 
-Cadences can be applied to:
+## Navigation
 
-* Lead  
-* Contact  
-* Account  
-* Opportunity  
+Go to **Settings → Automations → Cadences**. The page description is “Automate sequences of follow-ups for your records.”
 
+![Cadences list with Name, Module, Description, Is Active and edit and delete actions](../assets/shots/guide-cadence-list.png)
 
-## **Navigation**
+*Cadences in Automation Settings.*
 
-![alt text](media/cadence/image-1.png)
+## Cadence List
 
-Settings → Automation Settings → Cadences
+The list shows every cadence with:
 
-## **Cadence List**
+- **Name**
+- **Module**
+- **Description**
+- **Is Active** status
+- **Edit** and **Delete** actions
 
-Displays all created cadences with:
-
-* Name  
-* Module  
-* Description  
-* Is Active status  
-* Edit/Delete actions
-
-## **Create Cadence**
+## Create Cadence
 
 Click **New** to open the creation form.
 
-![alt text](media/cadence/image-2.png)
+![Form for creating a new cadence](../assets/shots/cadences-n-single.png)
 
-### **Fields**
+*New cadence form.*
 
-1. **Name :** Name of the cadence.  
-2. **Module :** The module this cadence applies to (Lead, Contact, Account, Opportunity).  
-3. **Description :** Optional description.  
-4. **Conditions** : which records are enrolled in the cadence  
-5. **Is Active:**  Enables or disables the cadence.
+### Fields
 
-## **Cadence Detail View**
+| Field | Description |
+| --- | --- |
+| Name | The cadence's name. |
+| Module | The module it applies to: Lead, Contact, Account or Opportunity. |
+| Description | An optional description. |
+| Conditions | Determines which records are enrolled in the cadence. |
+| Is Active | Turns the cadence on or off. |
 
-Click the cadence name to open its detail view.
+## Cadence Detail View
 
-![alt text](media/cadence/image-3.png)
+- Click the cadence name to open its detail view.
+- Follow-ups are shown in a kanban-style layout organised by stage (Follow up 1, Follow up 2 and so on).
 
-Displays follow-ups in a **kanban-style layout** with stages:
+![Cadence detail view with follow-ups in a kanban layout by stage](../assets/shots/cadences-n-detail.png)
 
-* Follow up 1,2 etc
+*Cadence detail view.*
 
-### **Available Actions**
+### Available Actions
 
-* Add Follow-up  
-* Edit Cadence  
-* View Reports
+- **Add Follow-up**
+- **Edit Cadence**
+- **View Reports**
 
-## **Follow-Ups**
+## Follow-Ups
 
-Follow-ups are actions executed within a cadence.
+- Follow-ups are the actions carried out within a cadence.
+- Each one belongs to a stage and can be a **Task**, a **Call** or an **Email**.
+- Click **+** in the detail view to add one.
+- The fields the chosen type needs (for a task: subject, due days, status and priority) are required, show a red star and give the message “This field is required.” The owner fields stay optional when the record owner box is ticked.
+- Follow-ups follow the cadence permissions: adding one needs the add permission on cadences, editing needs change and deleting needs delete. The add buttons and the card menu on the detail page show only to users who have them. The cadence list's Is Active switch is greyed out for users who cannot change cadences.
+- The follow-up card on the cadence board shows **Due Date** only for tasks and calls.
 
-Each follow-up belongs to a stage and can be:
+### Common Fields
 
-* Task  
-* Call  
-* Email
+| Field | Description |
+| --- | --- |
+| Follow up Type | Task, Call or Email. |
+| Do This | When to run it: Immediately, Minute, Hour, Day or Month. |
+| Do This Value | The delay amount. Not required when Do This is set to Immediately. |
+| After Previous Status Is | The previous stage's status that triggers this follow-up. Required from Follow up 2 onward. |
 
-Click **\+** in the detail view to add a follow-up.
+::: tip Note
+A configured mail server is required before an email follow-up can be added.
+:::
 
-![alt text](media/cadence/image-4.png)
+## Follow-Up Stages
 
+### Follow up 1 (Initial Stage)
 
-### **Common Fields**
+- Only one Follow up 1 is allowed.
+- It triggers when a record matches the cadence conditions.
+- It requires no previous status.
 
-1. **Follow up Type :** Task, Call, or Email.  
-2. **Do This :**  When to execute (Immediately, Minute, Hour, Day, Month).  
-3. **Do This Value :** Delay value (not required if Immediately).  
-4. **After Previous Status Is :** Required from Follow up 2 onwards.
+### Follow up 2+ (Subsequent Stages)
 
-**Note:** Requires configured mail server to add email followup.
+- Triggered by the previous stage's status.
+- The **After Previous Status Is** field is required.
 
+## Branching Workflows
 
-## **Follow-Up Stages**
+From Follow up 2 onward, a single parent follow-up can have several follow-ups beneath it, each tied to a different status.
 
-![alt text](media/cadence/image-5.png)
+### Example
 
-### **Follow up 1 (Initial Stage)**
+- Follow up 1 is a Task.
+- If it is completed, Follow up 2 is an Email.
+- If it is overdue, Follow up 2 is a Call.
+- Only the branch whose status matches is run.
 
-* Only one follow-up allowed  
-* Triggered when record matches conditions  
-* No previous status required
+## Adding Follow-Ups
 
-### **Follow up 2+ (Subsequent Stages)**
+- **+** on the right side adds the next stage.
+- **+** below adds another follow-up within the same stage (Follow up 3 and later).
 
-* Triggered based on previous stage status  
-* Requires “After Previous Status Is”
+::: tip Note
+A follow-up that has child branches cannot be deleted.
+:::
 
+## Cadence Execution
 
-## **Branching Workflows**
+### Record Enrollment
 
-![alt text](media/cadence/image-6.png)
+- When a record is created or updated, the active cadences are evaluated.
+- Records that match trigger Follow up 1.
 
-From Follow up 2 onwards, cadences support branching.
+### Stage Progression
 
-Multiple follow-ups can be created from one parent based on different statuses.
+- When an activity's status changes, the next-stage follow-ups are triggered.
+- Only the matching branch runs.
 
+### Backfill
 
-### **Example**
+- On activation, Follow up 1 is applied to existing records.
+- On update, pending activities are synced.
 
-Follow up 1 → Task
+## Cadence Reports
 
-* Completed → Follow up 2 (Email)  
-* Overdue → Follow up 2 (Call)
+Reports are opened from the cadence detail view.
 
-Only the matching branch is executed.
+### Task Report
 
-## **Adding Follow-Ups**
+### Call Report
 
-* **\+ (right side)** → Add next stage  
-* **\+ (below)** → Add same stage (FU3+)
+### Email Report
 
-**Note:**  
- A follow-up cannot be deleted if it has child branches.
+## Cadence Tab on Record
 
-## **Cadence Execution**
+A Cadence tab is available in the detail view of a CRM record.
 
-### **Record Enrollment**
+## Editing and Deleting
 
-When a record is created or updated:
+- **Edit Cadence** – available from the list or the detail view.
+- **Edit Follow-Up** – available from the follow-up card's menu.
+- **Delete Follow-Up** – blocked when the follow-up has child branches.
+- **Delete Cadence** – removes all of its follow-ups and conditions.
 
-* Active cadences are evaluated  
-* Matching records trigger Follow up 1
+## Activate / Deactivate
 
-### **Stage Progression**
+- **Active** – the cadence runs automatically.
+- **Inactive** – execution stops.
+- **Reactivation** – applies Follow up 1 to matching records again.
 
-When an activity status changes:
+## Expected Behaviour
 
-* Next-stage follow-ups are triggered  
-* Only matching branch is executed
-
-### **Backfill**
-
-* On activation → Follow up 1 is applied to existing records  
-* On update → Pending activities are synced
-
-## **Cadence Reports**
-
-Accessible from the detail view.
-
-![alt text](media/cadence/image-7.png)
-
-### **Task Report**
-
-![alt text](media/cadence/image-8.png)
-
-### **Call Report**
-
-![alt text](media/cadence/image-9.png)
-
-### **Email Report**
-
-![alt text](media/cadence/image-10.png)
-
-
-## **Cadence Tab on Record**
-
-Available in CRM record detail view.
-
-![alt text](media/cadence/image-11.png)
-
-## **Editing and Deleting**
-
-![alt text](media/cadence/image-12.png)
-
-1. **Edit Cadence :**  From list or detail view.  
-2. **Edit Follow-Up :** From follow-up card menu  
-3. **Delete Follow-Up :**  Blocked if child branches exist.  
-4. **Delete Cadence :** Removes all follow-ups and conditions.
-
-## **Activate / Deactivate**
-
-**Active**
-
-* Cadence runs automatically
-
-**Inactive**
-
-* Execution stops
-
-**Reactivation**
-
-* Re-applies Follow up 1 to matching records
-
-## **Expected Behavior**
-
-* Users can create cadences for any supported module  
-* Conditions determine record enrollment  
-* Follow up 1 triggers automatically  
-* Follow up 2+ depend on previous status  
-* Branching allows multiple outcome paths  
-* Tasks and calls create activities  
-* Emails send using templates  
-* Activation backfills existing records  
-* Updates sync pending activities  
-* Reports show execution metrics  
-* Record view displays cadence progress  
-* Follow-ups with children cannot be deleted  
-* Execution is fully automated via system triggers
+- Cadences can be created for any supported module.
+- Conditions determine which records are enrolled.
+- Follow up 1 triggers automatically.
+- Follow up 2 and later depend on the previous stage's status.
+- Branching allows several outcome paths.
+- Tasks and calls create activities.
+- Emails are sent using templates.
+- Activation backfills existing records.
+- Updates sync pending activities.
+- Reports show execution metrics.
+- The record view shows cadence progress.
+- Follow-ups with children cannot be deleted.
+- Execution is fully automated through system triggers.

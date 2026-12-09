@@ -1,99 +1,86 @@
-# **Web to Lead — Functional Guide**
+# Web to Lead
 
-1. ## **Introduction**
+Build a lead capture form inside the CRM, embed it on any external website, and have every submission create a lead automatically.
 
-The Web to Lead feature in Horilla CRM lets you capture leads directly from any external website. You can create a form inside the CRM, embed it on your website, and each submission automatically creates a Lead record — no login required.
+## 1. Introduction
 
-2. ## **Access Web to Lead**
+- Web to Lead lets you capture leads from any external website.
+- You build the form inside the CRM and embed it on your site.
+- Each submission automatically creates a Lead record, and visitors do not need to log in.
 
-   Go to **Settings → Web to Lead** to open the form builder.  
-   ![alt text](media/web_to_lead/image-1.png) 
-   
+## 2. Access Web to Lead
 
-3. ## **Configure the Form**
+1. Go to **Settings → Lead → Web to Lead**. The page title is **Lead Capture Form**. The description is “Build a web form to capture leads directly from your website.”
 
-   ### **Form Heading**
+![Lead Capture Form page with iframe embed code, generated HTML, Copy Code, Preview and Edit Form](../assets/shots/guide-web-to-lead.png)
 
-* Enter a **Form Name** (shown as the form title)  
-  ![alt text](media/web_to_lead/image-2.png)
+*Web to Lead in Settings.*
 
-  ### **Select Fields**
+## 3. Configure the Form
 
-* Click fields from the left panel to add them  
-* Remove fields using the remove icon  
-* The preview updates instantly  
-  **Common fields:**  
-   First Name, Last Name, Email, Phone,Company Name 
+### Form Heading
 
-  ![alt text](media/web_to_lead/image-3.png)
+Enter a **Form Name**, which is shown as the form's title.
 
-	
+### Select Fields
 
-### **After Submission**
+- Click fields in the left panel to add them to the form.
+- Remove a field with the remove icon.
+- The preview updates instantly.
+- Common fields: **First Name**, **Last Name**, **Email**, **Phone**, **Company Name**.
 
-  ![alt text](media/web_to_lead/image-4.png)
+### After Submission
 
-Choose what happens after form submission:
+Choose what happens once a visitor submits the form:
 
-* **Success Message** → Show a custom message on the same page  
-* **Return URL** → Redirect to another page (like a thank-you page)
+- **Success Message** – shows a custom message on the same page.
+- **Return URL** – redirects the visitor to another page, such as a thank-you page.
 
-  ### **Language**
+### Language
 
-	![alt text](media/web_to_lead/image-5.png)
+Choose the form language: **English**, **Arabic**, **German** or **French**.
 
-Choose the form language:
+### Lead Owner
 
-* English  
-* Arabic  
-* German  
-* French
+Select a user. All leads captured through this form are assigned to that user.
 
+### Form Color
 
-  ### **Lead Owner**
+Choose a **Header Color** to match your brand.
 
-	![alt text](media/web_to_lead/image-6.png)
+### Save
 
-* Select a user  
-* All captured leads will be assigned to this user
+Click **Generate to** to apply the configuration.
 
- **Form Color**
+## 4. Embed the Form
 
-* Choose a **Header Color** to match your brand 
+After saving, the system generates a public URL in this format:
 
-  ![alt text](media/web_to_lead/image-7.png)
+`https://yourdomain.com/leads/capture/<form_id>/`
 
-### **Save**
+You can then:
 
-* Click **Generate to** apply the configuration
+- Share the link directly.
+- Embed it on your website with an `<iframe>`.
 
-4. ## **Embed the Form**
+![Generated iframe embed code and HTML for the lead capture form](../assets/shots/guide-web-to-lead.png)
 
-   After saving, a public URL is generated:  
-   https://yourdomain.com/leads/capture/\<form\_id\>/  
-   You can:  
-* Share the link directly  
-* Embed it using an `<iframe>` on your website
+*Generated form URL and embed option.*
 
-![alt text](media/web_to_lead/image-8.png)
-
-## **How Lead Capture Works**
+## How Lead Capture Works
 
 When a visitor submits the form:
 
-![alt text](media/web_to_lead/image-9.png)
+- A new Lead is created in Horilla CRM.
+- **Lead Source** is automatically set to `Website`.
+- **Lead Status** is set to the first active pipeline stage.
+- **Lead Owner** is assigned according to the form settings.
+- The visitor sees the success message or is redirected.
 
-* A new Lead is created in Horilla CRM  
-* Lead Source → automatically set to **Website**  
-* Lead Status → set to the first active pipeline stage  
-* Lead Owner → assigned based on form settings  
-* User sees success message or gets redirected
+## Additional Recommendations
 
-## **Additional Recommendations**
-
-* Keep the form simple; too many fields can reduce submissions  
-* Use clear labels and required fields only when necessary  
-* Match form design (colors, wording) with your website branding  
-* Test the form after embedding to ensure proper lead creation  
-* Regularly review captured leads to maintain data quality
-
+- Keep the form short; too many fields can reduce submissions.
+- Use clear labels, and mark fields as required only when necessary.
+- Match the form's colours and wording to your website's branding.
+- Test the form after embedding it to confirm leads are created correctly.
+- Review captured leads regularly to maintain data quality.

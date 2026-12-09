@@ -1,82 +1,76 @@
-# **Activities – Functional Guide**
+# Activities
 
-## **Introduction**
+Track, schedule and manage the calls, meetings, tasks and events that make up your interactions with accounts and contacts.
 
-The Horilla CRM Activities Module is designed to streamline the tracking, scheduling, and management of all account-related and contact-related interactions. It provides users with a structured interface to create, view, and manage activities such as calls, meetings, tasks, and events. This ensures that follow-ups are completed on time, progress is monitored, and team productivity is optimized. Activities can be linked to various records in CRM (Accounts, Contacts, Opportunities, etc.) to provide a 360° view of engagements.
+## Introduction
 
-## **Key Features and Functionalities**
+The Activities module is used to track, schedule and manage interactions with accounts and contacts — calls, meetings, tasks and events — with each activity linked to the related CRM record.
 
-### **2.1 Activities Overview**
+## Key Features and Functionalities
 
-**Purpose:** Display all activities in a consolidated list format for quick tracking and updates.
+### 2.1 Activities Overview
 
-![alt text](media/activities/image-1.png)
+**Purpose:** provide a consolidated list view for tracking activities and keeping them up to date.
 
+![Activities list view in Horilla CRM](../assets/shots/activities-list.png)
 
-* Accessible from the sidebar menu under the **Activities** option.  
-* Provides search and filter options for locating specific activities by subject, type, or related record.  
-* List view includes essential fields such as **Subject, Description, Activity Type, Source, Related To, and Status**.  
-* Bulk selection supported for editing, deleting, or exporting activities.  
-  
+*Activities list view.*
 
+- Open the module from **Activities** in the sidebar.
+- Search and filter by subject, type or related record.
+- The list view shows **Subject**, **Description**, **Activity Type**, **Source**, **Related To** and **Status**.
+- Select rows in bulk to edit, delete or export them.
 
-### **2.2  Kanban View**
+### 2.2 Kanban View
 
-**Purpose:** Offer a visual representation of activities based on their status.
+**Purpose:** show activities visually, grouped by status.
 
-![alt text](media/activities/image-2.png)
+![Activities Kanban view grouped by status](../assets/shots/activities-kanban.png)
 
+*Kanban view.*
 
-* Activities are grouped into columns such as **Pending** and **Completed**.
+- Columns represent statuses such as Pending and Completed.
+- Drag and drop a card to update its status.
+- Each card shows **Subject**, **Type**, **Source** and **Related Record**.
+- The view makes it easier to monitor progress.
+- The Kanban settings can be customised.
 
-* Users can drag and drop activities across columns to update status.
+### 1.3 Creating a New Activity
 
-* Each activity card shows details like **Subject, Type, Source, and Related Record** for quick insights.
+**Purpose:** add new activities.
 
-* Helps users monitor progress in a more interactive and clear format.  
-* Kanban settings can be customized based on business requirements.  
+![New activity creation form](../assets/shots/activities-n-single.png)
 
+*Creating a new activity.*
 
+- Click the **New** button on the Activities page.
+- Complete the core fields:
+  - **Activity Type** — Task, Event, Call, Meeting and similar.
+  - **Subject**, **Description**, **Title**
+  - **Source**
+  - **Related Record** — Account, Contact, Opportunity and similar.
+  - **Status** — Pending or Completed.
+  - **Start Date**, **End Date**, **Location**, **Assigned To**
+- Save to register the activity; it then appears in both the List and Kanban views.
 
-## **1.3 Creating a New Activity**
+- A task requires a **Title**.
+- On a meeting, **Location** is optional. **Meeting Provider** is shown only when **Online Meeting** is on, so it never appears together with Location. Switching **All Day** on or off keeps the values you already entered, and with All Day on you select only the date or dates. In the lists, an all-day meeting shows its real start and end dates in your date format.
+- Changing the status shows "Status changed from &lt;old> to &lt;new>." and refreshes only that status cell, without reloading the list.
 
-Purpose: Enable users to add new activities for effective engagement management.
+::: tip Note
+The source page numbers this section "1.3", out of sequence with the surrounding 2.x sections.
+:::
 
-![alt text](media/activities/image-3.png)
+### 2.4 Activity Detailed Information
 
-* Click the New button in the Activities page to open the creation form.  
-* Core fields include:  
-  * Activity Type (Task, Event, Call, Meeting, etc.)  
-  * Subject, Description, Title  
-  * Source  
-  * Related Record (Account, Contact, Opportunity, etc.)  
-  * Status (Pending / Completed)  
-  * Start Date, End Date, Location, Assigned To  
-* Save to register the activity, which then becomes visible in both List and Kanban views.  
-  
+**Purpose:** give a full view of an activity, with tracking and editing.
 
+![Activity detail view with tabs](../assets/shots/activities-n-detail.png)
 
-### **2.4 Activity Detailed Information**
+*Activity detail view.*
 
-**Purpose:** Provide a complete view of an activity, along with tracking and editing options.
+**Details Tab**: Shows all the activity's fields, each of which can be edited inline.
 
-* **Details Tab**
+**History Tab**: Logs the changes made, including subject changes, status transitions such as Pending to Completed, and reassignments.
 
-  * Displays all activity fields (Subject, Type, Status, Dates, Source, etc.).
-
-  * Fields can be edited individually using inline editing.
-
-* **History Tab**
-
-  * Maintains a log of changes made to the activity.
-
-  * Tracks updates like subject changes, status transitions (Pending → Completed), and re-assignments.
-
-* **Status Tracking**
-
-  * A progress bar visually shows the current stage of the activity.
-
-  * Users can update the activity status directly from the detailed view.
-
-![alt text](media/activities/image-4.png)
-
+**Status Tracking**: A progress bar shows where the activity stands, and the status can be updated from the detail view.

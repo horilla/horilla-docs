@@ -1,143 +1,131 @@
-# **Campaigns – Functional Guide**
+# Campaigns
 
-## **Introduction**
+Plan, run and measure marketing initiatives, with their activities, audiences, budgets and results kept alongside Leads and Contacts.
 
-The **Horilla CRM Campaigns Module** is designed to simplify the creation, execution, and tracking of marketing initiatives. It provides organizations with a unified platform to plan campaign activities, define target audiences, manage budgets, and evaluate results. By giving marketing teams visibility into performance metrics such as response rates and conversions, the module enables smarter decision-making and continuous optimization. Through integration with other CRM modules like **Leads** and **Contacts**, Campaigns bridge the gap between marketing and sales, ensuring alignment and improving overall business impact.
+## Introduction
 
-## **Key Features and Functionalities**
+The Campaigns module gives marketing and sales teams one place to plan, execute and track marketing initiatives. It records campaign activities, the target audience, the budget and the results achieved. Because campaigns are linked to Leads and Contacts, marketing effort and sales follow-up stay aligned.
 
-### **1.1 Campaigns Overview**
+## Key Features and Functionalities
 
-* **Purpose:** Present all campaigns in a centralized list for quick access and management.  
-* Access via the **“Sales”** section in the sidebar and choose **“Campaigns.”**  
-* Includes search, filtering, and sorting to easily locate campaigns by name, type, or status.  
-* Provides customizable filters for personalized views.  
-* Bulk actions (Update, Export, Delete) available by selecting multiple campaigns through checkboxes.  
-    
-![alt text](media/campaigns/image-1.png)
+### 1. Campaigns Overview
 
+**Purpose:** see and manage every campaign recorded in the system from a single list.
 
-### **1.2 Kanban View**
+1. Go to **Sales → Campaigns**. The page opens on the Kanban view. List, the tabular view, is on the view toolbar.
+2. In List view, use the search box and filters to narrow the campaigns by criteria such as campaign name, campaign type or status.
+3. Columns can be sorted, and the filters applied to the list can be customised.
+4. Select campaigns with the row checkboxes to run bulk actions: **Update**, **Export** and **Delete**.
 
-* **Purpose:** Offer a visual workflow to monitor campaigns by their progress or status.  
-* Categorization can be adjusted using **Kanban settings**.  
-* Drag-and-drop cards to update campaign stages instantly.  
-* Helps teams understand campaign progress at a glance and prioritize tasks efficiently.
+![Campaigns list view in Horilla CRM](../assets/shots/campaigns-1.png)
 
-![alt text](media/campaigns/image-2.png)
+*Campaigns list view.*
 
+### 2. Kanban View
 
-### **1.3 Card View**
+**Purpose:** follow campaign progress visually as a workflow.
 
-**Purpose:** Present campaigns in a compact, easy-to-scan format.
+- Campaigns are arranged into columns by progress or status.
+- How campaigns are categorised into columns is controlled by the Kanban settings.
+- Drag and drop a campaign card from one column to another to update its stage.
 
-![alt text](media/campaigns/image-3.png)
+![Campaigns Kanban view](../assets/shots/campaigns-2.png)
 
+*Kanban view, with campaigns grouped by status.*
 
-* Switch to Card View from the toolbar  
-* Displays campaigns as individual cards  
-* Each card shows:  
-  * Campaign Name  
-  * Campaign Owner  
-  * Campaign Type  
-  * Status  
-  * Expected Revenue  
-* Makes it easier to quickly scan multiple campaigns  
-* Supports the same search and filter options as List View
+### 3. Card View
 
-### **1.4 Group By View**
+**Purpose:** scan campaigns as compact summary cards.
 
-**Purpose:** Organize campaigns into categorized groups for better analysis.
+- Switch to Card View from the view toolbar.
+- Each card shows the key campaign details: **Campaign Name**, **Campaign Owner**, **Campaign Type**, **Status** and **Expected Revenue**.
+- The same search and filter options available in List View apply here.
 
-![alt text](media/campaigns/image-4.png)
+![Campaigns card view](../assets/shots/campaigns-3.png)
 
-* Switch to Group By View from the toolbar  
-* Group campaigns based on fields such as:  
-  * Status  
-  * Campaign Type  
-  * Campaign Owner  
-* Displays campaigns in collapsible sections  
-* Helps in comparing similar campaigns  
-* Makes it easier to identify trends, gaps, and concentrations
+*Card view.*
 
-### **1.5 Chart View**
+### 4. Group By View
 
-**Purpose:** Visualize campaign data for insights and reporting.
+**Purpose:** organise campaigns into collapsible groups for comparison.
 
-![alt text](media/campaigns/image-5.png)
+- Switch to Group By View from the view toolbar.
+- Group campaigns by **Status**, **Campaign Type** or **Campaign Owner**.
+- Each group appears as a section that can be expanded or collapsed.
 
-* Switch to Chart View from the toolbar  
-* Displays data using charts and graphs  
-* Visualizes:  
-  * Campaign statuses  
-  * Campaign types  
-  * Budget and revenue distribution  
-* Helps in understanding trends quickly  
-* Useful for performance analysis and reporting
+![Campaigns grouped view](../assets/shots/campaigns-4.png)
 
-### **1.6 Split View**
+*Group By view.*
 
-**Purpose:** Improve efficiency by viewing lists and details together.
+### 5. Chart View
 
-![alt text](media/campaigns/image-6.png)
+**Purpose:** analyse campaign data graphically.
 
-* Activate Split View from the toolbar  
-* Screen is divided into two panels:  
-  * Left panel: Campaign list  
-  * Right panel: Campaign details  
-* Clicking a campaign loads its details instantly  
-* Eliminates the need for full page navigation  
-* Helps in quick comparison and review
+- Switch to Chart View from the view toolbar.
+- Charts visualise campaign statuses, campaign types, and the distribution of budget and revenue.
 
-### **1.7 Timeline View**
+![Campaigns chart view](../assets/shots/campaigns-5.png)
 
-**Purpose:** Display campaigns in chronological order for planning.
+*Chart view.*
 
-![alt text](media/campaigns/image-7.png)
+### 6. Split View
 
-* Switch to Timeline View from the toolbar  
-* Organizes campaigns based on:  
-  * Creation date  
-  * Last updated date  
-* Allows grouping by campaign status  
-* Timeline settings allow switching to start/end date view  
-* Helps identify overlaps and peak campaign periods  
-* Useful for planning and tracking campaign schedules
+**Purpose:** read campaign details without leaving the list.
 
-### **1.8 Creating a New Campaigns**
+- Activate Split View from the view toolbar.
+- The left panel holds the campaign list; the right panel shows the details of the selected campaign.
 
-* **Purpose:** Enable marketing teams to set up and launch new campaigns quickly.  
-* Click **“New”** on the Campaigns page to open creation form.  
-* The form supports two modes, which can be switched at any time:
+![Campaigns split view](../assets/shots/campaigns-6.png)
 
+*Split view: list on the left, details on the right.*
 
-#### **Multi-Step Form**
+### 7. Timeline View
 
-![alt text](media/campaigns/image-8.png)
+**Purpose:** see campaigns in chronological order.
 
-* Designed for guided and structured data entry by dividing the form into multiple steps:  
-* **Step 1 – Basic Info:** Enter owner, campaign name, status, start/end date, and campaign type.  
-* **Step 2 – Financials:** Add budget cost, actual cost, expected revenue, and estimated response.  
-* **Step 3 – Additional Info:** Fill in description, audience size.  
-* Navigate using **Next** / **Previous** until complete.  
-* Click **Save** to finalize and register the campaign.
+- Switch to Timeline View from the view toolbar.
+- Campaigns are ordered by creation date or last updated date, and can optionally be grouped by status.
+- You can switch to a start date / end date view to spot overlapping campaigns and peak periods.
 
+![Campaigns timeline view](../assets/shots/campaigns-7.png)
 
-  #### **Single-Step Form**
+*Timeline view.*
 
-  ![alt text](media/campaigns/image-9.png)
+### 8. Creating a New Campaign
 
-* Designed for quick data entry when all information is readily available:  
-* Displays all campaign fields on a single page.  
-* Allows faster input without step navigation.  
-* Use the **toggle option in the form header** to switch to Single-Step mode.  
-* Click **Save** to create the lead.
+**Purpose:** capture and store the information of a new campaign.
 
-### **1.9 Campaign Detailed Information**
+Click **New** on the Campaigns page to open the campaign creation form. The form offers two entry modes, and you can switch between them at any time while filling it in.
 
-* **Purpose:** Provide full visibility into an individual campaign’s information and progress.  
-* Open by clicking a campaign name in the **list** or **Kanban view**.  
-* Displays related activities, performance stats, and history for context.  
-* Update campaign status directly or mark it completed by selecting the final stage in the progress bar.
+#### Multi-Step Form
 
-![alt text](media/campaigns/image-10.png)
+1. **Step 1 – Basic Information:** Campaign Owner, Campaign Name, Status, Start Date, End Date, Campaign Type.
+2. **Step 2 – Financial Details:** Budget Cost, Actual Cost, Expected Revenue, Estimated Response.
+3. **Step 3 – Additional Information:** Description, Audience Size.
+4. Use **Next** and **Previous** to move between the steps, then click **Save** to create the campaign.
+
+![Multi-step campaign creation form](../assets/shots/campaigns-n-multi.png)
+
+*Multi-step campaign creation form.*
+
+#### Single-Step Form
+
+- All campaign fields are presented on one page for quick data entry.
+- Use the toggle in the form header to switch to single-step mode.
+- Click **Save** to create the record.
+
+![Single-step campaign creation form](../assets/shots/campaigns-n-single.png)
+
+*Single-step campaign creation form.*
+
+### 9. Campaign Detailed Information
+
+**Purpose:** work with everything recorded against a single campaign.
+
+- Open the detail view by clicking the campaign name in the list view or Kanban view.
+- The detail view brings together the campaign's related activities, performance statistics and history.
+- The status can be updated directly from this page, and the campaign can be marked as completed by selecting the final stage in the progress bar.
+
+![Campaign detail view](../assets/shots/campaigns-n-detail.png)
+
+*Campaign detail view with activities, performance statistics and history.*

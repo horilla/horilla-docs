@@ -1,102 +1,71 @@
-# **Complete Guide to Review Process – Horilla CRM**
+# Review Process
 
-## **Overview**
+Set up field-level approval workflows that keep matching records out of the list view until an approver has signed off on the required fields.
 
-Review Process defines field-level approval workflows for module records. Records matching the configured criteria are held from the list view until the assigned approver approves the required fields.
+## Overview
 
-## **Navigation**
+A Review Process defines a field-level approval workflow for the records of a module. Records that match the configured criteria are held back from the module's list view until the assigned approver has approved the fields under review.
 
-**Settings → Process Builder → Review Processes**
+Working a record that is already waiting — the jobs list and the field review — is covered in [Review Jobs](/crm/functional/v1.0/myjobs/review-jobs).
 
-![alt text](media/review_process/image-1.png)
+## Navigation
 
+Go to **Settings → Process Builder → Review Processes**.
 
-## **Review Process List**
+![Review Processes list with Title, Module, Execute on, Is Active and edit and delete actions](../assets/shots/guide-review-list.png)
 
-Displays all created review processes with Title, Module, Is Active status, and Edit/Delete actions.
+*Review Processes in Settings.*
 
-## **Create Review Process**
+## Review Process List
+
+The list shows every review process with its **Title**, **Module** and **Is Active** status, along with **Edit** and **Delete** actions. A user who cannot change review processes sees the Is Active switch greyed out with a “Read-only” tooltip instead of working.
+
+## Create Review Process
 
 Click **New** to open the creation form.
 
+![Form for creating a new review process](../assets/shots/review-process-n-single.png)
 
-![alt text](media/review_process/image-2.png)
+*New review process form.*
 
-### **Fields**
+### Fields
 
-**Title** Name of the review process.
+| Field | Description |
+| --- | --- |
+| Title | The name of the review process. |
+| Module | The module the process applies to, for example Lead. |
+| Fields to Review | The fields that require approval, for example Email and Contact Number. |
+| Entry Criteria (optional) | Conditions deciding which records enter the process. Left empty, the process applies to every record in the module. |
+| Notify on Resubmission | Notifies the approver when the record owner resubmits the record. |
+| Notify on Approval | Notifies the record owner when the record is approved. |
+| Notify on Rejection | Notifies the record owner when the record is rejected. |
+| Is Active | Enables or disables the process. |
 
-**Module** The module this process applies to (e.g. Lead).
+## Process Detail View
 
-**Fields to Review** Fields that require approval (e.g. Email, Contact Number).
+- Click the process title to open its detail view.
+- The detail view shows the **Entry Criteria**, the notification settings and the **Fields to Review**, with the review rules listed below them.
+- Available actions: **Add Rule** and **Edit Process**.
 
-**Entry Criteria** *(optional)* Conditions to filter which records enter the process. If empty, the process applies to all records in the module.
+## Review Rules
 
-**Notify on Resubmission** Notifies the approver when the record owner resubmits.
+Rules assign approvers to the records inside a process. A single process can hold several rules. To create one, click **Add Rule** in the detail view.
 
-**Notify on Approval** Notifies the record owner on approval.
+### Fields
 
-**Notify on Rejection** Notifies the record owner on rejection.
+| Field | Description |
+| --- | --- |
+| Approver Type | Choose  **User**  or  **Role** , depending on who should approve. |
+| Condition (optional) | Defines which records the rule covers. Left empty, the rule applies to every record entering the process. Add further conditions with  **+ Add More** . |
 
-**Is Active** Enables or disables the process.
+## Expected Behaviour
 
-## **Process Detail View**
-
-Click the process title to open its detail view. Displays Entry Criteria, notification settings, and Fields to Review. Review rules are listed below.
-
-Available actions: **Add Rule**, **Edit Process**
-
-![alt text](media/review_process/image-3.png)
-
-## **Review Rules**
-
-Rules assign approvers to records within a process. Multiple rules can be added to a single process.
-
-Click **Add Rule** from the detail view.
-
-![alt text](media/review_process/image-4.png)
-
-### **Fields**
-
-Select **Approver Type** and select **User** or **Role** based on the approver type.
-
-Add optional **Condition** which Defines which records this rule applies to,If left empty, the rule applies to all records entering the process. Multiple conditions can be added using **\+ Add More**.
-
-## **Review Jobs**
-
-When a record satisfies the entry criteria of a review process and matches a rule condition, it is added to the assigned approver's review queue.
-
-**Navigation:** Review Jobs → My Review Jobs
-
-Displays Review Process, Record, Status, and Approver.
-
-![alt text](media/review_process/image-5.png)
-
-To review a record, click the action icon to open the Review Job dialog. It shows Record Details and Fields to Review. Click the comment icon next to a field, add an optional comment, then click **Approve** or **Reject**.
-
-![alt text](media/review_process/image-6.png)
-
-## **Approval, Rejection, and Resubmission**
-
-### **Approved**
-
-When all reviewed fields are approved, the record becomes visible in the module's main list view (e.g. Leads list). The record owner is notified if Notify on Approval is enabled.
-
-### **Rejected**
-
-The record does not appear in the list view. The record owner is notified if Notify on Rejection is enabled. The owner can correct the data and resubmit the record for review.
-
-### **Resubmission**
-
-After the owner updates and resubmits the record, it re-enters the review queue with a Pending status. The approver is notified if Notify on Resubmission is enabled.
-
-## **Expected Behavior**
-
-* Users can create review processes and associate them with a module.  
-* Entry criteria control which records enter the process; if no criteria are set, all records are included.  
-* Multiple rules can be configured per process, each with its own conditions and approvers.  
-* Records matching a process appear in the assigned approver's My Review Jobs queue.  
-* Approvers review each configured field individually and approve or reject with an optional comment.  
-* Rejected records remain hidden from the list view until resubmitted and approved.  
-* A record is visible in the list view only after all required fields are approved.  
-* Notifications are sent based on the toggle settings configured in the review process.
+- Users can create review processes and link them to a module.
+- Entry criteria determine which records enter the process; with no criteria, all records are included.
+- A process can have multiple rules, each with its own conditions and approvers.
+- Review rules follow the permissions of the review process: adding a rule needs add, editing needs change and deleting needs delete. On the process detail page the edit and delete buttons show only to users who have the matching permission.
+- Matching records appear in the assigned approver's [Review Jobs](/crm/functional/v1.0/myjobs/review-jobs) queue.
+- Approvers review each configured field separately and approve or reject it, with an optional comment.
+- Rejected records stay hidden from the list view until they are resubmitted and approved.
+- A record appears in the list view only once all required fields are approved.
+- Notifications follow the toggle settings configured on the review process.

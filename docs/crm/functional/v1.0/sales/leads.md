@@ -1,198 +1,168 @@
-# **Leads – Functional Guide**
+# Leads
 
-1. ## **Introduction**
+Capture, track and convert potential customers into opportunities from a single centralised module.
 
-The Leads module in Horilla CRM is designed to simplify and optimize the process of managing potential customers. It provides a structured and efficient way to capture, track, and convert leads into business opportunities.
+## Introduction
 
-With a user-friendly interface and powerful features, the module helps teams organize lead information, monitor progress across different stages, and ensure timely follow-ups. By centralizing lead data and supporting integration with other business tools, it enhances productivity and enables a seamless sales workflow.
+The Leads module helps sales teams capture, track and convert potential customers into opportunities. It centralises lead data, monitors how each lead progresses through the sales stages, and supports timely follow-ups so that no prospect is lost between contact and conversion.
 
-2. ## **Key Features and Functionalities**
+## Key Features and Functionalities
 
-   1. ### **Leads Overview**
+### 1. Leads Overview
 
-**Purpose:** Provide a centralized view of all leads for efficient management.
+**Purpose:** view and manage every lead recorded in the system from one list.
 
-![Leads](media/leads/image-1.png)
+1. Go to **Sales → Leads**. The page opens on the Kanban view. List, the tabular view, is on the view toolbar.
+2. In List view, use the search box and filters to narrow the leads by criteria such as lead name or lead source.
+3. Columns are sortable, and the filters applied to the list can be customised.
+4. Select leads with the row checkboxes to run bulk actions: **Update**, **Export** and **Bulk Delete**.
 
-* Navigate to **Sales → Leads** to access the leads list.  
-* View all leads in a structured tabular format.  
-* Use **search and filters** to quickly locate leads based on criteria such as name or lead source.  
-* Columns are **sortable**, and filters are customizable for better usability.  
-* Perform **bulk actions** by selecting leads using checkboxes:  
-  * Update  
-  * Export  
-  * Bulk Delete
+![Leads list view in Horilla CRM](../assets/shots/leads-1.png)
 
-  2. ### **Kanban View**
+*Leads list view.*
 
-**Purpose:** Offer a visual representation of leads based on their stages.
+### 2. Kanban View
 
-![Leads](media/leads/image-2.png)
+**Purpose:** follow lead progress visually across the sales stages.
 
-* View leads organized into columns representing different stages.  
-* Customize stage categorization through Kanban settings.  
-* Use **drag-and-drop** to move leads between stages.  
-* Easily track progress and pipeline movement.
+- Each column represents a stage of the sales pipeline. Which stages appear, and how leads are categorised into them, is controlled by the Kanban settings.
+- Drag and drop a lead card from one column to another to move the lead to a different stage. A message shows the old and the new value. Every stage is listed, even one with no leads.
+- The converted stage is shown as a read-only **Converted** column with the number of converted leads and a **View Converted Leads** button. Dropping a card on **Converted** opens the conversion screen. Dropping it on **Lost** opens a **Lost Reason Is Required** dialog, and the card moves only after you save a reason.
+- Clicking anywhere on a card, list row or card-view item opens the record. Links, buttons and the card menu keep their own action.
 
-  3. ### **Card View**
+![Leads Kanban view](../assets/shots/leads-2.png)
 
-**Purpose:** Present leads in a compact, easy-to-scan format.
+*Kanban view, with one column per lead stage.*
 
-![Leads](media/leads/image-3.png)
+### 3. Card View
 
-* Switch to Card View from the toolbar.  
-* Each card displays key details:  
-  * Name  
-  * Lead Source  
-  * Stage  
-  * Lead Owner  
-* Supports the same **search and filter** options as List View.
+**Purpose:** scan leads as compact summary cards.
 
-  4. ### **Group By View**
+- Switch to Card View from the view toolbar.
+- Each card shows the key lead details: **Name**, **Lead Source**, **Stage** and **Lead Owner**.
+- The same search and filter options available in List View apply here.
 
-**Purpose:** Organize leads into categorized groups for better analysis.
+![Leads card view](../assets/shots/leads-3.png)
 
-![Leads](media/leads/image-4.png)
+*Card view.*
 
-* Switch to Group By View from the toolbar.  
-* Group leads by fields such as:  
-  * Lead Stage  
-  * Lead Source  
-  * Lead Owner  
-  * Industry  
-* View leads in **collapsible sections** for easier comparison.  
-* Helps identify trends, concentrations, and gaps.
+### 4. Group By View
 
-  5. ### **Chart View**
+**Purpose:** organise leads into collapsible groups for comparison.
 
-**Purpose:** Visualize lead data for insights and reporting.
+- Switch to Group By View from the view toolbar.
+- Group leads by **Lead Stage**, **Lead Source**, **Lead Owner** or **Industry**.
+- Each group can be expanded or collapsed, making it easier to compare sets of leads.
+- Every lead status is listed as a group, even one with no leads.
 
-![Leads](media/leads/image-5.png)
+![Leads grouped view](../assets/shots/leads-4.png)
 
-* Switch to Chart View from the toolbar.  
-* Displays graphical representations of:  
-  * Lead stages  
-  * Lead sources  
-  * Lead ownership  
-* Useful for analyzing pipeline health and trends.
+*Group By view.*
 
-  6. ### **Split View**
+### 5. Chart View
 
-**Purpose:** Improve efficiency by viewing lists and details simultaneously.
+**Purpose:** analyse lead data graphically.
 
-![Leads](media/leads/image-6.png)
+- Switch to Chart View from the view toolbar.
+- Charts summarise leads by stage, by source and by ownership.
 
-* Activate Split View from the toolbar.  
-* Left panel: Lead list  
-* Right panel: Lead details  
-* Clicking a lead instantly loads its details without page navigation.
+![Leads chart view](../assets/shots/leads-5.png)
 
-  7. ### **Timeline View**
+*Chart view.*
 
-**Purpose:** Display leads in chronological order.
+### 6. Split View
 
-![Leads](media/leads/image-7.png)
+**Purpose:** read lead details without leaving the list.
 
-* Switch to Timeline View from the toolbar.  
-* Organizes leads based on:  
-  * Creation date  
-  * Activity date  
-* Helps identify activity trends and peak periods.
+- Activate Split View from the view toolbar.
+- The left panel holds the lead list; the right panel shows the details of the selected lead.
+- Clicking a lead in the left panel loads its details on the right, so you stay on the same page.
 
----
+![Leads split view](../assets/shots/leads-6.png)
 
-8. ### **Creating a New Lead**
+*Split view: list on the left, details on the right.*
 
-**Purpose:** Capture and store new lead information.
+### 7. Timeline View
 
-* Click the **“New”** button on the Leads page to open the lead creation form.  
-* The form supports two modes, which can be switched at any time:
+**Purpose:** see leads in chronological order.
 
-  #### **Multi-Step Form**
+- Switch to Timeline View from the view toolbar.
+- Leads are ordered by creation date or by activity date.
 
-Designed for guided and structured data entry by dividing the form into multiple steps:
+![Leads timeline view](../assets/shots/leads-7.png)
 
-![Leads](media/leads/image-8.png)
+*Timeline view.*
 
-* **Step 1 — Basic Information**  
-  * Lead Owner  
-  * Name  
-  * Email  
-  * Lead Source  
-  * Industry  
-* **Step 2 — Company Details**  
-  * Title  
-  * Contact Number  
-  * Lead Currency  
-* **Step 3 — Location**  
-* **Step 4 — Requirements**  
-* Use **Next** and **Previous** to move between steps.  
-* Click **Save** to create the lead.
+### 8. Creating a New Lead
 
+**Purpose:** capture and store the information of a new lead.
 
-  #### **Single-Step Form**
+Click **New** on the Leads page to open the lead creation form. **Title** is required. The other lead fields can be left blank. The form offers two entry modes, and you can switch between them at any time while filling it in.
 
-Designed for quick data entry when all information is readily available:
+#### Multi-Step Form
 
-![Leads](media/leads/image-9.png)
+1. **Step 1 – Basic Information:** Lead Owner, Name, Email, Lead Source, Industry.
+2. **Step 2 – Company Details:** Title, Contact Number, Lead Currency.
+3. **Step 3 – Location.**
+4. **Step 4 – Requirements.**
+5. Use **Next** and **Previous** to move between the steps, then click **Save** to create the lead.
 
-* Displays all lead fields on a single page.  
-* Allows faster input without step navigation.  
-* Use the **toggle option in the form header** to switch to Single-Step mode.  
-* Click **Save** to create the lead.
+![Multi-step lead creation form](../assets/shots/leads-n-multi.png)
 
-  9. **Lead Detailed Information**
+*Multi-step lead creation form.*
 
-**Purpose:** Provide a complete view and management interface for each lead.
+#### Single-Step Form
 
-![Leads](media/leads/image-10.png)
+- All lead fields are presented on one page for quick data entry.
+- Use the toggle in the form header to switch to single-step mode.
+- Click **Save** to create the lead.
 
-* Open by clicking a lead from any view.  
-* Includes:  
-  * Related lists  
-  * Activities  
-  * Notes  
-  * Attachments  
-  * History  
-* Allows direct lead conversion through the progress bar.
+![Single-step lead creation form](../assets/shots/leads-n-single.png)
 
-  10. ### **Lead Conversion Process**
+*Single-step lead creation form.*
 
-**Purpose:** Convert leads into actionable business entities such as Accounts, Contacts, and Opportunities.
+### 9. Lead Detailed Information
 
-**From the Detail View**
+**Purpose:** work with everything recorded against a single lead.
 
-* Open the **Lead Detail View**.
+- Open the detail view by clicking a lead from any of the views above.
+- The detail view brings together related lists, **Activities**, **Notes and Attachments** and **History**. Notes and files are a stream: write in the box at the top, edit a note in place, and pin an entry. **All**, **Notes** and **Files** filter the stream.
+- Lead conversion, or marking the lead as lost, can be started from the **Closed** pill at the end of the progress bar on this page.
+- A converted lead is read-only. Its **Related Lists** tab still shows, but nothing in it can be changed. It cannot be enrolled in or removed from a cadence, and it cannot be merged as a duplicate.
 
-* Click the **final stage** in the progress bar to initiate the conversion process.
+![Lead detail view](../assets/shots/leads-n-detail.png)
 
-**From the Actions Menu (List / Card / Kanban / Group by views)**
+*Lead detail view with related lists, activities, notes, attachments and history.*
 
-* Click the **Actions** menu.
+### 10. Lead Conversion Process
 
-* Choose **Convert**.
+**Purpose:** turn a qualified lead into an Account, a Contact and an Opportunity.
 
-#### **Conversion Form**
+#### Starting the conversion
 
-![Leads](media/leads/image-11.png)
+- **From the Detail View:** open the lead, then click **Closed**, the last pill in the progress bar. The **Select Closed Stage** dialog asks whether the lead is converted or **Lost**. Choose the conversion to continue with the form below. Choose **Lost** and enter a **Lost reason** to mark the lead as lost. The reasons are a list kept for your company under Settings → Lead → Lost Reasons.
+- **From the Actions menu:** in List, Card, Kanban or Group By view, click **Actions** on the lead and choose **Convert**.
 
-**Choose the entities to create**:
+#### Conversion form
 
-*  **Account**
+1. Choose which records to create: **Account**, **Contact**, **Opportunity**.
+2. Provide the required details: **Account Name**, **Contact First Name** and **Last Name**, and **Opportunity Name**.
+3. Click **Convert** to complete the process.
+4. A window titled **Your lead has been converted** shows the new account, contact and opportunity. Conversion does not start an approval.
 
-* **Contact**
+![Lead conversion form](../assets/shots/leads-n-convert.png)
 
-* **Opportunity**
+*Lead conversion form.*
 
-**Provide the required details:**
+### 11. Current behaviour
 
-* **Account Name**
-
-* **Contact First Name & Last Name**
-
-* **Opportunity Name**
-
-Click **Convert** to complete the process.
-
-### 
-
+- **Edit Details** on the lead checks the form the same way a normal save does. A rejected value is shown under that field, and the record is not saved. The separate Edit action is not shown when Edit Details can edit the record.
+- List views include **Oldest First**. Group By supports the same bulk actions as the list, and **Expand All** opens the groups in view, then continues as you scroll.
+- Long titles are shortened in the header, the breadcrumb and list cells. Field help is an info icon.
+- Yes/no fields in inline edit are a two-segment control. File fields stay on the form.
+- A [Product Tour](/crm/functional/v1.0/mysettings/product-tours) covers the Leads list and the lead detail. A step is skipped when its target is missing, and a table step is skipped on an empty list.
+- Converted leads are listed in the **Converted Lead** view, which opens as a list and has a **Link Records** action. Both **Contact** and **Opportunity** are required to link records. On a contact or opportunity, **Link Leads** opens a similar dialog.
+- The **Email to Record** form requires **Incoming Mail**, **Create As**, **Keywords** and **Owner**. Every address in **Accept Emails From**, which stays optional, must be a valid email address.
+- A condition of an assignment rule needs **Assign To Users** or **Assign To Roles**, whichever its type asks for.
+- An assignment rule leaves out a user who is unavailable. The lead is offered to someone still available in that rule.
+- Create forms can be trimmed by a [form layout](/crm/functional/v1.0/settings/field-management), and extra fields come from custom fields and field requirements for this company.

@@ -1,123 +1,122 @@
-### **Big Deal Alert – Functional Guide**
+# Big Deal Alert
 
-### **Introduction**
+Watch high-value opportunities, set alert thresholds and have the right people notified by mail or in-app notification as soon as the conditions are met.
 
-The Big Deal Alert Module in Horilla CRM is designed to help organizations proactively monitor and manage high-value opportunities. It enables users to configure alert thresholds, receive timely notifications, and take swift action to maximize revenue potential. By providing centralized visibility and detailed insights into critical deals, the module ensures that stakeholders stay informed, improving decision-making and overall sales performance.
+## Introduction
 
-### **Key Features and Functionalities**
+The Big Deal Alert module helps organisations monitor high-value opportunities, set alert thresholds, receive timely notifications and act quickly. Centralised visibility and deal insights help stakeholders make better decisions and improve sales performance.
 
-#### **1.1 Big Deal Alerts Overview**
+## Key Features and Functionalities
 
-![alt text](media/big_deal_alert/image-1.png)
+### 1.1 Big Deal Alerts Overview
 
+![Big Deal Alerts list with Big Deal Over 100k, edit, delete and expand](../assets/shots/guide-big-deal.png)
 
-**Purpose:** Present all Big Deal Alerts in an organized accordion view for simplified monitoring and management.
+*Big Deal Alerts list.*
 
-* Accessible via **Settings → Opportunity → Big Deal Alerts**  
-* Displays all configured Big Deal Alerts in an expandable accordion layout  
-* Each accordion entry shows the alert title with action buttons inline  
-* Clicking an alert title expands the accordion to reveal the full configuration details  
-* Supports quick search and filtering for easy alert identification  
-* Provides **Edit** and **Delete** actions directly on each accordion row  
-* The empty state displays a prompt to create the first Big Deal Alert when none exist
+**Purpose:** list the Big Deal Alerts for the company. The page description is “Get notified automatically when a high-value opportunity is created.”
 
-#### **1.2 Configuring Big Deal Alerts**
+- Location: **Settings → Opportunity → Big Deal Alerts**.
+- Each alert is a row with its title, edit, delete and an expand control.
+- Clicking a title expands the row to reveal the full configuration.
+- Quick search and filtering help locate an alert.
+- Each row provides **Edit** and **Delete** actions.
+- When no alerts exist, an empty state prompts the user to create the first one.
 
-**Purpose:** Enable users to create and manage alerts for high-value opportunities efficiently.
+### 1.2 Configuring Big Deal Alerts
 
-![alt text](media/big_deal_alert/image-2.png)
+![Big Deal Alert creation form](../assets/shots/big-deal-alert-n-single.png)
 
-* Click the **New** button in the top navigation bar to open the creation form  
-* The form is built on the automation framework and pre-linked to the Opportunity module automatically
+*Big Deal Alert creation form.*
 
-**Form Fields:**
+**Purpose:** let users create and manage alerts for high-value opportunities.
 
-* **Title** — Full-width text field for naming the alert *(required, must be unique across the system)*  
-* **Trigger** — Dropdown to define when the alert fires:  
-  * On Create  
-  * On Update  
-  * On Create or Update  
-  * On Delete  
-  * Scheduled  
-* **Delivery Channel** — Dropdown to control how the notification is delivered:  
-  * Send as Mail  
-  * Send as Notification  
-  * Send as Mail and Notification  
-* **Mail Template** — Dropdown to select the email body template *(visible when delivery channel includes mail)*  
-* **Outgoing Mail Server** — Dropdown to select the mail server used for sending *(visible when delivery channel includes mail)*  
-* **Notification Template** — Dropdown to select the in-app notification template *(visible when delivery channel includes notification)*  
-* **Mail to / Notify to** — Text field for specifying recipients; supports:  
-  * Direct email addresses  
-  * **self** (the user who triggered the action)  
-  * Dynamic field references  
-  * Multiple values can be entered as comma-separated entries  
-* **Also Send to** — Multi-select field to add additional users who will receive the notification as CC recipients
+- Click **New** in the top navigation bar to open the creation form.
+- The form uses the automation framework and is linked automatically to the Opportunity module.
 
-**Conditions Section:**
+#### Form Fields
 
-* Dynamic rows where each condition defines when the alert should fire based on Opportunity field values
+| Field | Description |
+| --- | --- |
+| Title | Full-width text field holding the alert name. Required, and must be unique across the system. |
+| Trigger | Dropdown defining when the alert fires:  **On Create** ,  **On Update** ,  **On Create or Update** ,  **On Delete** ,  **Scheduled** . |
+| Delivery Channel | Dropdown controlling delivery:  **Send as Mail** ,  **Send as Notification** ,  **Send as Mail and Notification** . |
+| Mail Template | Dropdown selecting the email body. Shown when the delivery channel includes mail. |
+| Outgoing Mail Server | Dropdown selecting the sending mail server. Shown when the delivery channel includes mail. |
+| Notification Template | Dropdown selecting the in-app notification. Shown when the delivery channel includes notification. |
+| Mail to / Notify to | Text field for recipients. Accepts direct email addresses, the keyword  `self`  (the user who triggered the action), dynamic field references, and multiple comma-separated entries. |
+| Also Send to | Multi-select for extra users, who receive the notification as CC recipients. |
 
-Each condition row includes:
+#### Conditions
 
-* **Field** — The Opportunity field to evaluate *(e.g., Amount, Probability)*  
-* **Operator** — The comparison to apply *(equal, not equal, greater than, less than, greater than or equal, less than or equal, contains)*  
-* **Value** — The threshold value to compare against  
-* **Logical Operator** — AND or OR to chain multiple conditions together  
-* Multiple conditions can be added to the same alert for precise trigger control
+Conditions are dynamic rows, each defining when the alert fires based on Opportunity field values. Each row contains:
 
-**Scheduled Trigger Fields** *(visible only when Trigger is set to Scheduled)*:
+| Element | Description |
+| --- | --- |
+| Field | The Opportunity field to evaluate, such as Amount or Probability. |
+| Operator | The comparison: equal, not equal, greater than, less than, greater than or equal, less than or equal, or contains. |
+| Value | The threshold to compare against. |
+| Logical Operator | **AND**  or  **OR** , used to chain conditions together. |
 
-* **Target Date Field** — The date or datetime field on the Opportunity to base the schedule on  
-* **Adjust By** — The numeric offset amount  
-* **Timing** — Whether the alert fires before or after the target date  
-* **Offset Unit** — Days, weeks, or months  
-* **Run Time** — Optional specific time of day to fire the alert
+Multiple conditions can be added for more precise control.
 
+#### Scheduled Trigger Fields
 
-#### **1.3 Alert Expanded View**
+These fields appear only when **Trigger** is set to **Scheduled**.
 
-**Purpose:** Provide comprehensive visibility into individual alert settings directly within the list.
+| Field | Description |
+| --- | --- |
+| Target Date Field | The date or datetime Opportunity field the schedule is based on. |
+| Adjust By | Numeric offset. |
+| Timing | Whether to fire before or after the target date. |
+| Offset Unit | Days, weeks or months. |
+| Run Time | Optional time of day at which to fire. |
 
-![alt text](media/big_deal_alert/image-3.png)
+### 1.3 Alert Expanded View
 
-* Click any alert title in the accordion list to expand its details inline  
-* The expanded view displays a two-column grid layout with the following information:  
-  * Amount conditions are labeled as **Trigger Amount**  
-  * **Mail Template** name linked to the alert  
-  * **Trigger type** *(e.g., On Create, On Update)*  
-  * **Mail to / Notify to** recipients as configured  
-  * **Sender email address** from the configured mail server  
-  * **Delivery Channel** *(Mail, Notification, or Both)*
+![Big Deal Over 100k expanded, showing Trigger Amount Greater Than 100000, Notify Emails, Trigger On Create, and Delivery Channel Send as Notification](../assets/shots/guide-big-deal-expanded.png)
 
-#### **1.4 Notifications and Delivery**
+*The expanded Big Deal Over 100k alert.*
 
-**Purpose:** Ensure timely and automated communication for high-value deals.
+**Purpose:** show the full alert settings inline within the list.
 
-* Active alerts continuously monitor Opportunities and send notifications automatically when conditions are met
+Click the alert title to expand it. **Big Deal Over 100k** opens a two-column grid:
 
-**Delivery Channels:**
+- **Trigger Amount** — Greater Than 100000
+- **Notify Emails** — instance.owner.email
+- **Trigger** — On Create
+- **Delivery Channel** — Send as Notification
 
-* **Mail** — Sends an email using the selected mail template through the configured outgoing mail server  
-* **Notification** — Delivers an in-app notification using the selected notification template  
-* **Both** — Sends email and in-app notification simultaneously  
-* Recipients are resolved dynamically at the time the alert fires based on the **Mail to / Notify to** field  
-* Additional CC recipients configured in **Also Send to** receive the notification alongside the primary recipients  
-* Scheduled alerts fire based on a date field on the Opportunity record with a configurable offset and optional run time
+A mail alert also shows **Mail Template** and **Sender Email**. **Notify CC Emails** appears when extra recipients are selected.
 
+### 1.4 Notifications and Delivery
 
-#### **1.5 Edit and Delete Functionality**
+**Purpose:** ensure timely, automated communication about high-value deals.
 
-**Purpose:** Maintain accurate and up-to-date Big Deal Alerts for effective monitoring.
+Active alerts monitor Opportunities continuously and send notifications automatically once their conditions are met.
 
-![alt text](media/big_deal_alert/image-4.png)
+#### Delivery Channels
 
-* **Edit**   
-  * Click the edit icon on any accordion row to open the update form in a modal  
-  * All alert parameters including title, trigger, conditions, delivery channel, templates, and recipients can be modified  
-  * Changes are reflected immediately in the accordion list  
-* **Delete**   
-  * Click the delete icon on any accordion row to open a confirmation prompt before permanent removal  
-  * The confirmation step prevents accidental deletion  
-  * Once deleted, the alert is removed from the list and all associated notification activity stops
+- **Mail** – sends an email using the selected mail template through the configured outgoing server.
+- **Notification** – sends an in-app notification using the selected notification template.
+- **Both** – sends the email and the in-app notification together.
 
+- Recipients are resolved when the alert fires, based on **Mail to / Notify to**.
+- Users listed in **Also Send to** receive CC copies.
+- Scheduled alerts fire from a date field on the Opportunity, with a configurable offset and an optional run time.
 
+### 1.5 Edit and Delete Functionality
+
+**Purpose:** keep alerts accurate and current.
+
+#### Edit
+
+- Click the edit icon on an accordion row to open the update form in a modal.
+- Title, trigger, conditions, delivery channel, templates and recipients can all be changed.
+- Changes appear in the list immediately.
+
+#### Delete
+
+- Click the delete icon on an accordion row to open a confirmation prompt before permanent removal.
+- The confirmation step guards against accidental deletion.
+- Once deleted, the alert is removed and all of its notification activity stops.

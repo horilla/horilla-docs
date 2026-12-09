@@ -1,184 +1,145 @@
-# **Contacts – Functional Guide**
+# Contacts
 
-## **Introduction**
+Keep the individual people behind your customers and prospects in one repository, linked to leads and opportunities.
 
-The **Horilla CRM Contacts Module** serves as a central repository for managing individual contact information. It enables businesses to capture, organize, and maintain complete records of customers, prospects, and related individuals. With structured forms and detailed views, the module ensures all relevant information such as personal details, addresses, and additional notes are easily accessible. By integrating with other CRM modules such as **Leads** and **Opportunities**, the Contacts Module enhances customer relationship management, supports communication tracking, and helps build stronger client interactions.
+## Introduction
 
-## **Key Features and Functionalities**
+The Contacts module is the central repository for individual contact records: customers, prospects and the other people connected to your business. Contacts are integrated with the Leads and Opportunities modules.
 
-### **2.1 Contacts Overview**
+## Key Features and Functionalities
 
-* **Purpose:** Display all contacts in a centralized list view for quick access and management.  
-* Navigate to the **“People”** section in the sidebar and select **“Contacts.”**  
-* Includes search, sorting, and filtering to find contacts by name, job title, or email.  
-* Bulk management is supported via checkboxes, with actions such as Update, Export, and Delete.  
+### 2.1 Contacts Overview
 
-  ![alt text](media/contacts/image-1.png)
+**Purpose:** show every contact in one centralised list view.
 
-### **2.2 Kanban View**
+- Go to **People → Contacts**.
+- Search, sort and filter the list by criteria such as name, job title or email.
+- Use the row checkboxes for bulk management: **Update**, **Export** and **Delete**.
 
-* **Purpose:** Visualize and group contacts based on their source.
+![Contacts list view in Horilla CRM](../assets/shots/contacts-1.png)
 
-  ![alt text](media/contacts/image-2.png)
+*Contacts list view.*
 
-* Categorization can be adjusted using **Kanban settings**.  
-* Contacts are automatically grouped by **Contact Source** (e.g., Web, Referral, Social Media, Event, etc.).  
-* Switch to **Kanban View** using the view toggle on the Contacts page.  
-* Cards display essential details such as **Name, Job Title, Email, and Phone**.  
-* Drag-and-drop functionality allows repositioning or reassigning contacts to different sources.  
-* Helps in identifying which sources contribute the most valuable contacts.
+### 2.2 Kanban View
 
+**Purpose:** visualise contacts and group them by source.
 
-### **2.3 Card View**
+![Contacts Kanban view grouped by contact source](../assets/shots/contacts-2.png)
 
-* Purpose: Present contacts in a compact, easy-to-scan format  
+*Kanban view grouped by contact source.*
 
-  ![alt text](media/contacts/image-3.png)  
+- Switch to this view with the view toggle on the Contacts page.
+- Contacts are grouped automatically by **Contact Source** — for example Web, Referral, Social Media or Event. The categorisation can be adjusted through the Kanban settings.
+- Each card shows **Name**, **Job Title**, **Email** and **Phone**.
+- Drag and drop cards to reposition them or to reassign the source.
+- The view makes it easier to see which contact sources are the most valuable.
 
-* Switch to Card View from the toolbar  
-* Each card displays:  
-  * Name  
-  * Job Title  
-  * Email  
-  * Phone  
-  * Birth Date  
-* Supports the same search and filter options as List View
+### 2.3 Card View
 
-### **2.4 Group By View**
+**Purpose:** present contacts in a compact format that is easy to scan.
 
-* Purpose: Organize contacts into categorized groups for better analysis  
+![Contacts card view](../assets/shots/contacts-3.png)
 
-  ![alt text](media/contacts/image-4.png)  
+*Card view.*
 
-* Switch to Group By View from the toolbar  
-* Group contacts by:  
-  * Contact Source  
-  * Job Title  
-  * Language  
-* View contacts in collapsible sections for easier comparison  
-* Helps identify trends and concentrations across contact sources
+- Switch to Card View from the toolbar.
+- Each card shows **Name**, **Job Title**, **Email**, **Phone** and **Birth Date**.
+- The same search and filters as List View are supported.
 
-### **2.5 Chart View**
+### 2.4 Group By View
 
-* Purpose: Visualize contact data for insights and reporting  
+**Purpose:** organise contacts into groups for analysis.
 
-  ![alt text](media/contacts/image-5.png) 
-  
-* Switch to Chart View from the toolbar  
-* Displays graphical representations of:  
-  * Contact source distribution  
-  * Contact ownership  
-* Useful for analyzing contact origins and identifying sourcing gaps
+![Contacts grouped by contact source](../assets/shots/contacts-group.png)
 
-### **2.6 Split View**
+*Group By view.*
 
-* Purpose: Improve efficiency by viewing contact list and details simultaneously  
+- Switch to Group By View from the toolbar.
+- Group contacts by **Contact Source**, **Job Title** or **Language**.
+- Sections are collapsible, which makes comparison easier.
+- Helps identify trends and concentrations by source.
 
-  ![alt text](media/contacts/image-6.png) 
- 
+### 2.5 Chart View
 
-* Activate Split View from the toolbar  
-* Layout:  
-  * Left panel: Contact list (Name, Email)  
-  * Right panel: Contact details  
-* Clicking a contact loads details instantly without page navigation
+**Purpose:** provide graphical insights and reporting.
 
-### **2.7 Timeline View**
+![Contacts chart grouped by contact source](../assets/shots/contacts-chart.png)
 
-* Purpose: Display contacts in chronological order for activity tracking  
+*Chart view.*
 
- ![alt text](media/contacts/image-7.png) 
+- Switch to Chart View from the toolbar.
+- Charts cover contact source distribution and contact ownership.
+- Useful for analysing where contacts originate and where sourcing gaps lie.
 
-* Switch to Timeline View from the toolbar  
-* Organizes contacts based on:  
-  * Creation date  
-  * Last updated date  
-* Group rows by Contact Source  
-* Columns displayed:  
-  * Name  
-  * Last Name  
-  * Job Title  
-  * Email  
-  * Contact Source  
-* Helps identify activity trends and high acquisition periods
+### 2.6 Split View
 
-### **2.8 Creating a New Contacts**
+**Purpose:** see the list and the details of a contact at the same time.
 
-* **Purpose:** Enable the addition of new contacts with structured step-by-step forms.  
-* Click **“New”** on the Contacts page to open a multi-step creation wizard.  
-* The form supports two modes:  
-  * Multi-Step Form  
-  * Single-Step Form  
-* Users can switch between modes at any time
+![Contacts split view with list and details side by side](../assets/shots/contacts-split.png)
 
+*Split view: list on the left, details on the right.*
 
-  ### **Multi-Step Form**
+- Activate Split View from the toolbar.
+- The left panel lists contacts with **Name** and **Email**; the right panel shows the contact's details.
+- Selecting a contact loads its details without navigating away from the page.
 
-* Purpose: Guided and structured data entry across multiple steps 
+### 2.7 Timeline View
 
- ![alt text](media/contacts/image-8.png) 
+**Purpose:** display contacts chronologically for activity tracking.
 
-**Step 1 – Contact Information**
+![Contacts timeline grouped by contact source](../assets/shots/contacts-timeline.png)
 
-* Contact Owner  
-* Job Title  
-* First Name / Last Name  
-* Phone Numbers  
-* Email  
-* Assistant Details  
-* Parent Contact  
-* Contact Source  
-* Currency
+*Timeline view.*
 
-**Step 2 – Address Information**
+- Switch to Timeline View from the toolbar.
+- Contacts are organised by creation date and last updated date.
+- Rows are grouped by **Contact Source**.
+- The columns shown are **Name**, **Last Name**, **Job Title**, **Email** and **Contact Source**.
+- Helps identify activity trends and periods of high acquisition.
 
-* City  
-* State  
-* Country  
-* Postal Code (Zip)
+### 2.8 Creating a New Contact
 
-**Step 3 – Additional Information**
+**Purpose:** add contacts through structured forms.
 
-* Language  
-* Descriptive Notes
+Click **New** on the Contacts page to open the creation wizard. Two modes are available — Multi-Step Form and Single-Step Form — and you can switch between them at any time. A **Birth Date** in the future is rejected with "Birth date cannot be in the future." **Contact Score** is worked out from the scoring rules, so it is not on the forms and cannot be edited on the detail page, where it is still shown.
 
-**Navigation**
+#### Multi-Step Form
 
-* Use **Next** and **Previous** to move between steps  
-* Click **Save** to create the contact record
+**Purpose:** guided, structured entry spread across steps.
 
+![Multi-step contact creation form](../assets/shots/contacts-n-multi.png)
 
-  ### **Single-Step Form**
+*Multi-step contact creation form.*
 
-* Purpose: Quick data entry when all information is available  
+1. **Step 1 – Contact Information:** Contact Owner, Job Title, First Name / Last Name, Phone Numbers, Email, Assistant Details, Parent Contact, Contact Source, Currency.
+2. **Step 2 – Address Information:** City, State, Country, Postal Code (Zip).
+3. **Step 3 – Additional Information:** Language, Descriptive Notes.
+4. Move between the steps with **Next** and **Previous**, then click **Save** to create the record.
 
- ![alt text](media/contacts/image-9.png) 
+#### Single-Step Form
 
+**Purpose:** quick entry when all the information is already available.
 
-**Features**
+![Single-step contact creation form](../assets/shots/contacts-n-single.png)
 
-* Displays all contact fields on a single page  
-* No step-by-step navigation required  
-* Faster data entry
+*Single-step contact creation form.*
 
-**Usage**
+- All fields appear on one page, with no step navigation, which makes entry faster.
+- The fields are the same as those in the three steps above: Contact Information, Address Information and Additional Information.
 
-* Use the toggle option in the form header to switch to Single-Step mode  
-* Click **Save** to create the contact record  
-*   
-* **Step 1 – Contact Information:** Enter owner, job title, first/last name, phone numbers, email, assistant details, parent contact, source, and currency.  
-* **Step 2 – Address Information:** Enter city, state, country, and postal code (Zip).  
-* **Step 3 – Additional Information:** Choose language and add descriptive notes if required.  
-* Navigate using **Next** / **Previous.**  
-* Click **Save** to create the contact record.
+1. Use the toggle in the form header to switch to Single-Step mode.
+2. Click **Save** to create the record.
 
-### **2.9 Contacts Detailed Information**
+### 2.9 Contacts Detailed Information
 
-* **Purpose:** Provide a complete and editable view of contact details.  
-* Open a contact by clicking their name in the Contacts list.  
-* Displays personal details (job title, phone, email, birth date, assistant, etc.) and address information.  
-* Tabs available for **Details, Activity, Related Lists, and History.**  
-* Fields can be updated directly from the detailed view using inline edit icons.  
-* Allows full visibility into interactions and relationship history with the individual
+**Purpose:** give a complete, editable view of a contact.
 
- ![alt text](media/contacts/image-10.png) 
+- Open a contact by clicking its name in the list.
+- The view shows personal details — job title, phone, email, birth date and assistant — together with the address.
+- Information is organised into the **Details**, **Activity**, **Related Lists** and **History** tabs.
+- Fields can be edited inline using the edit icons.
+- Gives visibility into interactions and the relationship history.
+
+![Contact detail view with the Details tab](../assets/shots/contacts-detail.png)
+
+*Contact detail view.*

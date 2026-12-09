@@ -1,149 +1,85 @@
-# **Google Calendar Integration — Functional Guide**
+# Google Calendar Integration
 
-1. ## **Introduction**
+Keep your CRM activities and unavailability blocks in step with your Google Calendar in near real time.
 
-   Horilla CRM's Google Calendar Integration enables seamless synchronization of CRM Activities and Unavailability blocks with a user’s Google Calendar in real time. This integration uses **OAuth 2.0 authentication** and **Google push notifications** to ensure fast, secure, and reliable data sync.
+## Introduction
 
-2. ## **Admin: Enable the Integration**
+The Google Calendar integration synchronises CRM Activities and Unavailability blocks with a user's Google Calendar in near real time. It authenticates through OAuth 2.0 and relies on Google push notifications, which makes the connection both secure and responsive.
 
-   **Steps:**  
-1. Navigate to **Settings → Integrations → Google Integration**  
+## Google Calendar Integration
 
-  ![alt text](media/google_calendar/image-1.png)
+Company setup is covered in [Google Calendar Sync](/crm/functional/v1.0/settings/google-calendar-sync).
 
-2. Toggle **Enable Google Calendar Integration** to **On** 
- 
-   ![alt text](media/google_calendar/image-2.png)  
-   
+## Meeting Accounts
 
-   ### **Important Note:**
+Go to **My Settings → Meeting**. The page title is **Meeting Accounts**. The description is “Manage the meeting accounts connected to your profile.” This page is shown when an administrator has enabled meeting integration for the company.
 
-* Disabling this setting will immediately revoke all user connections across the organization.
+![Meeting Accounts with Zoom, Google Meet and Microsoft Teams](../assets/shots/guide-meeting-accounts.png)
 
-3. ## **Google Cloud Console Setup (One-Time per User)**
+*Meeting Accounts. Google Meet asks for a connected Google Calendar.*
 
-   ### **Steps:**
+| Account | On this page |
+| --- | --- |
+| Zoom | **How to set up Zoom OAuth**  opens the setup notes.  **Client ID**  placeholder: your_client_id.  **Client Secret**  placeholder: your_client_secret.  **Save Credentials**  stores them. |
+| Google Meet | The card reads  “Google Meet requires Google Calendar to be connected first.” **Connect Google Calendar**  opens My Settings → Google Calendar, covered below. |
+| Microsoft Teams | **How to set up Microsoft Teams OAuth**  opens the setup notes.  **Client ID**  placeholder: Application (client) ID.  **Client Secret**  placeholder: Secret Value.  **Tenant ID**  opens as common.  **Save Credentials**  stores them. |
 
-1. Open **Google Cloud Console**  
+## Google Cloud Console Setup
 
-![alt text](media/google_calendar/image-3.png)
-     
-2. Create or select a project — Click the project dropdown at the top → "New Project" (or choose an existing one).  
+On **My Settings → Google Calendar**, open **How to configure Google Cloud Console**. The panel lists the one-time setup in Google Cloud and the redirect URI to register.
 
-  ![alt text](media/google_calendar/image-4.png) 
+![How to configure Google Cloud Console, with the Calendar API, Tasks API, OAuth consent screen, and the Horilla redirect URI](../assets/shots/guide-gcal-cloud.png)
 
-3. Enable the required APIs — Navigate to "APIs & Services" → "Library". Search for and enable:  
-   1. Google Calendar API  
-   2. Tasks API
+*How to configure Google Cloud Console.*
 
-   ![alt text](media/google_calendar/image-5.png)
+1. Open [console.cloud.google.com](https://console.cloud.google.com) and sign in.
+2. Create a project from the project dropdown, or select an existing one.
+3. In **APIs & Services → Library**, enable **Google Calendar API** and **Tasks API**.
+4. On the **OAuth consent screen**, choose **External**, or **Internal** for Google Workspace. Enter the app name, support email and developer contact, then save.
+5. In **Credentials**, choose **+ Create Credentials → OAuth client ID**. Set the application type to **Web application**. Under **Authorized redirect URIs**, add the URI shown in Horilla. It ends in `/calendar/google-calendar/callback/`.
+6. Download the `client_secret_*.json` file and upload it in the field above the panel.
 
-4. Configure the OAuth consent screen   
-   1. Go to "APIs & Services" → "OAuth consent screen". 
+## User: Connect Google Calendar
 
-   ![alt text](media/google_calendar/image-6.png)
+Open **My Settings → Google Calendar**. The page title is **Google Calendar**. The description is “Connect your Google account to sync your calendar and meetings.”
 
-   2. Choose "External" (or "Internal" for Google Workspace), fill in App name, support email, and developer contact. Save.
+### Upload credentials
 
-   ![alt text](media/google_calendar/image-7.png)
+The **OAuth Credentials** section is shown until a credentials file is saved. Choose the **Google OAuth JSON file**, check that **Redirect URI** matches the URI registered in Google Cloud, then click **Save Credentials**.
 
-5. Create OAuth 2.0 credentials —   
-   1. Go to "APIs & Services" → "Credentials" → "+ Create Credentials" → "OAuth client ID". 
+![OAuth Credentials with Google OAuth JSON file, Redirect URI and Save Credentials](../assets/shots/guide-gcal-upload.png)
 
-   ![alt text](media/google_calendar/image-8.png)
+*Uploading the Google OAuth JSON file.*
 
-   2. Select Application type: Web application. Under "Authorized redirect URIs".
+### Authorize
 
-   ![alt text](media/google_calendar/image-9.png)
+After the credentials are saved, the page shows **Connect Google Account**. Completing the Google consent for Calendar, Tasks and email returns to Horilla, and the page shows the connected email address.
 
-   3. Configure Redirect URI:Add the callback URL from Horilla eg:https://yourdomain.com/calendar/google-calendar/callback/
+### Sync direction
 
-   ![alt text](media/google_calendar/image-10.png)
+Sync direction appears after the account is connected.
 
-      
+- **One-way: Horilla CRM → Google** — Horilla CRM activities are pushed to Google Calendar. Changes made in Google are ignored.
+- **Two-way: Horilla CRM ↔ Google** — changes sync in both directions.
 
-   ### **Final Steps:**
+### What gets synced
 
-* Download the generated `client_secret_*.json` file  
-  
-  ![alt text](media/google_calendar/image-11.png)
+- An Activity of type **Task** becomes a Google Task in the default list.
+- An Activity of type **Event** or **Meeting** becomes a Google Calendar event.
+- An **Unavailability** block becomes a Google Calendar event.
+- With two-way sync, items created, updated or deleted in Google Calendar are synced back to Horilla. Events that Horilla itself created, and Google system events such as birthdays, are excluded.
 
-4. ## **User: Connect Google Calendar**
+### Real-time push notifications
 
-   **Path:** My Settings → Google Calendar
+With two-way sync, the connection page shows the webhook status. **Register Webhook** is available when the site is opened over HTTPS. On HTTP or localhost the status says the app must be opened over HTTPS.
 
-   ### **Step 1 — Upload Credentials**
+## Disconnect
 
-   ![alt text](media/google_calendar/image-12.png)  
+After the account is connected, **Disconnect** is on the same **My Settings → Google Calendar** page, beside the webhook button. Disconnecting stops the push notification channel, clears the OAuth tokens and resets the sync state. The uploaded credentials file is kept so reconnecting is quicker.
 
-1. Navigate to **My Settings → Google Calendar**  
-2. Upload the `client_secret_*.json` file  
-3. Ensure the Redirect URI matches the one configured in Google Cloud  
-4. Click **Save Credentials**
+## Additional Recommendations
 
-   ### **Step 2 — Authorize**
-
-   ![alt text](media/google_calendar/image-13.png)
-
-1. Click **Connect Google Account**  
-2. Complete Google OAuth consent  
-3. Grant permissions:  
-   * Calendar  
-   * Tasks  
-   * Email  
-4. After successful authentication, you will be redirected back  
-5. A confirmation message will display the connected email
-
-   ### **Step 3 — Set Sync Direction**
-
-   ![alt text](media/google_calendar/image-14.png)
-
-   Choose one sync mode:  
-* **One-way: App → Google Calendar**  
-   Horilla pushes data to Google Calendar only. Changes made in Google Calendar will not reflect back in Horilla.  
-* **Two-way: App ↔ Google Calendar (default)**  
-   Data syncs in both directions. Changes made in either Horilla or Google Calendar will automatically update in the other system.
-
-
-  ### **What Gets Synced**
-
-* **Activity — Task** → Google Tasks (default list)  
-* **Activity — Event / Meeting** → Google Calendar event  
-* **Unavailability block** → Google Calendar event  
-* In two-way sync:  
-  * Google Calendar changes (new, update, delete) sync back to Horilla  
-  * Excludes Horilla-created events and Google system events (like birthdays)
-
-  ### **Real-Time Push Notifications**
-
-* Enabled automatically with HTTPS  
-* Sync happens within seconds  
-* **Watch Active** shows webhook is working  
-* Auto-renews on page load and after notifications  
-* Can manually click **Register Webhook**  
-* Not supported on HTTP or localhost (use HTTPS or tunnel)
-
-
-5. ## **Disconnect**
-
-   ### **Steps:**
-
-1. Go to **My Settings → Google Calendar**  
-2. Click **Disconnect** 
-
-   ![alt text](media/google_calendar/image-15.png)
-
-   ### **Result:**
-
-* Stops push notification channel  
-* Clears OAuth tokens  
-* Resets sync state  
-* Keeps uploaded credentials file for quick reconnection
-
-## **Additional Recommendations**
-
-* Use two-way sync only when needed; for better control and to avoid unintended overwrites, one-way sync is often safer.  
-* Avoid manually creating duplicate events in both systems—let the integration handle synchronization to maintain consistency.  
-* Keep the `client_secret_*.json` file secure and do not share it; regenerate credentials if there is any risk of exposure.  
-* Always use HTTPS in production and check the “Watch Active” status regularly to ensure real-time sync is functioning properly.
-
+- Use two-way sync only where it is genuinely needed; one-way sync gives more control and avoids unintended overwrites.
+- Do not create the same event manually in both systems — let the integration do the syncing.
+- Keep the `client_secret_*.json` file private, and regenerate the credentials if it may have been exposed.
+- Use HTTPS in production and check the webhook status on the Google Calendar page.

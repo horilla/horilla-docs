@@ -1,160 +1,131 @@
-# **Horilla CRM User Management – Functional Guide**
+# Users
 
-## **Introduction**
+Administer system users, monitor access and maintain security standards from one centralised module.
 
-The User Management Module in Horilla CRM is designed to streamline the administration of system users within an organization. It provides a centralized interface to manage user accounts, monitor access, and maintain security standards.
+## Introduction
 
-With the latest enhancements, the module now includes multiple data visualization options such as **List View, Kanban View, and Group By View**, enabling users to interact with data more efficiently based on their workflow needs.
+The User Management module gives administrators a central place to manage system users, keep an eye on access and uphold security standards. It offers three ways of looking at the same user records: List View, Kanban View and Group By View.
 
-##  **Key Features and Functionalities**
+## Key Features and Functionalities
 
-### **Users Overview** 
+### 1. Users Overview
 
-**Purpose:** Provide a centralized dashboard to view and manage all users.
+**Purpose:** a central dashboard for viewing and managing every user.
 
-**Navigation:** Settings → Users
+**Navigation:** **Settings → Users**.
 
-**Features:**
+- Shows **Name**, **Email**, **Role**, **Contact Number**, **Country** and **State/Province**.
+- A search bar narrows the list quickly.
+- Multi-select checkboxes allow bulk selection.
+- Each user row carries its own actions: **Edit** and **Delete**.
 
-* Displays user details such as Name, Email, Role, Contact Number, Country, and State/Province  
-* Search bar for quick filtering  
-* Bulk selection with multi-select checkboxes  
-* Action options (Edit, Delete) for each user
+![Users list showing name, email, role and contact columns](../assets/shots/users-1.png)
 
-![alt text](media/users/image-1.png)
+*Users overview.*
 
-### **User Creation Workflow**
+### 2. User Creation Workflow
 
-**Purpose:** Enable smooth onboarding of new users through a guided setup.
+**Purpose:** guided onboarding of new users.
 
-* New users are added via the **“New” button** on the Users page.
+1. Click **New** on the Users page.
+2. Work through the multi-step wizard, which covers personal, address, work and localization details.
+3. Use the navigation controls to move between steps; validation checks the accuracy of the data entered.
+4. Click **Save** at the end to create and activate the account.
 
-* A **multi-step wizard** streamlines the process, covering **personal, address, work, and localization details**.
+![Multi-step new user creation wizard](../assets/shots/users-n-multi.png)
 
-* Navigation controls allow moving between steps, and validation ensures data accuracy.
+*User creation wizard.*
 
-* On completion, clicking **Save** creates and activates the user account.  
-    
-![alt text](media/users/image-2.png)
+### 3. View Modes
 
-### **View Modes** 
+The module supports three views, switched with the **View Selector** icon in the top-right corner of the Users page:
 
-The User Management module now supports multiple view modes for better data visualization and usability.
+- **List View** (default)
+- **Kanban View**
+- **Group By View**
 
-#### **Available Views:**
+![View selector offering list, Kanban and group by views](../assets/shots/users-view-modes.png)
 
-* **List View (Default)**  
-* **Kanban View**  
-* **Group By View**
+*Switching view modes.*
 
-Users can switch between views using the **View Selector icon** available in the top-right corner of the Users page.
+### 4. List View (default)
 
-![alt text](media/users/image-3.png)
+**Purpose:** present users in a structured table.
 
-### **List View (Default)**
+- This is the view shown when the Users module is opened.
+- Users appear in rows and columns, which can be sorted and scanned quickly.
+- Action buttons are available on each record.
 
-**Purpose:**  
- Display users in a structured tabular format.
+### 5. Kanban View
 
-**Features:**
+**Purpose:** a visual, card-based representation of users.
 
-* Default view when opening the Users module  
-* Displays users in rows and columns  
-* Supports sorting and quick scanning  
-* Includes action buttons for each record
+- Users appear as cards grouped by a chosen field, such as Role or Department.
+- Each card shows the **Name**, **Role** and contact information.
+- Drag-and-drop interaction is supported where enabled.
 
-### **Kanban View**
+![Kanban view of users grouped into columns](../assets/shots/users-kanban.png)
 
-**Purpose:**  
- Provide a visual, card-based representation of users.
+*Kanban view.*
 
-![alt text](media/users/image-4.png)
+### 6. Kanban Settings
 
-**Features:**
+**Purpose:** control how the Kanban view groups data.
 
-* Users are displayed as cards  
-* Cards grouped by a selected field (e.g., Role, Department)  
-* Each card shows key details:  
-  * Name  
-  * Role  
-  * Contact info  
-* Supports drag-and-drop interaction (if enabled)
+- **Access:** click the Settings icon in the view toolbar and choose **Kanban Settings**.
+- **Configuration:** select the field to group by, for example Role or Department.
 
-### **Kanban Settings**
+![Kanban settings dialog for choosing the grouping field](../assets/shots/users-kanban-settings.png)
 
-![alt text](media/users/image-5.png)
+*Kanban settings.*
 
-**Purpose:**  
- Customize how data is grouped in Kanban View.
+### 7. Group By View
 
-**Access:**
+**Purpose:** organise users into expandable grouped sections.
 
-* Click the **Settings icon** in the view toolbar  
-* Select **Kanban Settings**
+- Users are grouped by the selected criteria.
+- Each group can be expanded or collapsed.
+- Each group shows how many users it contains.
+- Within a group the records keep their structured list format.
 
-**Configuration:**
+![Group by view with collapsible user groups](../assets/shots/users-group.png)
 
-* Select the field used for grouping (e.g., Role, Department)
+*Group By view.*
 
-### **Group By View**
+### 8. Group By Settings
 
-![alt text](media/users/image-6.png)
+**Purpose:** define the grouping logic used by the Group By view.
 
-**Purpose:**  
- Organize users into expandable grouped sections.
+- **Access:** click the Settings icon and choose **Group By Settings**.
+- **Configuration:** choose the field users are grouped by, for example Role or Department.
 
-**Features:**
+![Group by settings dialog for choosing the grouping field](../assets/shots/users-group-settings.png)
 
-* Users grouped based on selected criteria  
-* Each group can be expanded or collapsed  
-* Displays count of users in each group  
-* Maintains structured list format within groups
+*Group By settings.*
 
-### **Group By Settings**
+### 9. User Profile Management
 
-![alt text](media/users/image-7.png)
+**Purpose:** view and edit an individual user's profile in detail.
 
-**Purpose:**  
- Define grouping logic for Group By View.
+- Open a profile by clicking a user's name in the list or Kanban view.
+- The profile holds personal, address, work and localization details, arranged in sections.
 
-**Access:**
+![User profile page with personal, address and work sections](../assets/shots/users-profile.png)
 
-* Click the **Settings (⚙️) icon**  
-* Select **Group By Settings**
+*User profile.*
 
-**Configuration:**
+### 10. Login History Monitoring
 
-* Choose a field to group users (e.g., Role, Department)
+**Purpose:** track login activity for security and compliance.
 
+Open **View Login History** from the user profile. The history records:
 
-### **User Profile Management**
+- Browser and OS information
+- Login timestamp
+- Active/inactive status, shown with green and red indicators
+- IP address
+- Session status — login and logout events
 
-**Purpose:** Provide detailed viewing and editing of individual user profiles.
+![Login history list showing browser, timestamp, IP address and session status](../assets/shots/users-n-page.png)
 
-* Accessing the detailed view is possible by clicking a user's name from either the list or Kanban view.  
-* Profiles include **personal, address, work, and localization details**.
-
-* Information is organized into clear sections for easy access.
-
-![alt text](media/users/image-8.png)
-
-### **Login History Monitoring**
-
-**Purpose:** Track and review user login activities to enhance **security and compliance**.
-
-* Available in user profile under **“View Login History”**.
-
-* Displays:
-
-  * **Browser & OS Information**
-
-  * **Login Timestamp**
-
-  * **Active/Inactive Status** (green/red indicators)
-
-  * **IP Address**
-
-  * **Session Status** (Login / Logout events)
-
-![alt text](media/users/image-9.png)
-
+*Login history.*

@@ -1,105 +1,145 @@
-# **Reports – Functional Guide**
+# Reports
 
-## **Introduction**
+Generate, organise and analyse CRM data with pivot tables, charts, configurable columns, filters, grouping and aggregate functions.
 
-The Horilla CRM Reports Module provides a structured and intuitive way to generate, organize, and analyze CRM data. Designed for sales teams, managers, and administrators, the module enables users to create detailed reports, group them into folders, and leverage pivot tables and charts for advanced insights. With customizable columns, filters, grouping options, and aggregate functions, users can extract meaningful patterns from CRM records and visualize data through interactive reports.
+## Introduction
 
-## **Key Features and Functionalities**
+The Reports module is used to generate, organise and analyse data from across the CRM. Reports combine pivot tables and charts with configurable columns, filters, grouping and aggregate functions.
 
-#### **1\. Report List View**
+## Key Features and Functionalities
 
-**Purpose:** View, manage, and organize all reports across CRM modules.
+### 1. Report List View
 
-* View all reports in a consolidated list.  
-* Mark reports as **Favorites** for quick access.  
-* Delete reports no longer needed.
+**Purpose:** view, manage and organise every report across the CRM modules.
 
-![reports](media/reports/image-1.png)
+- All reports appear together in a consolidated list.
+- Mark reports as **Favorites** for quick access.
+- Delete reports that are no longer needed.
 
-#### **2\. Folder Organization**
+![Report list view in Horilla CRM](../assets/shots/reports-list.png)
 
-**Purpose:** Provide a structured way to organize reports for easy access.
+*Report list view.*
 
-* Create multiple folders to group related reports (e.g., Leads Reports, Opportunity Reports).  
-* Edit folder names or delete folders when no longer needed.  
-* Move folders between parent folders for deeper organization.  
-* Mark folders as **Favorites** for quick sidebar access.
+### 2. Folder Organization
 
-![reports](media/reports/image-2.png)
+**Purpose:** give reports a structured arrangement so they are easy to find.
 
-#### **3\. Favorites Management**
+- Create several folders to group related reports, for example Leads Reports or Opportunity Reports.
+- Rename folders, or delete them when they are no longer needed.
+- Move folders into other parent folders to build a deeper structure.
+- Mark folders as **Favorites** for quick access from the sidebar.
 
-**Purpose:** Provide quick access to frequently used reports and folders.
+![Report folders in Horilla CRM](../assets/shots/reports-folders.png)
 
-* Mark any report or folder as a favorite using the **star icon**.  
-* Favorited items appear in the **Favorites** section in the sidebar.
+*Reports organised into folders.*
 
-![reports](media/reports/image-3.png)
+### 3. Favorites Management
 
-#### **4\. Default Reports**
+**Purpose:** reach frequently used reports and folders quickly.
 
-**Purpose:** Quickly load pre-built reports provided by installed CRM modules without building from scratch.
+- Mark any report or folder as a favourite with the **star icon**.
+- Favourited items are collected in the **Favorites** section of the sidebar.
 
-* Click **Load Default Reports** to open a modal listing all available default reports across installed modules.  
-* Select the reports you want and click **Create** to generate them instantly.  
-* Default reports come pre-configured with relevant columns, groupings, and filters for their module.
+![Favorites section listing starred reports and folders](../assets/shots/reports-favourites.png)
 
-![reports](media/reports/image-4.png)
+*Favourite reports and folders in the sidebar.*
 
-#### **5\. Creating a Report**
+### 4. Default Reports
 
-**Purpose:** Build new custom reports from any CRM module.
+**Purpose:** load the pre-built reports supplied by the installed CRM modules.
 
-* Click the **New Report** button.  
-* Fill in **Name**, **Module**, **Folder**, and **Columns**, then save.
+1. Click **Load Default Reports** to open a modal listing the default reports available across the installed modules.
+2. Select the reports you want and click **Create** to generate them.
 
-![reports](media/reports/image-5.png)
+Default reports arrive pre-configured with the relevant columns, groupings and filters.
 
-#### **6\. Report Detail View**
+![Load Default Reports modal](../assets/shots/reports-defaults.png)
 
-**Purpose:** Provide detailed insights and interactive data exploration.
+*Loading default reports.*
 
-* **Detail Table** — Displays record-level data with selected columns. Supports aggregate functions (Sum, Count, Average, Min, Max) per column.  
+### 5. Creating a Report
 
- ![reports](media/reports/image-6.png)
+**Purpose:** build new custom reports from any CRM module.
 
-* **Pivot Table** — Summarizes data by grouping rows and columns with aggregated values. Clicking a pivot value filters the detail table to show only the related records.
+1. Click the **New Report** button.
+2. Fill in **Name**, **Module**, **Folder** and **Columns**.
+3. Save the report.
 
-![reports](media/reports/image-7.png)
+![New report creation form](../assets/shots/reports-create.png)
 
-* **Report Chart:**  
-  * Visualizes report data as Pie, Bar, Line, or other chart types.  
-  * Chart type and the field used for the chart axis are configurable directly from the detail view.  
-  * Updates dynamically based on active filters and groupings.  
-  * Interactive legend for category breakdown.  
-  * Shows total record count.  
-  * Export chart as PNG or PDF.
+*Creating a new report.*
 
-![reports](media/reports/image-8.png)
+### 6. Report Detail View
 
-#### **7\. Report Edit View**
+**Purpose:** provide detailed insight and interactive exploration of the data.
 
-**Purpose:** Modify report configuration after creation.
+#### Detail Table
 
-![reports](media/reports/image-9.png)
+- Shows record-level data using the selected columns.
+- Each column supports aggregate functions: **Sum**, **Count**, **Average**, **Min** and **Max**.
 
-The edit view contains three tabs:
+![Report detail table with record-level data](../assets/shots/reports-table.png)
 
-1. **Columns** — Add, remove, or reorder columns in the detail table. Toggle aggregate functions per column.  
-2. **Grouping** — Add or remove fields for pivot table row and column grouping (maximum 3 fields).  
-3. **Filter** — Define filter conditions with field, operator, value, and AND/OR logic.
+*Detail table.*
 
-Save or discard changes as needed.
+#### Pivot Table
 
-#### **8\. Report Actions & Export**
+- Summarises the data by grouping rows and columns and showing aggregated values.
+- Clicking a pivot value filters the detail table down to the related records.
 
-**Purpose:** Share and manage reports outside the CRM.
+![Report pivot table with grouped rows and columns](../assets/shots/reports-pivot.png)
 
-![reports](media/reports/image-10.png)
+*Pivot table.*
 
-* **Delete** — Remove outdated or unnecessary reports.  
-* **Favorite** — Mark important reports for quick sidebar access.  
-* **Move Report** — Transfer a report to a different folder.  
-* **Move Folder** — Transfer a folder to a different parent folder.  
-* **Edit Report Name** — Rename a report for clarity.
+#### Report Chart
 
+- Visualises the data as a Pie, Bar, Line or other chart type.
+- The chart type and the axis field are configurable from the detail view.
+- The chart updates dynamically as filters and groupings change.
+- An interactive legend breaks the data down by category.
+- The total record count is displayed.
+- The chart can be exported as PNG or PDF.
+
+![Report chart with legend and record count](../assets/shots/reports-chart.png)
+
+*Report chart.*
+
+### 7. Report Edit View
+
+**Purpose:** change a report's configuration after it has been created.
+
+![Report edit view with configuration tabs](../assets/shots/reports-edit.png)
+
+*Report edit view.*
+
+The edit view is split into three tabs:
+
+**Columns**: Add, remove or reorder the detail table columns, and switch the aggregate function on or off for each column.
+
+**Grouping**: Add or remove the pivot row and column grouping fields, up to a maximum of three.
+
+**Filter**: Define conditions from a field, an operator and a value, combined with AND/OR logic.
+
+Changes can then be saved or discarded. The discard button has its own icon, and the reload button is labelled **Refresh**.
+
+### 8. Report Actions & Export
+
+**Purpose:** share and manage reports outside the CRM.
+
+![Report actions menu](../assets/shots/reports-actions.png)
+
+*Report actions.*
+
+**Delete**: Remove outdated or unnecessary reports.
+
+**Favorite**: Mark important reports so they are reachable quickly from the sidebar. The star changes in place, without reloading the page.
+
+**Move Report**: Transfer a report to a different folder.
+
+**Move Folder**: Transfer a folder to a different parent folder.
+
+**Edit Report Name**: Rename a report.
+
+::: tip Note
+Although this section is titled "Report Actions & Export", the source page lists no export action here. The only export described is the chart export to PNG or PDF, under Report Chart.
+:::

@@ -1,117 +1,94 @@
-# **Scoring Rules – Complete Functional Guide**
+# Scoring Rules
 
-## **Introduction**
+Award weighted points to leads and opportunities through rule-based criteria, so the most promising records rise to the top.
 
-The **Scoring Rules** module in Horilla CRM allows organizations to assign weighted points to records in **Leads** and **Opportunities**. By applying rule-based criteria, CRM users can prioritize high-quality leads and focus on opportunities most likely to close. This ensures that sales teams are guided by objective scoring systems aligned with business strategies.
+## Introduction
 
-Scoring rules are highly customizable, supporting multiple conditions, logical operators, and both additive and subtractive scoring. This makes them essential for organizations aiming to streamline lead qualification and opportunity management.
+Scoring Rules let an organisation assign weighted points to records in the Leads and Opportunities modules. The rule-based criteria help CRM users prioritise high-quality leads and the opportunities most likely to close. A rule can combine multiple conditions and logical operators, and scoring can be either additive or subtractive.
 
-## **Key Features and Functionalities**
+## Key Features and Functionalities
 
-### **Accessing Scoring Rules**
+### Accessing Scoring Rules
 
-Navigate to: **Settings → Base → Scoring Rules**  
- Here, administrators can view, create, and manage scoring rules across modules.
+**Path:** **Settings → Base → Scoring Rules**. Administrators can view, create and manage scoring rules across modules.
 
-### **1\. Scoring Rules List View**
+### 1. Scoring Rules list view
 
-Displays all created scoring rules in a structured table.
+All created rules are shown in a table.
 
-![scoring rule](media/scoring_rule/image-1.png)
+| Column | Contents |
+| --- | --- |
+| Rule Name | Name given to the rule. |
+| Module | Lead or Opportunity. |
+| Is Active | Whether the rule is currently in use. |
+| Description | Description of the rule. |
+| Actions | Row-level actions. |
 
-**Columns:**
+- Edit an existing rule.
+- Delete a rule.
+- Activate or deactivate a rule with a toggle.
+- Search and filter to find rules quickly.
 
-* Rule Name
+![Scoring rules list view with rule name, module and status columns](../assets/shots/scoring-rules-1.png)
 
-* Module (Lead/Opportunity)
+*Scoring rules list view.*
 
-* Is Active
+### 2. Create a new scoring rule
 
-* Description
+1. Click **New** to open the creation form.
+2. Enter the rule details.
+3. Click **Save**.
 
-* Actions
+| Field | Description |
+| --- | --- |
+| Rule Name | A unique name for the rule. |
+| Module | Lead or Opportunity. |
+| Description | A meaningful description of what the rule does. |
+| Is Active | Turns the rule on or off. |
 
-**Actions Available:**
+![Create scoring rule form](../assets/shots/scoring-rules-n-single.png)
 
-* **Edit** an existing scoring rule.
+*Creating a scoring rule.*
 
-* **Delete** a scoring rule.
+### 3. Add rule criteria
 
-* **Activate/Deactivate** a rule via toggle.
+1. Click the rule to open its Rule Detail View.
+2. Click **New** to add criteria.
+3. Configure the criteria fields.
+4. Optionally click **+ Add More** to add further conditions.
+5. Click **Save**.
 
-* **Search and Filter** options allow quick access to rules.
+| Field | Description |
+| --- | --- |
+| Points to Award | Numeric value of the score. |
+| Operation Type | Add or Subtract. |
+| Field | A field belonging to the module. |
+| Operator | A comparison operator such as Equals, Contains or Greater Than. |
+| Value | The value the field is matched against. |
+| Logical Operator (optional) | AND or OR, used to combine multiple conditions. |
 
-### **2\. Create New Scoring Rule**
+![Rule criteria form with points, operation type and conditions](../assets/shots/scoring-criteria.png)
 
-Click **New** to open the scoring rule creation form.
+*Adding rule criteria.*
 
-![scoring rule](media/scoring_rule/image-2.png)
+### 4. Scoring rule detail view
 
-**Scoring Rule Form Fields:**
+Clicking a scoring rule opens its detail view, which contains:
 
-* **Rule Name**: Enter the unique rule name.
+- **Rule Information:** rule name, module, status and description.
+- **Criteria List:** each criterion's fields, operators, values and scoring action.
+- **Actions:** edit a criterion, or delete it.
 
-* **Module**: Select the module (**Lead** or **Opportunity**).
+Criteria follow the permissions of the scoring rule: adding a criterion needs the add permission, editing needs change and deleting needs delete. The Is Active switch in the rules list is greyed out for users who cannot change rules.
 
-* **Description**: Provide a meaningful description.
+![Scoring rule detail view with rule information and criteria list](../assets/shots/scoring-rules-n-detail.png)
 
-* **Is Active**: Toggle to activate or deactivate the rule.
+*Scoring rule detail view.*
 
-After entering details → click **Save**.
+## Benefits
 
-### **3\. Add Rule Criteria**
-
-Once a scoring rule is created, administrators can define criteria that assign points to records.
-
-Click on the rule to access **Rule Detail View**, then click **New** to add criteria.
-
-![scoring rule](media/scoring_rule/image-3.png)
-
-**Rule Criteria Form Fields:**
-
-* **Points to Award**: Enter numeric points.
-
-* **Operation Type**: Select **Add** or **Subtract** points.
-
-* **Conditions**:
-
-  * **Field**: Select a module field.
-
-  * **Operator**: Choose a comparison operator (e.g., Equals, Contains, Greater Than).
-
-  * **Value**: Enter the matching value.
-
-  * **Logical Operator**: (Optional) Add AND/OR to combine multiple conditions.
-
-Admins can add multiple conditions by clicking **\+ Add More**.  
- After configuring conditions → click **Save**.
-
-### **4\. Scoring Rule Detail View**
-
-Clicking on a scoring rule opens a detailed view with structured sections:
-
-![scoring rule](media/scoring_rule/image-4.png)
-
-* **Rule Information**: Rule name, module, status, and description.
-
-* **Criteria List**: Displays all defined criteria with fields, operators, values, and scoring action.
-
-* **Actions**:
-
-  * Edit criteria .
-
-  * Delete criteria .
-
-## **Benefits**
-
-* **Automated Lead Qualification**: Assign points to leads automatically based on business-defined logic.
-
-* **Opportunity Prioritization**: Highlight opportunities most likely to close.
-
-* **Customizable Rules**: Flexible field conditions, operators, and scoring logic.
-
-* **Improved Sales Efficiency**: Focus sales efforts on high-potential records.
-
-* **Data-Driven Decisions**: Rank and filter leads/opportunities objectively.
-
-
+- **Automated lead qualification:** points are assigned to leads according to business logic.
+- **Opportunity prioritisation:** the opportunities most likely to close stand out.
+- **Customisable rules:** flexible field conditions, operators and scoring logic.
+- **Improved sales efficiency:** effort concentrates on high-potential records.
+- **Data-driven decisions:** leads and opportunities are ranked and filtered objectively.

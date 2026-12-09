@@ -1,59 +1,61 @@
-# **Export Data - Functional Guide**
+# Export Data
 
-## **Introduction**
+Extract and download CRM data on demand, or schedule recurring exports that are emailed to you automatically.
 
-The Horilla CRM Export Data feature, found under the Data Management section, allows users to efficiently extract and download data from various CRM modules. This functionality supports both immediate exports and automated scheduled exports, enabling businesses to generate reports, perform data analysis, or integrate information with external tools.
+## Introduction
 
-Exports are available in formats such as Excel, CSV, or PDF, providing flexibility for different use cases. The module integrates seamlessly with core CRM sections like Base, Mail, Leads, Opportunities, and Forecast, ensuring comprehensive data portability while maintaining data integrity and security.
+Export Data sits under **Data Management** in Settings and lets users pull data out of the CRM modules and download it. Exports can be taken immediately, or automated so that they run on a recurring schedule.
 
-## **Key Features and Functionalities**
+- Available export formats: **Excel**, **CSV** and **PDF**.
+- The feature works with the Base, Mail, Leads, Opportunities and Forecast areas of the system.
 
-### **2.1 Export Data Overview**
+## Key Features and Functionalities
 
-- **Purpose:** Provide a user-friendly interface for selecting modules, formats, and scheduling options to export CRM data.
+### 1. Export Data Overview
 
-![alt text](media/export_data/image-1.png)
+**Purpose:** give users a single interface for choosing which modules to export, in which format, and whether the export should be scheduled.
 
-- Navigate to the “**Settings**” and select “**Data Management”** \> “**Export Data.**”
-- Supports selection of single or multiple modules
-- If a single module is selected the export downloads directly in the chosen format .
-- If multiple modules are selected (e.g., Company and Department), the system bundles the files into a ZIP archive for convenient multi-file handling.  
+![Export Data page in Horilla CRM settings, with module and format selection](../assets/shots/export-module.png)
 
+*The Export Data page.*
 
-### **2.2 Scheduled Exports**
+1. Go to **Settings → Data Management → Export Data**.
+2. Select the module you want to export. One module or several may be selected at the same time.
+3. Choose the export format.
+4. **Select Module** and **Export Format** are required and are marked with a star. Each module's column list shows about six rows and then scrolls inside its box. The **Unselect All** button appears only when two or more modules are selected.
+5. When a single module is selected, the file downloads directly in the chosen format.
+6. When several modules are selected (for example Company and Department), the generated files are bundled together into a ZIP archive.
 
-- **Purpose:** Automate recurring data exports that run at defined intervals and deliver the file directly to the user's email inbox.
+### 2. Scheduled Exports
 
-![alt text](media/export_data/image-2.png)
+**Purpose:** run exports automatically at a set interval and email the resulting file. The mail goes only to the user who created the schedule, at that user's email address. There is no separate recipient field. A schedule is skipped when that user no longer has permission to view exports. Custom fields defined for the module are included with the export.
 
-- Click the Schedule button on the Export Data page to open the Schedule Export modal. The module(s) and format already selected on the main page are passed into the schedule automatically.
-- The modal contains the following fields:
-- **Frequency (Required)**
-  - Four options displayed as radio buttons. Select how often the export should repeat:
-  - **Daily** — Runs every day from the start date onward.
-  - **Weekly** — Runs once per week on a chosen day.
-  - **Monthly** — Runs once per month on a chosen date.
-  - **Yearly** — Runs once per year on a chosen date and month.
-- Selecting a frequency option dynamically shows or hides the relevant sub-fields below.
-- **Day of Wee**k (Shown when Weekly is selected — Required)
-  - A dropdown to select the day the export should run each week.
-  - Options: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
-- **Day of Month** (Shown when Monthly is selected — Required)
-  - A dropdown to select which day of the month the export runs.
-  - Options: 1 through 31\.
-- **Day of Month** (Shown when Yearly is selected — Required)
-  - A dropdown to select the day within the chosen month for the yearly export.
-  - Options: 1 through 31\.
-- **Month** (Shown when Yearly is selected — Required)
-  - A dropdown to select the month for the yearly export.
-  - Options: January through December.
-- **Start Date (**Required)
-  - A date picker for when the schedule becomes active. Must be today or a future date — past dates are not accepted.
-- **End Date** (Optional)
-  - A date picker for when the schedule should stop. If left blank, the schedule runs indefinitely. If provided, it must be a date after the Start Date.
-- **Schedule Button**
-  - Submits the form. On success, the modal closes and the new schedule appears immediately in the Scheduled Exports list below. If validation fails, inline error messages are shown next to the relevant fields without closing the modal.  
+![Schedule Export modal with frequency and date options](../assets/shots/export-schedule.png)
 
-- View scheduled exports in the table format, where each row provides at-a-glance details and execution status.
+*The Schedule Export modal.*
 
-![alt text](media/export_data/image-3.png)
+1. On the Export Data page, select the modules and the format as usual.
+2. Click **Schedule** to open the Schedule Export modal. The modules and format chosen on the main page are carried over automatically.
+3. Complete the scheduling fields described below.
+4. Click **Schedule** in the modal to submit the form.
+
+#### Schedule Export fields
+
+| Field | When it applies | Description |
+| --- | --- | --- |
+| Frequency | Always – required | Radio buttons for  **Daily** ,  **Weekly** ,  **Monthly**  and  **Yearly** . Daily runs every day from the start date; Weekly runs once a week on a chosen day; Monthly runs once a month on a chosen date; Yearly runs once a year on a chosen date and month. Selecting a frequency shows or hides the related fields below. |
+| Day of Week | Weekly – required | Dropdown listing Monday through Sunday. A help icon says the export runs every week on this day. |
+| Day of Month | Monthly – required | Dropdown listing  `1`  to  `31` . A help icon says the export runs on this day every month and is skipped in months without it, for example the 31st in April. |
+| Day of Month | Yearly – required | Dropdown listing  `1`  to  `31`  for the day within the chosen month. A help icon says the export is skipped in years without that date, for example 29 February. |
+| Month | Yearly – required | Dropdown listing January through December. |
+| Start Date | Always – required | Date picker. The date must be today or later; dates in the past are rejected. |
+| End Date | Optional | Date picker. Left blank, the schedule runs indefinitely. If a date is given, it must fall after the Start Date. |
+| Schedule button | Always | Submits the form. On success the modal closes and the new schedule is added to the Scheduled Exports list. On failure, inline errors appear beside the affected fields and the modal stays open. |
+
+#### Viewing scheduled exports
+
+Existing schedules are listed in a table that shows the details of each schedule together with its execution status.
+
+![Scheduled exports list showing schedule details and execution status](../assets/shots/export-schedule-list.png)
+
+*The Scheduled Exports list.*
