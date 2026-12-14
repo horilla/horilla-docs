@@ -106,6 +106,7 @@ The guide does not state specific SMTP host names or port numbers for this form.
 
 - Configure at least one mail server before trying to send email from the CRM.
 - Designate one configuration as the Primary Mail Server for default operations.
+- Keep at least one active outgoing server for your company. [Scheduled exports](/crm/functional/v1.0/settings/export-data) and [booking pages](/crm/functional/v1.0/settings/booking-pages) each choose the outgoing server they send through. A scheduled export records whether its last run succeeded or failed.
 - For Outlook, complete the Azure AD app registration and permissions beforehand.
 - For Gmail and similar providers, use app-specific passwords rather than the regular account password.
 - Test each configuration after setup with the envelope (send test mail) icon.

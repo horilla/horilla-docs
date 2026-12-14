@@ -33,6 +33,13 @@ The Campaigns module gives marketing and sales teams one place to plan, execute 
 
 *Kanban view, with campaigns grouped by status.*
 
+#### Choosing what a card shows
+
+- Each card shows a header, a sub title and up to **5** body fields, each with a small icon. Open the gear menu and click **Kanban Card Fields** to pick the body fields. A **Body: x / 5** counter shows how many are chosen. Fields hidden by field permissions are not offered. The choice is saved for you only, and dates and times follow your own format.
+- A save with fewer fields than a card needs (a header and one more) is refused, with the reason shown in the dialog.
+- Each column has a button that **folds** it. The open columns use the width it frees. Filters stay applied when you switch to another layout.
+- Cards are compact, the three-dot menu sits in the corner of the card, and it stays above the cards below so the last action, such as Delete, can be clicked.
+
 ### 3. Card View
 
 **Purpose:** scan campaigns as compact summary cards.
@@ -56,6 +63,8 @@ The Campaigns module gives marketing and sales teams one place to plan, execute 
 ![Campaigns grouped view](../assets/shots/campaigns-4.png)
 
 *Group By view.*
+
+Pick several fields to group by. They are applied in order and saved for you, so the page opens the same way next time. Change them with the selectors on the page.
 
 ### 5. Chart View
 

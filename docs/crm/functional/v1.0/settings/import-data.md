@@ -43,7 +43,7 @@ The Import Data interface has two tabs:
 
 1. Choose the **Module**.
 2. Enter an **Import Name**, for example "Q4 2025 Lead Import".
-3. Upload the data file. CSV, XLS and XLSX files are supported.
+3. Upload the data file. CSV and XLSX files are supported, in any letter case of the extension. Older `.xls` files are not offered. A file can be up to 10 MB and 10,000 rows. CSV files saved by Excel, with a byte order mark or Windows-1252 encoding, are read correctly.
 4. Click **Next** once the file has been validated.
 
 ![Upload file step with module, import name and file picker](../assets/shots/import-upload.png)
@@ -60,11 +60,32 @@ The Import Data interface has two tabs:
 | Mapped File Column | Matching column in the uploaded file. |
 | Status | Mapping progress for the field:  **Auto Mapped** ,  **Mapped** ,  **Not Mapped** ,  **Using Fallback** ,  **Mapped + Fallback**  or  **Check values** . |
 
+- The **Field** and **Excel Column** headings have help icons that explain them.
 - Fields marked with `*` are required.
 - Fields whose names match are mapped automatically.
 - Fields shown as **Not Mapped** need manual mapping or a fallback value.
 - Text fields are accepted as they are, even when a column looks like numbers, dates or emails. Number, date, email, URL, yes/no, relation and required fields are still checked.
 - If a number in the file cannot be read, the fallback value is used. The row fails only when no fallback is set or the fallback is not a number.
+
+#### How values are read
+
+Values are read the way the create form reads them, so the same text gives the same result.
+
+- A date, time or date-time is read in your date, time and date-time format, then the company's, then ISO. A value that carries its own time zone offset keeps it.
+- Numbers accept `1,234.50`, `1.234,50` and `12,34,567.89`. `5.0` reads as 5.
+- An empty Excel cell stays empty, instead of becoming the word “nan”.
+- Text in any script, such as Malayalam, Arabic or Chinese, is matched as written.
+- Fields with choices work for any field type, and a blank cell never clears a value a record already has.
+
+#### Match by (relation fields)
+
+A relation column, such as the owner of a lead or the account of a contact, has a **Match by** choice on the mapping step.
+
+- **Name** (the default) matches the record's name.
+- **ID** matches the record's ID, so a file of IDs needs no value-by-value mapping.
+- Some models offer more, such as a user by username or email, a contact or lead by email, or an account by name. A model that lists nothing offers only Name and ID.
+- Changing the choice maps the column's values again.
+- A value that matches no record is an error, also when the field can be empty. An empty cell is still allowed. A name shared by two records is an error that asks you to match by ID or another unique value.
 
 #### Value mapping for choice and relation fields
 
@@ -90,6 +111,13 @@ Click **Next** once all required fields are mapped. If the check finds errors, *
 | Create and update | Updates records that match, and creates new ones for the rest. |
 
 When updating, **How should existing records be found?** is required. Pick the fields that identify a record, such as Email; a row updates an existing record when these fields have the same values. Rows with no match are skipped when only updating. Click **Next** to continue.
+
+- Updating needs the **change** permission as well as add. If the import is refused, the review page shows why.
+- An update finds records only in the active company and never moves a record to another company. Text is matched without regard to case.
+- A row that repeats another row of the file is reported when you only create records.
+- **Time zone of the dates and times in your file** appears on this step only when a date-time field is mapped. Choose **UTC** (the default, since files from other systems are usually UTC), **My time zone**, or any other. The times are stored as UTC. Dates without a time are not shifted. The active company's time zone is used for company-level defaults.
+
+Each record is saved like the create form saves it, so workflow rules, history and custom save logic run, and values are checked for length, email, URL and choices. A bad row shows a clear message. The company's field requirement settings are enforced, and only fields the mapping step offers can be set.
 
 ![Action configuration step with import options and record match field](../assets/shots/import-action.png)
 

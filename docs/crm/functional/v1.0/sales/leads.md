@@ -34,6 +34,13 @@ The Leads module helps sales teams capture, track and convert potential customer
 
 *Kanban view, with one column per lead stage.*
 
+#### Choosing what a card shows
+
+- Each card shows a header, a sub title and up to **5** body fields, each with a small icon. Open the gear menu and click **Kanban Card Fields** to pick the body fields. A **Body: x / 5** counter shows how many are chosen. Fields hidden by field permissions are not offered. The choice is saved for you only, and dates and times follow your own format.
+- A save with fewer fields than a card needs (a header and one more) is refused, with the reason shown in the dialog.
+- Each column has a button that **folds** it. The open columns use the width it frees. Filters stay applied when you switch to another layout.
+- Cards are compact, the three-dot menu sits in the corner of the card, and it stays above the cards below so the last action, such as Delete, can be clicked.
+
 ### 3. Card View
 
 **Purpose:** scan leads as compact summary cards.
@@ -58,6 +65,8 @@ The Leads module helps sales teams capture, track and convert potential customer
 ![Leads grouped view](../assets/shots/leads-4.png)
 
 *Group By view.*
+
+Pick several fields to group by. They are applied in order and saved for you, so the page opens the same way next time. Change them with the selectors on the page.
 
 ### 5. Chart View
 
@@ -165,4 +174,7 @@ Click **New** on the Leads page to open the lead creation form. **Title** is req
 - The **Email to Record** form requires **Incoming Mail**, **Create As**, **Keywords** and **Owner**. Every address in **Accept Emails From**, which stays optional, must be a valid email address.
 - A condition of an assignment rule needs **Assign To Users** or **Assign To Roles**, whichever its type asks for.
 - An assignment rule leaves out a user who is unavailable. The lead is offered to someone still available in that rule.
+- **List Fields**, **Split View Fields** and **Kanban Card Fields** in the gear menu open the same field picker. Each view needs a minimum: 1 field for the list, 2 for a card, 5 for the split view. Removing every field is refused, so the list can no longer break.
+- List filters offer **Not Equals** (a choice or relation field excludes every selected value) and can filter on many-to-many fields. Long multi-select values fold into a “+n” pill. Lead Stage options show even for users with view-own access only.
+- A converted lead can be created from a booking: when someone outside the company books a meeting, a lead is created for them if none exists.
 - Create forms can be trimmed by a [form layout](/crm/functional/v1.0/settings/field-management), and extra fields come from custom fields and field requirements for this company.

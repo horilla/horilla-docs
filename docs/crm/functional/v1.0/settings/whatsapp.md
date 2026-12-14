@@ -60,11 +60,16 @@ The rule is a graph of nodes and edges. One node is the start. A session remembe
 
 The bot rule builder opens from the rule name. It has the Horilla navbar with a back button, the rule name as title, a **Nodes** / **Diagram** layout switch and an **Add Node** button. Users who can view bot rules can open it read-only: the Add Node button and the edit and delete icons are hidden. The change permission on the bot rule is enough to add, edit and delete its nodes and edges. A rule has only one start node, and an edge that would close a loop in the flow is refused. In permission and settings lists the models are named with the WhatsApp prefix, such as WhatsApp Account and WhatsApp Bot Rule.
 
+## Load default bot rules
+
+Apps can ship ready-made bot rules. On the **Bot Rules** page, click **Load Bot Rule**, tick the rules you want in the dialog and confirm. Each is created with its nodes and edges, ready to edit. The Leads app ships one that creates a lead for a new WhatsApp number.
+
 ## Chats
 
+- **Voice notes.** In a conversation, click the microphone to record, then stop to send, or cancel. A timer shows the length. A received audio message plays inside the chat. Recordings the WhatsApp service does not accept (webm or wav) are converted to a playable voice note before they are sent, which needs `ffmpeg` on the server.
 - A conversation linked to a CRM record follows that record's access. Someone who cannot see the record cannot open the chat.
 - A conversation with no live record needs the WhatsApp conversation permission.
-- The API uses the same model permissions and stays inside the caller's company.
+- The API uses the same model permissions and stays inside the caller's company. An API client cannot create a WhatsApp record in, or move one to, another company.
 - An empty inbox uses the shared empty state.
 
 ## Expected Behaviour

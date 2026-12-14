@@ -6,6 +6,8 @@ Work the field reviews waiting on you, approve or reject each field, and see a r
 
 Go to **My Jobs → Review Jobs**. The page title is **My Review Jobs**. It lists the pending review jobs assigned to the signed-in user. A user with the view or change permission on Review Job sees every pending job of the company and can open it.
 
+The review jobs assigned to you also appear in a **Pending Reviews** table on **My Dashboard** on the Home page, with the same **Review** action. It is left out when nothing is waiting.
+
 Creating a process, opening its detail and adding rules are set up under [Settings → Process Builder → Review Process](/crm/functional/v1.0/settings/review-process).
 
 ## Review Jobs

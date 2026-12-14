@@ -6,6 +6,8 @@ Work the approval requests waiting on you, see what has already been decided, an
 
 Go to **My Jobs → Approval Jobs**. The page title is **My Approval Jobs**. It has two tabs: **Approval Jobs** for requests still waiting, and **Approval History** for requests that are already decided.
 
+The requests waiting for your decision also appear in a **Pending Approvals** table on **My Dashboard** on the Home page, with the same **Respond** action. It lists only your own approvals, newest first, even for an administrator who can see every pending approval here, and is left out when nothing is waiting. The record column is labelled **Record**, and opens the record in My Jobs.
+
 Creating a process, opening its detail and adding rules are set up under [Settings → Process Builder → Approval Process](/crm/functional/v1.0/settings/approval-process).
 
 ## Approval Jobs
