@@ -166,6 +166,7 @@ The currency settings (the enable switch, the default currency, the exchange rat
 - **Default Currency:** the currency every other currency is converted from. Changing it recalculates conversion rates. A preferred currency on a user stays inside that user's company.
 - **Enable Multiple Currency:** allow records in more than one currency. Turning it off hides the other currency options.
 - **Auto Fetch Exchange Rate:** fetch rates when a currency is added, when the default changes, and when rates are refreshed. Turn it off to type every rate.
+- **Rate source:** the service the rates come from. **AllRatesToday (ECB)** offers the European Central Bank reference rates without a key. It is used only when you pick it as the source, and is not part of the automatic fallback.
 - **Keep Rates Up To Date:** refresh the other currencies daily or weekly. The default currency stays at 1. **Refresh Now** fetches immediately, and **Last Refreshed** shows when that last happened.
 - **Rate alert:** administrators are told when a rate moves past the configured threshold.
 - **Keep Rate History:** save a dated exchange rate whenever a rate is added or changes, so older records keep the rate that applied then.

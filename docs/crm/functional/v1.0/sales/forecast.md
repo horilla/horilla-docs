@@ -10,7 +10,7 @@ Forecast tracks target, closed revenue, commit, best case, and open pipeline for
 
 **Location:** **Sales → Forecast**.
 
-The page header shows **Forecast**, an **All Users** selector, and a period range. **All Users** includes **My Forecast** and the other users you can view. The period range defaults to the fiscal year, for example Period 1 (Jan 2026) through Period 12 (Dec 2026). Choose a beginning period and an ending period to narrow the table.
+The page header shows **Forecast**, an **All Users** selector, and a period range. **All Users** includes **My Forecast** and the other users you can view. The period range defaults to the fiscal year, for example Period 1 (Jan 2026) through Period 12 (Dec 2026). Choose a beginning period and an ending period to narrow the table. The filter and the table open on the **current fiscal quarter**. When no period is in progress, they show the whole year.
 
 ![Forecast page with forecast type tabs and the period table inside the selected tab](../assets/shots/forecast-1.png)
 
@@ -20,7 +20,7 @@ The page header shows **Forecast**, an **All Users** selector, and a period rang
 
 Each active forecast type is a tab. The tab title is the forecast type name, such as **Revenue Amount Forecast**, **Expected Revenue Forecast**, or **Quantity Forecast**. Selecting a tab loads that type's table. Under the tabs, the page states the measurement for the open tab, for example **Forecast Type: Deal Revenue Amount**.
 
-**Chart Analysis** opens a chart of the figures in the current tab, using the same user and period range.
+**Chart Analysis** opens a chart of the figures in the current tab, using the same user and period range. It shows clustered columns for target against actual, lines for the trend over several periods, and, for a single period, a stacked bar against the target and a donut of the category share.
 
 ### 1.2 Table inside the tab
 
@@ -30,7 +30,7 @@ The table belongs to the selected tab. Its columns are:
 
 **Target**: The target set for that period. Revenue types show an amount. Quantity types show a deal count.
 
-**Achievement**: Closed value against the target, with a progress bar and the percentage achieved.
+**Achievement**: Closed value against the target on one line, with a bar and the percentage achieved. The colour is red under 50%, amber from 50% to 99%, and green from 100%. A figure above target shows 100% and the Gap shows the amount over target. A row with no target shows a dash.
 
 **Gap**: The difference between target and achievement, and that difference as a percentage.
 
@@ -43,6 +43,16 @@ The table belongs to the selected tab. Its columns are:
 **Open Pipeline**: Opportunities still open in the pipeline.
 
 The first row is **Total** for every period in the range. Each period below it can be expanded to show the period total, a row for each role, and a row for each team member. A role row can be opened to show the roles under it and the people in that role. Clicking a **Closed**, **Commit Forecast**, **Best Case**, or **Open Pipeline** value opens the opportunities that make up that figure. The same action is available on the total row, a period row, and a user row.
+
+#### Group By layout
+
+The table is laid out like a Group By view.
+
+- Each period is a card whose header row holds the period totals. Under it, each role is a nested strip with its team totals and an “N in team” label. The help icon beside it shows the own and below-team target, and a warning shows when the role's target needs attention.
+- A pill on a role strip shows or hides just that role's users. **Expand All** and **Collapse All** open or close every level. Roles of an open period start open.
+- Amounts use the default currency from **Currency Management**: its code or symbol, position and rounding, and your number format. The table shows whole numbers, and the exact amount shows on hover. Trend tooltips, the deals popup totals and the Chart Analysis amounts use the same format.
+- Trend arrows also show on role rows. The first period shown is compared with the period before it, even when that period is outside the filter.
+- Clicking a figure on a role row opens the deals of everyone in that role and the roles below it. The **Best Case** tab of the deals popup lists only best case deals, and commit deals are listed under **Committed**.
 
 ## 2. Forecast Types
 

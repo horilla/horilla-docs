@@ -28,7 +28,7 @@ Export Data sits under **Data Management** in Settings and lets users pull data 
 
 ### 2. Scheduled Exports
 
-**Purpose:** run exports automatically at a set interval and email the resulting file. The mail goes only to the user who created the schedule, at that user's email address. There is no separate recipient field. A schedule is skipped when that user no longer has permission to view exports. Custom fields defined for the module are included with the export.
+**Purpose:** run exports automatically at a set interval and email the resulting file. The mail goes only to the user who created the schedule, at that user's email address. There is no separate recipient field. A schedule is skipped when that user no longer has permission to view exports. Custom fields defined for the module are included with the export. Scheduled exports are part of the **Mail** app, and the file is sent through the outgoing mail server you choose on the schedule.
 
 ![Schedule Export modal with frequency and date options](../assets/shots/export-schedule.png)
 
@@ -43,6 +43,7 @@ Export Data sits under **Data Management** in Settings and lets users pull data 
 
 | Field | When it applies | Description |
 | --- | --- | --- |
+| Mail Server | Always – required | Dropdown of the active outgoing mail servers of your company, plus servers that belong to no company. The saved server is preselected, otherwise the company's primary server, otherwise the oldest one. A server of another company is refused. If no outgoing server exists, a popup tells you to add one in Mail Configuration first. |
 | Frequency | Always – required | Radio buttons for  **Daily** ,  **Weekly** ,  **Monthly**  and  **Yearly** . Daily runs every day from the start date; Weekly runs once a week on a chosen day; Monthly runs once a month on a chosen date; Yearly runs once a year on a chosen date and month. Selecting a frequency shows or hides the related fields below. |
 | Day of Week | Weekly – required | Dropdown listing Monday through Sunday. A help icon says the export runs every week on this day. |
 | Day of Month | Monthly – required | Dropdown listing  `1`  to  `31` . A help icon says the export runs on this day every month and is skipped in months without it, for example the 31st in April. |
@@ -55,6 +56,16 @@ Export Data sits under **Data Management** in Settings and lets users pull data 
 #### Viewing scheduled exports
 
 Existing schedules are listed in a table that shows the details of each schedule together with its execution status.
+
+- The list and detail show the **Mail Server** and the outcome of the last run, **Success** or **Failed**. A failed run shows its error text, such as an unreachable server, and the date of the last attempt. Before this release a failure was written only to the log.
+- Schedules created before this release keep working. They were given the company's primary outgoing server (otherwise its oldest active one, otherwise a server with no company). If none existed, open the schedule and choose a server.
+
+#### What a file contains
+
+- Table columns that are calculated, such as **Status**, **Related To** and **Meeting Link**, are exported instead of dropped.
+- A related record is exported by its name instead of its username.
+- If a bulk export fails, a clear message is shown instead of an error page. Selecting a single record also works.
+- The Schedule button works however many columns are selected.
 
 ![Scheduled exports list showing schedule details and execution status](../assets/shots/export-schedule-list.png)
 

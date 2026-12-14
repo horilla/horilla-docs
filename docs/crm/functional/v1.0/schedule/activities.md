@@ -35,6 +35,16 @@ The Activities module is used to track, schedule and manage interactions with ac
 - The view makes it easier to monitor progress.
 - The Kanban settings can be customised.
 
+### 2.3 Chart View
+
+**Purpose:** see activities as charts, one tab per type.
+
+- Choose **Chart** next to List and Kanban in the layout switcher.
+- The tabs are **Tasks**, **Meetings**, **Calls** and **Events**. Each chart counts only activities of its own type, grouped by the field you pick.
+- The chart controls work independently in each tab.
+
+On the Kanban and list tabs, each tab offers only the fields of its own type, and the Kanban card fields are chosen per tab through **Kanban Card Fields**. The meeting card shows the host. Saving an activity edited from a card closes the window and refreshes the tab. Exports include display columns such as Status, Related To and Meeting Link.
+
 ### 1.3 Creating a New Activity
 
 **Purpose:** add new activities.
